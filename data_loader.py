@@ -1,6 +1,13 @@
 """
 data_loader.py
-Loads Flickr8k captions, cleans them, and creates train/val/test splits.
+Preprocessing for Flickr8k, based on EDA decisions:
+  1. Clean captions: lowercase, remove apostrophes (no space), other punctuation -> space,
+     grey -> gray, collapse spaces
+  2. Remove captions with fewer than 2 words
+  3. Split images: 6,091 train / 1,000 val / 1,000 test (fixed seed 42)
+Outputs:
+  outputs/captions_clean.json  {image_name: [clean captions]}
+  outputs/splits.json          {"train": [...], "val": [...], "test": [...]}
 """
 import os
 import re
@@ -15,24 +22,36 @@ PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(PROJECT_DIR, "data", "flickr8k")
 IMAGES_DIR = os.path.join(DATA_DIR, "Images")
 CAPTIONS_FILE = os.path.join(DATA_DIR, "captions.txt")
-SPLITS_FILE = os.path.join(PROJECT_DIR, "outputs", "splits.json")
+OUTPUT_DIR = os.path.join(PROJECT_DIR, "outputs")
+CLEAN_CAPTIONS_FILE = os.path.join(OUTPUT_DIR, "captions_clean.json")
+SPLITS_FILE = os.path.join(OUTPUT_DIR, "splits.json")
+
+# ---------- Settings (from EDA) ----------
+MIN_CAPTION_WORDS = 2
+SPELLING_MAP = {"grey": "gray"}
 
 
 def clean_caption(text):
-    """Lowercase, remove punctuation, collapse extra spaces."""
-    text = text.lower()
-    text = re.sub(r"[^a-z0-9\s]", " ", text)   # keep letters, numbers, spaces
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    """Clean one caption using the rules decided in the EDA."""
+    text = str(text).lower()
+    text = text.replace("'", "")                       # man's -> mans (no space)
+    text = re.sub(r"[^a-z0-9\s]", " ", text)          # other punctuation -> space
+    words = [SPELLING_MAP.get(w, w) for w in text.split()]   # grey -> gray, collapse spaces
+    return " ".join(words)
 
 
-def load_captions(captions_file=CAPTIONS_FILE):
-    """Return a dict: {image_name: [caption1, ..., caption5]} with cleaned captions."""
+def load_captions(captions_file=CAPTIONS_FILE, min_words=MIN_CAPTION_WORDS):
+    """Return ({image: [clean captions]}, list of removed raw captions)."""
     df = pd.read_csv(captions_file)
     captions = defaultdict(list)
+    removed = []
     for img, cap in zip(df["image"], df["caption"]):
-        captions[img].append(clean_caption(str(cap)))
-    return dict(captions)
+        clean = clean_caption(cap)
+        if len(clean.split()) < min_words:
+            removed.append((img, cap))
+            continue
+        captions[img].append(clean)
+    return dict(captions), removed
 
 
 def make_splits(image_ids, n_val=1000, n_test=1000, seed=42):
@@ -45,33 +64,54 @@ def make_splits(image_ids, n_val=1000, n_test=1000, seed=42):
     return {"train": train, "val": val, "test": test}
 
 
-def save_splits(splits, path=SPLITS_FILE):
+def save_json(obj, path):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w") as f:
-        json.dump(splits, f, indent=2)
+        json.dump(obj, f, indent=2)
 
 
-def load_splits(path=SPLITS_FILE):
+def load_json(path):
     with open(path) as f:
         return json.load(f)
 
 
+def load_splits(path=SPLITS_FILE):
+    return load_json(path)
+
+
+def load_clean_captions(path=CLEAN_CAPTIONS_FILE):
+    return load_json(path)
+
+
 if __name__ == "__main__":
-    captions = load_captions()
-
-    # Check that every image listed in captions.txt actually exists
-    missing = [img for img in captions if not os.path.exists(os.path.join(IMAGES_DIR, img))]
-
+    captions, removed = load_captions()
     splits = make_splits(captions.keys())
-    save_splits(splits)
 
-    print("Images with captions :", len(captions))
-    print("Total captions       :", sum(len(c) for c in captions.values()))
-    print("Missing image files  :", len(missing))
-    print("Train / Val / Test   :", len(splits["train"]), "/", len(splits["val"]), "/", len(splits["test"]))
-    print("Splits saved to      :", SPLITS_FILE)
+    save_json(captions, CLEAN_CAPTIONS_FILE)
+    save_json(splits, SPLITS_FILE)
 
-    sample = splits["test"][0]
-    print("\nSample test image:", sample)
-    for c in captions[sample]:
-        print(" -", c)
+    missing = [img for img in captions if not os.path.exists(os.path.join(IMAGES_DIR, img))]
+    n_caps = sum(len(c) for c in captions.values())
+    per_image = pd.Series({k: len(v) for k, v in captions.items()}).value_counts().sort_index()
+    all_text = " ".join(c for caps in captions.values() for c in caps)
+
+    print("========== Preprocessing summary ==========")
+    print("Images                 :", len(captions))
+    print("Captions kept          :", n_caps)
+    print("Captions removed (<2 w):", len(removed), removed)
+    print("Missing image files    :", len(missing))
+    print("Captions per image     :", dict(per_image))
+    print("'grey' left after clean:", len(re.findall(r"\bgrey\b", all_text)))
+    print("Apostrophes left       :", all_text.count("'"))
+    print("Train / Val / Test     :", len(splits["train"]), "/", len(splits["val"]), "/", len(splits["test"]))
+    print("Saved                  :", CLEAN_CAPTIONS_FILE)
+    print("                         ", SPLITS_FILE)
+
+    examples = [
+        "A man's dog, running!",
+        "A Grey cat sits on a sofa .",
+        "An African-American man holds up 2 dollar bills .",
+    ]
+    print("\nCleaning examples:")
+    for e in examples:
+        print(f"  {e!r:55} -> {clean_caption(e)!r}")
