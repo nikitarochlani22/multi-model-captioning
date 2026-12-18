@@ -1,0 +1,10 @@
+transformers
+sentence-transformers
+pillow
+pandas
+numpy
+matplotlib
+tqdm
+pycocoevalcap
+streamlit
+ipykernel

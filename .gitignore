@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Dataset (download from Kaggle instead)
+data/
+
+# Large model files and archives
+*.pth
+*.pt
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Secrets (never upload these)
+kaggle.json
+.env
