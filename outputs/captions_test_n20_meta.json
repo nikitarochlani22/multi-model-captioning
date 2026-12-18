@@ -1,0 +1,14 @@
+{
+  "split": "test",
+  "num_images": 20,
+  "device": "cpu",
+  "batch_size": 4,
+  "pad": false,
+  "num_beams": 3,
+  "max_new_tokens": 30,
+  "seconds_per_model": {
+    "BLIP": 34.0,
+    "ViT-GPT2": 25.0,
+    "GIT": 30.4
+  }
+}

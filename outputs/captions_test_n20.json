@@ -1,0 +1,102 @@
+{
+  "2874984466_1aafec2c9f.jpg": {
+    "BLIP": "a dog chasing a sheep",
+    "ViT-GPT2": "a dog chasing a sheep in a field",
+    "GIT": "a black and white dog chasing a sheep in a field."
+  },
+  "519228867_2fd25e38d4.jpg": {
+    "BLIP": "a little girl in the water",
+    "ViT-GPT2": "a little girl in a pool of water holding a toy",
+    "GIT": "little girl playing in the water"
+  },
+  "3163198309_bbfe504f0a.jpg": {
+    "BLIP": "the snow is white",
+    "ViT-GPT2": "a snowboarder is in the middle of a jump",
+    "GIT": "a man flying through the air while riding skis."
+  },
+  "2599444370_9e40103027.jpg": {
+    "BLIP": "a dog swimming in a pool",
+    "ViT-GPT2": "a dog swimming in a pool of water",
+    "GIT": "a dog is swimming in a pool with water."
+  },
+  "2344412916_9a5a9b1c82.jpg": {
+    "BLIP": "a man riding a skateboard down a sidewalk",
+    "ViT-GPT2": "a man riding a skateboard down a sidewalk",
+    "GIT": "a man riding a skateboard down a path in a park."
+  },
+  "3542771548_fcb8fa0cba.jpg": {
+    "BLIP": "a person jumping a horse over a wooden fence",
+    "ViT-GPT2": "a person riding a horse jumping over a fence",
+    "GIT": "a person riding a horse over a wooden fence."
+  },
+  "900144365_03cd1899e3.jpg": {
+    "BLIP": "a group of people running down a street",
+    "ViT-GPT2": "a woman walking down the street with a bag on her head",
+    "GIT": "a woman running in the middle of a street."
+  },
+  "2196107384_361d73a170.jpg": {
+    "BLIP": "a man walking in front of a building",
+    "ViT-GPT2": "a person walking down a sidewalk with a skateboard",
+    "GIT": "a man walking on a cobblestone street."
+  },
+  "2456907314_49bc4591c4.jpg": {
+    "BLIP": "a man standing on a boat in the water",
+    "ViT-GPT2": "a man standing on a boat in the water",
+    "GIT": "a man standing on a boat in the water."
+  },
+  "2089350172_dc2cf9fcf6.jpg": {
+    "BLIP": "three dogs in the water",
+    "ViT-GPT2": "two large brown bears swimming in a body of water",
+    "GIT": "a couple of dogs swimming in a body of water."
+  },
+  "3116769029_f5a76f04ba.jpg": {
+    "BLIP": "the boy is wearing a tie",
+    "ViT-GPT2": "a little boy wearing a tie and a shirt",
+    "GIT": "a young boy wearing a green tie and a green tie."
+  },
+  "3600403707_527aa0596e.jpg": {
+    "BLIP": "plants on display at a farmers market",
+    "ViT-GPT2": "a garden filled with lots of green plants",
+    "GIT": "a man and a woman working at a garden center."
+  },
+  "424869823_7aec015d87.jpg": {
+    "BLIP": "the sky is cloudy",
+    "ViT-GPT2": "a young boy sitting on a rock in the middle of a field",
+    "GIT": "a young girl sitting on a hill with a rainbow in the background."
+  },
+  "1105959054_9c3a738096.jpg": {
+    "BLIP": "the wall is made of stone",
+    "ViT-GPT2": "a woman holding a plate of food next to a wall",
+    "GIT": "a young girl painting a picture on a wall."
+  },
+  "2158247955_484f0a1f11.jpg": {
+    "BLIP": "two dogs running in the snow",
+    "ViT-GPT2": "two dogs running across a snow covered field",
+    "GIT": "two dogs running in the snow."
+  },
+  "2287023569_fd7a9c60b8.jpg": {
+    "BLIP": "a dog jumping in the air",
+    "ViT-GPT2": "a dog jumping up to catch a frisbee",
+    "GIT": "a dog jumping up to catch a frisbee."
+  },
+  "2845845721_d0bc113ff7.jpg": {
+    "BLIP": "a man and a woman playing with a kite in a field",
+    "ViT-GPT2": "two people in a field flying a kite",
+    "GIT": "a man and a woman playing frisbee in a field."
+  },
+  "842960985_91daf0d6ec.jpg": {
+    "BLIP": "a man walking down the street with an umbrella",
+    "ViT-GPT2": "a man walking down the street with an umbrella",
+    "GIT": "yellow umbrellas leaning against a concrete wall on a rainy day."
+  },
+  "3365602213_dd3287a633.jpg": {
+    "BLIP": "a boy on a rope",
+    "ViT-GPT2": "a woman standing on top of a wooden pole",
+    "GIT": "a girl climbing a ladder in the sky"
+  },
+  "2259336826_0cb294e1f7.jpg": {
+    "BLIP": "a man walking down the street",
+    "ViT-GPT2": "a man standing next to a woman on a sidewalk",
+    "GIT": "a man in a red and black jacket walking down a snow covered street."
+  }
+}
