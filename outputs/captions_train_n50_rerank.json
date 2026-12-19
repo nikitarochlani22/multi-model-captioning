@@ -1,0 +1,2802 @@
+{
+  "3336211088_4c294a870b.jpg": {
+    "ViT-GPT2+rerank": "people in a market area with an open umbrella",
+    "ViT-GPT2 candidates": [
+      [
+        "a crowd of people walking down a street",
+        0.2605
+      ],
+      [
+        "a girl holding a sign while walking past other people walking by",
+        0.248
+      ],
+      [
+        "people in a market area with an open umbrella",
+        0.3144
+      ],
+      [
+        "people standing in a street",
+        0.2793
+      ],
+      [
+        "people standing in a plaza waiting to go shopping",
+        0.2725
+      ],
+      [
+        "people walking and standing in a street with a few of them carrying their handbags",
+        0.2788
+      ]
+    ],
+    "GIT+rerank": "a group of women standing on a sidewalk.",
+    "GIT candidates": [
+      [
+        "a group of people standing on a city street.",
+        0.2658
+      ],
+      [
+        "a woman wearing a coat walking across a street.",
+        0.2416
+      ],
+      [
+        "some people are outside on the street in the city.",
+        0.2417
+      ],
+      [
+        "people standing around in a plaza as they walk past a store.",
+        0.2698
+      ],
+      [
+        "a crowd of people walking around in a plaza.",
+        0.2681
+      ],
+      [
+        "a group of women standing on a sidewalk.",
+        0.2845
+      ]
+    ]
+  },
+  "1469358746_2a879abaf3.jpg": {
+    "ViT-GPT2+rerank": "a person on a ski chair posing with their dog",
+    "ViT-GPT2 candidates": [
+      [
+        "a man sitting on top of a ski slope with a dog",
+        0.3001
+      ],
+      [
+        "a person on a ski chair posing with their dog",
+        0.3144
+      ],
+      [
+        "man in black and yellow jacket and pants holding a small dog",
+        0.2788
+      ],
+      [
+        "the man is looking for his dog with his backpack",
+        0.2369
+      ],
+      [
+        "man on ski's holding two small dogs behind his back",
+        0.2922
+      ],
+      [
+        "a man and dog sit on the top of a ski slope",
+        0.3009
+      ]
+    ],
+    "GIT+rerank": "a man and dog sitting at the top of a mountain with mountains in the background.",
+    "GIT candidates": [
+      [
+        "a man and his dog sit on a mountain top.",
+        0.3279
+      ],
+      [
+        "a man and dog sitting at the top of a mountain with mountains in the background.",
+        0.3509
+      ],
+      [
+        "man sitting with a dog in the mountains.",
+        0.3104
+      ],
+      [
+        "this dog is the best mountain i ' ve ever met.",
+        0.3051
+      ],
+      [
+        "man and his dog sit on top of the mountain",
+        0.3079
+      ],
+      [
+        "a man and a dog are sitting on a mountain.",
+        0.318
+      ]
+    ]
+  },
+  "2892467862_52a3c67418.jpg": {
+    "ViT-GPT2+rerank": "a man bathing himself in the fountain with a rubber duck",
+    "ViT-GPT2 candidates": [
+      [
+        "a man is spraying water on a flooded street",
+        0.2908
+      ],
+      [
+        "a man in a bathtub drinking water from a pool",
+        0.2733
+      ],
+      [
+        "man in black and white suit and hose spraying water",
+        0.2899
+      ],
+      [
+        "the man is spraying water into a pool of water",
+        0.2945
+      ],
+      [
+        "man standing in wet pool of water and spraying his face",
+        0.298
+      ],
+      [
+        "a man bathing himself in the fountain with a rubber duck",
+        0.3043
+      ]
+    ],
+    "GIT+rerank": "a boy plays with a fountain while playing in the water.",
+    "GIT candidates": [
+      [
+        "a boy playing in a fountain with a dog.",
+        0.3598
+      ],
+      [
+        "a boy plays with a fountain while playing in the water.",
+        0.367
+      ],
+      [
+        "a boy is playing in the water in a fountain.",
+        0.3652
+      ],
+      [
+        "a boy is playing in the water fountain.",
+        0.3659
+      ],
+      [
+        "a young boy playing in the fountain.",
+        0.354
+      ],
+      [
+        "a young boy playing with water gushing out of a fountain.",
+        0.3669
+      ]
+    ]
+  },
+  "478209058_21e2c37c73.jpg": {
+    "ViT-GPT2+rerank": "a snow covered hillside with an overhang of snow",
+    "ViT-GPT2 candidates": [
+      [
+        "a snow covered mountain with a mountain range",
+        0.265
+      ],
+      [
+        "a mountain range with some snow covered ground and hills and trees",
+        0.2626
+      ],
+      [
+        "a snow covered hillside with an overhang of snow",
+        0.2838
+      ],
+      [
+        "the rocky hillside has several rock formations and trees",
+        0.2621
+      ],
+      [
+        "a snow covered mountain with a small hill behind",
+        0.2666
+      ],
+      [
+        "an abandoned mountain range is full of snow",
+        0.2818
+      ]
+    ],
+    "GIT+rerank": "a snow skier is climbing up some rocks.",
+    "GIT candidates": [
+      [
+        "a man riding a snowboard down a snow covered slope.",
+        0.2735
+      ],
+      [
+        "a skier jumps down a large rock wall.",
+        0.3303
+      ],
+      [
+        "a snow skier is climbing up some rocks.",
+        0.3314
+      ],
+      [
+        "a skier is making his way down the snowy mountain",
+        0.28
+      ],
+      [
+        "a skier jumps through a deep snow covered mountain landscape.",
+        0.3005
+      ],
+      [
+        "a person skiing past some big rocks.",
+        0.3307
+      ]
+    ]
+  },
+  "3409947123_a8d07edecf.jpg": {
+    "ViT-GPT2+rerank": "a crowd of people standing around at a carnival",
+    "ViT-GPT2 candidates": [
+      [
+        "a crowd of people standing around at a carnival",
+        0.3393
+      ],
+      [
+        "a person in a yellow uniform standing near other people and food",
+        0.2531
+      ],
+      [
+        "people in a market area with an illuminated light",
+        0.3135
+      ],
+      [
+        "people standing around a food stand",
+        0.3182
+      ],
+      [
+        "people standing around a festival stand in an asian city",
+        0.2932
+      ],
+      [
+        "a crowded stand with many people and a sign for a carnival",
+        0.3273
+      ]
+    ],
+    "GIT+rerank": "a group of people standing at a carnival",
+    "GIT candidates": [
+      [
+        "a group of people standing next to each other.",
+        0.2592
+      ],
+      [
+        "a group of people standing at a carnival",
+        0.3397
+      ],
+      [
+        "some people near a carousel in the middle of a street",
+        0.3211
+      ],
+      [
+        "people standing around a booth at an amusement park.",
+        0.3252
+      ],
+      [
+        "a crowd of people stand in front of some kind of carousel.",
+        0.3361
+      ],
+      [
+        "a busy street with people and an open air amusement park.",
+        0.3109
+      ]
+    ]
+  },
+  "3410899419_4f8dca6f3f.jpg": {
+    "ViT-GPT2+rerank": "young children playing in a pool of water",
+    "ViT-GPT2 candidates": [
+      [
+        "young children playing in a pool of water",
+        0.3183
+      ],
+      [
+        "a girl in a bathtub drinking water from a tub",
+        0.2346
+      ],
+      [
+        "two children play in an underwater fountain together",
+        0.2604
+      ],
+      [
+        "the children are playing with some water balloons",
+        0.2558
+      ],
+      [
+        "people standing in a pond surrounded by water",
+        0.2494
+      ],
+      [
+        "an old bathing hole is full of people bathing",
+        0.2801
+      ]
+    ],
+    "GIT+rerank": "a group of children playing in an outdoor water fountain.",
+    "GIT candidates": [
+      [
+        "a group of children standing around a water fountain.",
+        0.3475
+      ],
+      [
+        "a group of kids standing at a fountain",
+        0.3272
+      ],
+      [
+        "children at an outside waterfall in an urban setting.",
+        0.3353
+      ],
+      [
+        "children play in the water at the fountain",
+        0.3184
+      ],
+      [
+        "children play in a water fountain at the farm",
+        0.3377
+      ],
+      [
+        "a group of children playing in an outdoor water fountain.",
+        0.3527
+      ]
+    ]
+  },
+  "543363241_74d8246fab.jpg": {
+    "ViT-GPT2+rerank": "man in costume walking in the street with a beard and cap",
+    "ViT-GPT2 candidates": [
+      [
+        "a man with a beard and a backpack",
+        0.2845
+      ],
+      [
+        "a man in a suit with an odd look on his face",
+        0.2284
+      ],
+      [
+        "man in black and yellow suit and hat holding a gun",
+        0.2355
+      ],
+      [
+        "the man is dressed in a suit and tie",
+        0.2135
+      ],
+      [
+        "man in costume walking in the street with a beard and cap",
+        0.2852
+      ],
+      [
+        "a man with a beard wearing a mask",
+        0.2693
+      ]
+    ],
+    "GIT+rerank": "a man wearing a black shirt with white key rings on it.",
+    "GIT candidates": [
+      [
+        "a man in a leather jacket holding keys.",
+        0.2975
+      ],
+      [
+        "a man wearing a black shirt with white key rings on it.",
+        0.3102
+      ],
+      [
+        "man wearing an old jacket and some keys and a chains",
+        0.3001
+      ],
+      [
+        "a man is walking on the road with a bunch of key padlocks.",
+        0.2585
+      ],
+      [
+        "a man in a leather jacket with keys on his chest.",
+        0.3025
+      ],
+      [
+        "a man is holding two keys while wearing a jacket.",
+        0.2891
+      ]
+    ]
+  },
+  "2709648336_15455e60b2.jpg": {
+    "ViT-GPT2+rerank": "a dog jumps to catch a frisbee in its mouth",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog jumping in the air to catch a frisbee",
+        0.3215
+      ],
+      [
+        "a person jumping a yellow dog into the air",
+        0.3012
+      ],
+      [
+        "a dog is jumping in the air above people",
+        0.3111
+      ],
+      [
+        "the dog is jumping for the frisbee as onlookers look on",
+        0.277
+      ],
+      [
+        "a dog jumps to catch a frisbee in its mouth",
+        0.3429
+      ],
+      [
+        "a dog jumping up in the air with a frisbee in its mouth",
+        0.3382
+      ]
+    ],
+    "GIT+rerank": "a dog jumps through the air with a frisbee in its mouth.",
+    "GIT candidates": [
+      [
+        "a dog jumping in the air to catch a frisbee.",
+        0.3312
+      ],
+      [
+        "a large brown dog catching a frisbee near a woman.",
+        0.3319
+      ],
+      [
+        "a brown and black dog in the air and a woman with frisbee in her mouth.",
+        0.3321
+      ],
+      [
+        "a dog is in the air as someone is throwing a frisbee.",
+        0.3126
+      ],
+      [
+        "a dog jumps through the air with a frisbee in its mouth.",
+        0.3511
+      ],
+      [
+        "a dog jumping up to catch a frisbee.",
+        0.324
+      ]
+    ]
+  },
+  "3522989916_f20319cc59.jpg": {
+    "ViT-GPT2+rerank": "two dogs play in an open field of grass",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog running with a frisbee in its mouth",
+        0.2912
+      ],
+      [
+        "a dog running across a grass covered field",
+        0.2824
+      ],
+      [
+        "two dogs play in an open field of grass",
+        0.3219
+      ],
+      [
+        "the dog is running for the frisbee as the man prepares to catch it",
+        0.2878
+      ],
+      [
+        "two dogs are playing in the grass and one is jumping",
+        0.3122
+      ],
+      [
+        "a dog and a cat fighting over a frisbee",
+        0.3086
+      ]
+    ],
+    "GIT+rerank": "two dogs playing with each other in a field.",
+    "GIT candidates": [
+      [
+        "two dogs playing with each other in a field.",
+        0.344
+      ],
+      [
+        "two dogs chasing each other in a field.",
+        0.3362
+      ],
+      [
+        "two dogs play and chase in the grass.",
+        0.3186
+      ],
+      [
+        "two dogs playing in the grass with a ball.",
+        0.3197
+      ],
+      [
+        "two dogs playing in a field with grass.",
+        0.3276
+      ],
+      [
+        "a dog is running with another dog in it.",
+        0.3243
+      ]
+    ]
+  },
+  "3289893683_d4cc3ce208.jpg": {
+    "ViT-GPT2+rerank": "two male basketball players in action in a foyer",
+    "ViT-GPT2 candidates": [
+      [
+        "young men playing a game of basketball",
+        0.2469
+      ],
+      [
+        "a man holding a ball while playing basketball",
+        0.2776
+      ],
+      [
+        "two male basketball players in action in a foyer",
+        0.2937
+      ],
+      [
+        "the young men are both jumping up with their arms around each other",
+        0.2002
+      ],
+      [
+        "people standing around a basketball court with their hands in the air",
+        0.2157
+      ],
+      [
+        "an asian man is trying to dribble a ball",
+        0.2286
+      ]
+    ],
+    "GIT+rerank": "person, left, and battle for a loose ball in the first half of their basketball game.",
+    "GIT candidates": [
+      [
+        "person, left, and battle for a loose ball in the first half of their basketball game.",
+        0.311
+      ],
+      [
+        "person, right, passes the ball to person during a tournament game against american football team.",
+        0.2087
+      ],
+      [
+        "person, left, tries to get past person during the first half of a men ' s basketball game.",
+        0.3035
+      ],
+      [
+        "actor attempts to get the ball down the basketball court.",
+        0.2612
+      ],
+      [
+        "person drives for a loose ball with basketball player in a tournament game against person.",
+        0.2951
+      ],
+      [
+        "person looks for a rebound between defenders during a boys basketball game tuesday night.",
+        0.3055
+      ]
+    ]
+  },
+  "2406591500_403f145905.jpg": {
+    "ViT-GPT2+rerank": "a person holding a child walking towards a forest",
+    "ViT-GPT2 candidates": [
+      [
+        "a young boy is playing with a frisbee in a park",
+        0.2851
+      ],
+      [
+        "a person holding a child walking towards a forest",
+        0.308
+      ],
+      [
+        "man in black jeans playing with an orange frisbee",
+        0.2225
+      ],
+      [
+        "the young man is walking along with a frisbee",
+        0.25
+      ],
+      [
+        "man standing in a courtyard surrounded by trees and bushes",
+        0.2207
+      ],
+      [
+        "a boy and a little boy standing in a field of grass",
+        0.2536
+      ]
+    ],
+    "GIT+rerank": "children skateboarding in a garden with fern plants and plants.",
+    "GIT candidates": [
+      [
+        "a couple of kids that are skateboarding in some plants",
+        0.2912
+      ],
+      [
+        "two children are riding skateboards among plants in the jungle.",
+        0.3314
+      ],
+      [
+        "children in an outside garden in an urban setting.",
+        0.3139
+      ],
+      [
+        "children skateboarding in a garden with fern plants and plants.",
+        0.3665
+      ],
+      [
+        "children enjoy a walk in the greenery.",
+        0.3253
+      ],
+      [
+        "a couple of boys that are standing around",
+        0.2262
+      ]
+    ]
+  },
+  "3522076584_7c603d2ac5.jpg": {
+    "ViT-GPT2+rerank": "a person on a bike doing tricks",
+    "ViT-GPT2 candidates": [
+      [
+        "a person riding a bike on a dirt road",
+        0.2609
+      ],
+      [
+        "a person on a bike doing tricks",
+        0.3082
+      ],
+      [
+        "man in black and yellow jumps and performs a trick",
+        0.2393
+      ],
+      [
+        "the man is riding a bicycle with a purple helmet",
+        0.251
+      ],
+      [
+        "man on a bike jumping up in the air",
+        0.2947
+      ],
+      [
+        "a person riding a bicycle while on a bike track",
+        0.2863
+      ]
+    ],
+    "GIT+rerank": "a man flying through the air while riding a bike.",
+    "GIT candidates": [
+      [
+        "a man flying through the air while riding a bike.",
+        0.3247
+      ],
+      [
+        "a rider hanging from a hook over a bicycle",
+        0.3202
+      ],
+      [
+        "flying at an outside bike show",
+        0.3032
+      ],
+      [
+        "this is a picture of a man doing a trick on a bike.",
+        0.2824
+      ],
+      [
+        "a bike upside down in the air.",
+        0.3127
+      ],
+      [
+        "a person is performing stunts on a bike.",
+        0.3224
+      ]
+    ]
+  },
+  "3356642567_f1d92cb81b.jpg": {
+    "ViT-GPT2+rerank": "a child sitting on a tree with a leaf on her face",
+    "ViT-GPT2 candidates": [
+      [
+        "a little girl sitting on a tree branch holding a frisbee",
+        0.3034
+      ],
+      [
+        "a girl holding a tree trunk next to a leaf and branches",
+        0.3039
+      ],
+      [
+        "a girl is sitting in a tree with a frisbee",
+        0.27
+      ],
+      [
+        "the girl is looking for something to eat",
+        0.2489
+      ],
+      [
+        "a girl standing on a tree with her umbrella",
+        0.2604
+      ],
+      [
+        "a child sitting on a tree with a leaf on her face",
+        0.339
+      ]
+    ],
+    "GIT+rerank": "a cute little asian girl hiding among the leaves of a banana tree",
+    "GIT candidates": [
+      [
+        "a little girl standing in a tree with a smile on her face.",
+        0.3148
+      ],
+      [
+        "a cute little asian girl hiding among the leaves of a banana tree",
+        0.3694
+      ],
+      [
+        "a small girl smiles into the camera while climbing a tree.",
+        0.355
+      ],
+      [
+        "a smiling young girl looks at the camera while climbing a tree.",
+        0.3562
+      ],
+      [
+        "a young asian girl hiding in a tree.",
+        0.3554
+      ],
+      [
+        "a little girl smiles for the camera.",
+        0.2737
+      ]
+    ]
+  },
+  "3711664623_ef87105ea7.jpg": {
+    "ViT-GPT2+rerank": "a family posing for a picture on a hillside",
+    "ViT-GPT2 candidates": [
+      [
+        "a family posing for a picture on a hillside",
+        0.2943
+      ],
+      [
+        "a man and a child sitting on rocks next to a river",
+        0.175
+      ],
+      [
+        "two people, one in a green shirt, a boy and a girl pose for a picture",
+        0.2808
+      ],
+      [
+        "the family is relaxing on the rock with their kids",
+        0.2705
+      ],
+      [
+        "people sit on a rock surrounded by mountains",
+        0.2673
+      ],
+      [
+        "an older couple and two children on a hillside",
+        0.2773
+      ]
+    ],
+    "GIT+rerank": "family portrait on the summit.",
+    "GIT candidates": [
+      [
+        "family photo on the summit.",
+        0.3266
+      ],
+      [
+        "family fun on the summit",
+        0.3244
+      ],
+      [
+        "family portrait on the summit.",
+        0.33
+      ],
+      [
+        "this family is spending the afternoon on the mountain top.",
+        0.3107
+      ],
+      [
+        "a family sits on a rock above lake.",
+        0.2922
+      ],
+      [
+        "family photo, with the mountains in the background.",
+        0.3091
+      ]
+    ]
+  },
+  "3120648767_812c72eabe.jpg": {
+    "ViT-GPT2+rerank": "a man riding a dirt bike on top of a dirt field",
+    "ViT-GPT2 candidates": [
+      [
+        "a man riding a dirt bike on top of a dirt field",
+        0.3087
+      ],
+      [
+        "a person on a motor bike doing a flip",
+        0.2985
+      ],
+      [
+        "man in black and yellow outfit doing a trick on a dirt bike",
+        0.2889
+      ],
+      [
+        "the man is riding a dirt bike alone",
+        0.2786
+      ],
+      [
+        "man on his motorcycle in the sand and some bushes",
+        0.2483
+      ],
+      [
+        "a person riding a dirt bike on top of a dirt road",
+        0.282
+      ]
+    ],
+    "GIT+rerank": "a motorcyclist leaps off the ground as it leaps through the sand.",
+    "GIT candidates": [
+      [
+        "a man riding a motorcycle on top of a dirt field.",
+        0.3119
+      ],
+      [
+        "a man wearing helmet riding a motorcycle in the desert.",
+        0.2974
+      ],
+      [
+        "a man riding a motorcycle in the middle of a desert.",
+        0.2935
+      ],
+      [
+        "a motorcyclist leaps off the ground as it leaps through the sand.",
+        0.3401
+      ],
+      [
+        "a motorcyclist in mid air doing a jump in the desert.",
+        0.3257
+      ],
+      [
+        "a man is performing stunts on a motorcycle.",
+        0.3042
+      ]
+    ]
+  },
+  "2540360421_f7c2401da8.jpg": {
+    "ViT-GPT2+rerank": "a man squatting over while climbing a big rock",
+    "ViT-GPT2 candidates": [
+      [
+        "a man that is sitting on a rock",
+        0.2602
+      ],
+      [
+        "a man in a yellow shirt leaning up against a rock",
+        0.2859
+      ],
+      [
+        "man in black and white suit and pants kneeling down on cement slab",
+        0.2226
+      ],
+      [
+        "the man is lying on the rock with his arms crossed",
+        0.2755
+      ],
+      [
+        "man lying on concrete ground surrounded by rocks and bushes",
+        0.2714
+      ],
+      [
+        "a man squatting over while climbing a big rock",
+        0.3411
+      ]
+    ],
+    "GIT+rerank": "a man reaches out for water while climbing.",
+    "GIT candidates": [
+      [
+        "a man climbs up a rock in a cave.",
+        0.3165
+      ],
+      [
+        "this is how you do a mountain climber, not like him!",
+        0.2869
+      ],
+      [
+        "rock climber getting into the face of a mountain stream",
+        0.2951
+      ],
+      [
+        "this guy is making a leap out of a small waterfall.",
+        0.2437
+      ],
+      [
+        "man standing on a rock in front of a waterfall",
+        0.2534
+      ],
+      [
+        "a man reaches out for water while climbing.",
+        0.334
+      ]
+    ]
+  },
+  "3048211972_db71d104c2.jpg": {
+    "ViT-GPT2+rerank": "an industrial area with many piles of rubble",
+    "ViT-GPT2 candidates": [
+      [
+        "a pile of rubble sitting on top of a building",
+        0.3027
+      ],
+      [
+        "lots of old cars sitting on the ground",
+        0.1922
+      ],
+      [
+        "a number of debris in a brick building",
+        0.2976
+      ],
+      [
+        "the dump is empty for workers to work on",
+        0.2818
+      ],
+      [
+        "an abandoned building with a large amount of concrete",
+        0.2331
+      ],
+      [
+        "an industrial area with many piles of rubble",
+        0.3219
+      ]
+    ],
+    "GIT+rerank": "a dog is walking on a pile of rubble.",
+    "GIT candidates": [
+      [
+        "a cat standing on top of a pile of scrap metal.",
+        0.2973
+      ],
+      [
+        "a large brown dog standing on top of a pile of concrete.",
+        0.299
+      ],
+      [
+        "a cat is walking over some metal blocks.",
+        0.2414
+      ],
+      [
+        "a dog is walking on a pile of rubble.",
+        0.3241
+      ],
+      [
+        "a cat standing on top of a concrete block.",
+        0.2329
+      ],
+      [
+        "a dog standing on the roof of a building.",
+        0.2397
+      ]
+    ]
+  },
+  "3482859574_3908de3427.jpg": {
+    "ViT-GPT2+rerank": "two women are dressed in costumes and having fun",
+    "ViT-GPT2 candidates": [
+      [
+        "a woman in a black dress and a man in a white dress",
+        0.2133
+      ],
+      [
+        "two girls in costume standing around an empty street",
+        0.2873
+      ],
+      [
+        "two women are dressed in costumes and having fun",
+        0.2897
+      ],
+      [
+        "the girl is talking on her cellphone with her friend",
+        0.2455
+      ],
+      [
+        "people standing in the street holding a string",
+        0.2264
+      ],
+      [
+        "a woman and man in costumes talking to each other",
+        0.2668
+      ]
+    ],
+    "GIT+rerank": "a couple of women dressed in costumes.",
+    "GIT candidates": [
+      [
+        "a group of women standing next to each other.",
+        0.2346
+      ],
+      [
+        "two woman dressed in black and white are standing near a sidewalk.",
+        0.2595
+      ],
+      [
+        "some ladies are getting ready to use a street fair.",
+        0.2632
+      ],
+      [
+        "a group of women are standing on the street.",
+        0.252
+      ],
+      [
+        "a couple of women dressed in costumes.",
+        0.2847
+      ],
+      [
+        "a group of women standing on a brick walkway.",
+        0.2537
+      ]
+    ]
+  },
+  "430803349_a66c91f64e.jpg": {
+    "ViT-GPT2+rerank": "a black dog in the water and having its mouth open",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog in the water with a frisbee in its mouth",
+        0.3073
+      ],
+      [
+        "a black dog swimming in the water",
+        0.2984
+      ],
+      [
+        "a black dog in the water and having its mouth open",
+        0.316
+      ],
+      [
+        "the black dog is swimming in the water",
+        0.274
+      ],
+      [
+        "a dog in the water holding a frisbee",
+        0.3021
+      ],
+      [
+        "a black dog is in the water with a fish in it's mouth",
+        0.3094
+      ]
+    ],
+    "GIT+rerank": "a black lab dog carries a toy in the water.",
+    "GIT candidates": [
+      [
+        "a dog in the water with a frisbee in its mouth.",
+        0.3093
+      ],
+      [
+        "a black dog runs through a pool of water with a toy.",
+        0.314
+      ],
+      [
+        "a black lab dog carries a toy in the water.",
+        0.3402
+      ],
+      [
+        "a dog is in the water with a toy.",
+        0.3173
+      ],
+      [
+        "a dog in the water with a frisbee in its mouth.",
+        0.3093
+      ],
+      [
+        "a dog is running through water with a toy.",
+        0.3215
+      ]
+    ]
+  },
+  "3356494271_6103d0b556.jpg": {
+    "ViT-GPT2+rerank": "two dogs, one in a green shirt, a black dog, and a gray dog, are walking in the woods",
+    "ViT-GPT2 candidates": [
+      [
+        "two dogs are walking in the woods",
+        0.2992
+      ],
+      [
+        "two dogs stand near a group of people walking",
+        0.3023
+      ],
+      [
+        "two dogs, one in a green shirt, a black dog, and a gray dog, are walking in the woods",
+        0.3163
+      ],
+      [
+        "the family is walking their dog across the road",
+        0.2271
+      ],
+      [
+        "people standing in the middle of a field with a dog",
+        0.2567
+      ],
+      [
+        "a dog and a person walking together in a field",
+        0.2587
+      ]
+    ],
+    "GIT+rerank": "a dog that is sitting on the ground next to a couple of people.",
+    "GIT candidates": [
+      [
+        "a dog that is sitting on the ground next to a couple of people.",
+        0.2843
+      ],
+      [
+        "this dog was also named after a black lab, a grey and black large dog.",
+        0.2665
+      ],
+      [
+        "dogs at the dog show",
+        0.2541
+      ],
+      [
+        "this dog is one of the last pictures of his family.",
+        0.2704
+      ],
+      [
+        "person the dog with his handler",
+        0.2766
+      ],
+      [
+        "a dog is on the ground with a man standing nearby next to it.",
+        0.2825
+      ]
+    ]
+  },
+  "2312984882_bec7849e09.jpg": {
+    "ViT-GPT2+rerank": "two men are playing an interactive video game",
+    "ViT-GPT2 candidates": [
+      [
+        "a man standing next to a woman holding a wii controller",
+        0.2189
+      ],
+      [
+        "a man holding a wii controller",
+        0.2193
+      ],
+      [
+        "two men are playing an interactive video game",
+        0.2367
+      ],
+      [
+        "the man is talking on the phone with his friend",
+        0.2008
+      ],
+      [
+        "people standing around playing a game with remote controllers",
+        0.229
+      ],
+      [
+        "an old man stands in front of a group of people holding a controller",
+        0.229
+      ]
+    ],
+    "GIT+rerank": "a group of men are standing around playing saxophone.",
+    "GIT candidates": [
+      [
+        "a group of men standing next to each other.",
+        0.2472
+      ],
+      [
+        "a band plays during a performance.",
+        0.3025
+      ],
+      [
+        "some guys with their band in the middle and a guy standing at their ankles",
+        0.2773
+      ],
+      [
+        "a group of men are standing around playing saxophone.",
+        0.3526
+      ],
+      [
+        "a group of people that are playing trombone.",
+        0.3001
+      ],
+      [
+        "a group of band playing trumpet together.",
+        0.3086
+      ]
+    ]
+  },
+  "3330675488_8692476a4a.jpg": {
+    "ViT-GPT2+rerank": "two children are riding skis in the snow",
+    "ViT-GPT2 candidates": [
+      [
+        "two people riding skis down a snow covered slope",
+        0.3097
+      ],
+      [
+        "two people on a sled traveling down a snow covered slope",
+        0.3107
+      ],
+      [
+        "two people are on their skis in the snow",
+        0.3089
+      ],
+      [
+        "the girl is pulling a sled with two other kids",
+        0.3179
+      ],
+      [
+        "two children are riding skis in the snow",
+        0.3585
+      ],
+      [
+        "a child and a father riding skis on top of snow covered ground",
+        0.3346
+      ]
+    ],
+    "GIT+rerank": "children learning to ride on sled in the snow.",
+    "GIT candidates": [
+      [
+        "a couple of children riding down a snow covered road.",
+        0.3432
+      ],
+      [
+        "two children ride on a sled through the snow.",
+        0.3479
+      ],
+      [
+        "children learning to ride on sled in the snow.",
+        0.3512
+      ],
+      [
+        "children learning how to ride on a sled.",
+        0.3439
+      ],
+      [
+        "children on sled pulling sleds across snow covered ground.",
+        0.3487
+      ],
+      [
+        "a couple of children ride snowboards down a hill.",
+        0.3195
+      ]
+    ]
+  },
+  "236476706_175081ce18.jpg": {
+    "ViT-GPT2+rerank": "two girls walk down a sidewalk while one of them holds her hand out",
+    "ViT-GPT2 candidates": [
+      [
+        "women walking down a street",
+        0.3472
+      ],
+      [
+        "two girls walk down a sidewalk while one of them holds her hand out",
+        0.3479
+      ],
+      [
+        "two women walking on the street and one carrying a skateboard",
+        0.3222
+      ],
+      [
+        "the girl is walking on the street with her bag",
+        0.2768
+      ],
+      [
+        "people standing on a street holding a skateboard",
+        0.2946
+      ],
+      [
+        "a woman and a young woman crossing a street",
+        0.3169
+      ]
+    ],
+    "GIT+rerank": "a couple of women walking down a street.",
+    "GIT candidates": [
+      [
+        "a couple of women walking down a street.",
+        0.3429
+      ],
+      [
+        "two woman walking down a busy street while carrying a colorful object.",
+        0.3197
+      ],
+      [
+        "some ladies are walking on the side walk and a woman with flowers in her dress",
+        0.3016
+      ],
+      [
+        "people walking down the street holding each other ' s hand.",
+        0.298
+      ],
+      [
+        "two young women walk down the street while carrying kites.",
+        0.2869
+      ],
+      [
+        "a couple of women walking down a street holding hands.",
+        0.3356
+      ]
+    ]
+  },
+  "957230475_48f4285ffe.jpg": {
+    "ViT-GPT2+rerank": "a man and a child kissing",
+    "ViT-GPT2 candidates": [
+      [
+        "a young boy and a young girl smiling for the camera",
+        0.2292
+      ],
+      [
+        "a man and a child kissing",
+        0.308
+      ],
+      [
+        "two boys are enjoying an evening together",
+        0.2572
+      ],
+      [
+        "the man is dressed up like a toddler and is holding a stuffed toy",
+        0.2009
+      ],
+      [
+        "man and woman smiling at the camera and posing for the camera with their mouths open",
+        0.2351
+      ],
+      [
+        "a child and a person wearing glasses smiling",
+        0.2272
+      ]
+    ],
+    "GIT+rerank": "a young boy sharing a funny face with his father",
+    "GIT candidates": [
+      [
+        "a man and a young boy are kissing each other.",
+        0.3193
+      ],
+      [
+        "this boy was surprised by a boy that had been a pain on his face",
+        0.2924
+      ],
+      [
+        "man giving young boy a kiss",
+        0.317
+      ],
+      [
+        "this boy is making friends with each other",
+        0.2288
+      ],
+      [
+        "a young boy sharing a funny face with his father",
+        0.3244
+      ],
+      [
+        "a young boy shares the cheek with his father.",
+        0.3209
+      ]
+    ]
+  },
+  "3603116579_4a28a932e2.jpg": {
+    "ViT-GPT2+rerank": "a baseball player throwing a ball during a game",
+    "ViT-GPT2 candidates": [
+      [
+        "a baseball player throwing a baseball on a field",
+        0.2945
+      ],
+      [
+        "a man throws a baseball off his shoulder",
+        0.2782
+      ],
+      [
+        "a man is throwing a baseball and hitting it",
+        0.2787
+      ],
+      [
+        "the baseball player throws a baseball into the air",
+        0.2825
+      ],
+      [
+        "a baseball player throwing a baseball in a baseball field",
+        0.2911
+      ],
+      [
+        "a baseball player throwing a ball during a game",
+        0.3042
+      ]
+    ],
+    "GIT+rerank": "a baseball player runs to a base on the field.",
+    "GIT candidates": [
+      [
+        "a baseball player throws a pitch during a game.",
+        0.2955
+      ],
+      [
+        "a baseball player runs to a base on the field.",
+        0.3115
+      ],
+      [
+        "person fields a ball during an opening day for sports team.",
+        0.3038
+      ],
+      [
+        "pitcher throws the ball during practice on friday.",
+        0.2808
+      ],
+      [
+        "baseball player throws a pitch in the outfield during a game on sunday.",
+        0.3101
+      ],
+      [
+        "a baseball player throws the ball during a game.",
+        0.3097
+      ]
+    ]
+  },
+  "944788251_a0bcd4b960.jpg": {
+    "ViT-GPT2+rerank": "a woman and her dog are together in a lake",
+    "ViT-GPT2 candidates": [
+      [
+        "a woman walking a dog near a body of water",
+        0.3146
+      ],
+      [
+        "a person on a watercraft with a dog near a river",
+        0.2996
+      ],
+      [
+        "a man is out in the water by a lake",
+        0.271
+      ],
+      [
+        "the girl is walking her dog across the pond",
+        0.2874
+      ],
+      [
+        "a lady standing on a body of water with a dog",
+        0.3132
+      ],
+      [
+        "a woman and her dog are together in a lake",
+        0.3281
+      ]
+    ],
+    "GIT+rerank": "a woman walking her dog at a body of water.",
+    "GIT candidates": [
+      [
+        "a man and a dog walking on a pier.",
+        0.2561
+      ],
+      [
+        "a woman walking her dog at a body of water.",
+        0.3129
+      ],
+      [
+        "man walking dog and a duck",
+        0.2669
+      ],
+      [
+        "this dog is walking on the dock and he is checking in at the duck pond.",
+        0.2792
+      ],
+      [
+        "man and dog looking for birds in lake",
+        0.2894
+      ],
+      [
+        "a dog is walking along a body of water.",
+        0.3059
+      ]
+    ]
+  },
+  "2410618963_fb78307d18.jpg": {
+    "ViT-GPT2+rerank": "the young man is posing for a picture by the graffiti",
+    "ViT-GPT2 candidates": [
+      [
+        "a young man standing on a sidewalk holding a skateboard",
+        0.2483
+      ],
+      [
+        "a person on a street with graffiti",
+        0.2804
+      ],
+      [
+        "man in black and white image standing in front of graffiti",
+        0.2274
+      ],
+      [
+        "the young man is posing for a picture by the graffiti",
+        0.295
+      ],
+      [
+        "man standing in front of graffiti in an art gallery",
+        0.2319
+      ],
+      [
+        "a boy is throwing a frisbee",
+        0.2758
+      ]
+    ],
+    "GIT+rerank": "a young boy running in front of a graffiti covered wall.",
+    "GIT candidates": [
+      [
+        "a young boy running in front of a graffiti covered wall.",
+        0.395
+      ],
+      [
+        "this boy was running around a street corner in the neighborhood of miami",
+        0.2349
+      ],
+      [
+        "my son running and playing in an urban street in washington dc.",
+        0.3292
+      ],
+      [
+        "this boy is running on the sidewalk in front of a mural.",
+        0.3052
+      ],
+      [
+        "a young boy runs near an abandoned building.",
+        0.3664
+      ],
+      [
+        "a young boy running along an unpaved road in the city of manhattan.",
+        0.3524
+      ]
+    ]
+  },
+  "379006645_b9a2886b51.jpg": {
+    "ViT-GPT2+rerank": "a dog standing on a sidewalk near a staircase",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog sitting on a ledge looking out",
+        0.2423
+      ],
+      [
+        "a black dog looking out the window",
+        0.2214
+      ],
+      [
+        "a black and brown dog standing in a fence",
+        0.2721
+      ],
+      [
+        "the black dog is sitting inside of the barred hallway",
+        0.2638
+      ],
+      [
+        "a dog standing on a sidewalk near a staircase",
+        0.3048
+      ],
+      [
+        "a dog sitting on a cement bench in a house",
+        0.247
+      ]
+    ],
+    "GIT+rerank": "a dog walking through a bridge with concrete.",
+    "GIT candidates": [
+      [
+        "a dog is walking down a set of stairs.",
+        0.2905
+      ],
+      [
+        "this is how my dog looked after she was walking in the sunshine!",
+        0.2254
+      ],
+      [
+        "a small dog walking through cement",
+        0.2616
+      ],
+      [
+        "this dog is walking on the stairs to our house",
+        0.2536
+      ],
+      [
+        "a dog walking through a bridge with concrete.",
+        0.3067
+      ],
+      [
+        "a dog is running along an escalator.",
+        0.2788
+      ]
+    ]
+  },
+  "3275527950_41aca690a1.jpg": {
+    "ViT-GPT2+rerank": "two people are washing an empty green field",
+    "ViT-GPT2 candidates": [
+      [
+        "two people in a field with a bunch of watermelons",
+        0.2544
+      ],
+      [
+        "two people in a muddy field spraying water on a muddy field",
+        0.2876
+      ],
+      [
+        "two people are washing an empty green field",
+        0.2937
+      ],
+      [
+        "the children are spraying a green flower with a hose",
+        0.2719
+      ],
+      [
+        "people milling about in a watering hole",
+        0.2689
+      ],
+      [
+        "a child and a father spraying some water on their daughters face",
+        0.2347
+      ]
+    ],
+    "GIT+rerank": "workers planting rice plants in a paddy field.",
+    "GIT candidates": [
+      [
+        "workers planting rice plants in a paddy field.",
+        0.3567
+      ],
+      [
+        "workers working in the fields",
+        0.3116
+      ],
+      [
+        "these ladies are planting young plants in a farm field on the road to the temple.",
+        0.3184
+      ],
+      [
+        "workers planting young plants in a field",
+        0.3223
+      ],
+      [
+        "planting the seedlings for rice plants.",
+        0.333
+      ],
+      [
+        "a couple of women plant plants in a field.",
+        0.3008
+      ]
+    ]
+  },
+  "2635400219_2e1a984fd3.jpg": {
+    "ViT-GPT2+rerank": "a woman in a blue shirt and a boy in a blue shirt",
+    "ViT-GPT2 candidates": [
+      [
+        "a woman in a blue shirt and a boy in a blue shirt",
+        0.3045
+      ],
+      [
+        "a girl in a yellow shirt holding a blue scarf and a man in a blue shirt",
+        0.2906
+      ],
+      [
+        "two people, one wearing a green shirt, a boy with a black coat and blue pants",
+        0.265
+      ],
+      [
+        "the girl is talking to someone wearing a purple shirt",
+        0.2204
+      ],
+      [
+        "two children standing near a wall in their own home",
+        0.2878
+      ],
+      [
+        "an older woman stands in front of a girl holding a child in their hand",
+        0.2954
+      ]
+    ],
+    "GIT+rerank": "a woman and a boy in a blue headscarf",
+    "GIT candidates": [
+      [
+        "a woman and a boy in a blue headscarf",
+        0.3288
+      ],
+      [
+        "mother and son of a village",
+        0.2807
+      ],
+      [
+        "mother and son outside the market",
+        0.2549
+      ],
+      [
+        "this little boy was so cute as they crossed the road in a small village.",
+        0.2533
+      ],
+      [
+        "a young child with a blue shawl is sitting next to a house in the countryside",
+        0.2943
+      ],
+      [
+        "a woman, a local girl, sits at a door waiting for a baby to be served.",
+        0.3131
+      ]
+    ]
+  },
+  "453756106_711c20471a.jpg": {
+    "ViT-GPT2+rerank": "a dog sniffing at a small dog at a soccer field",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog running with a frisbee in its mouth",
+        0.2797
+      ],
+      [
+        "a dog sniffing at a small dog at a soccer field",
+        0.3241
+      ],
+      [
+        "two dogs play in an open field together",
+        0.3089
+      ],
+      [
+        "the dog is running for the frisbee as the man kneels down",
+        0.2731
+      ],
+      [
+        "two dogs are playing with a dog and ball",
+        0.3044
+      ],
+      [
+        "a dog and a cow fighting over a soccer ball",
+        0.3094
+      ]
+    ],
+    "GIT+rerank": "two large brown dogs playing with a white dog",
+    "GIT candidates": [
+      [
+        "two dogs playing with each other in the dirt.",
+        0.3381
+      ],
+      [
+        "two large brown dogs playing with a white dog",
+        0.3434
+      ],
+      [
+        "a small dog and a dog playing in the dirt.",
+        0.3409
+      ],
+      [
+        "a dog biting the top of another dog ' s hind legs.",
+        0.2902
+      ],
+      [
+        "a dog playing with a dog in the dirt.",
+        0.3365
+      ],
+      [
+        "a dog is playing with a small dog",
+        0.3112
+      ]
+    ]
+  },
+  "58357057_dea882479e.jpg": {
+    "ViT-GPT2+rerank": "a person on a mountain with an air of calm and light coming through",
+    "ViT-GPT2 candidates": [
+      [
+        "a mountain range with a person on a snowboard",
+        0.2752
+      ],
+      [
+        "a person on a mountain with an air of calm and light coming through",
+        0.2963
+      ],
+      [
+        "a man is out in the snow flying a ski",
+        0.2316
+      ],
+      [
+        "the shadow of a snow mountain with a mountain view",
+        0.2485
+      ],
+      [
+        "a mountain scene with mountains on both sides of the valley",
+        0.2567
+      ],
+      [
+        "an overview of a person on a mountain",
+        0.2806
+      ]
+    ],
+    "GIT+rerank": "a hiker looks up at mist and fog above a mountain.",
+    "GIT candidates": [
+      [
+        "a person standing on the side of a mountain.",
+        0.2922
+      ],
+      [
+        "a hiker looks up at mist and fog above a mountain.",
+        0.3065
+      ],
+      [
+        "person at the top of the mountain.",
+        0.2725
+      ],
+      [
+        "this is a picture of a man on a mountain",
+        0.2657
+      ],
+      [
+        "a person stands at the top of a mountain.",
+        0.3064
+      ],
+      [
+        "a person standing on the side of a hill.",
+        0.2894
+      ]
+    ]
+  },
+  "3183060123_ea3af6278b.jpg": {
+    "ViT-GPT2+rerank": "a person riding a motorcycle on a race track",
+    "ViT-GPT2 candidates": [
+      [
+        "a person riding a motorcycle on a race track",
+        0.3047
+      ],
+      [
+        "a person on a motor bike doing a flip",
+        0.2588
+      ],
+      [
+        "a man is racing on his motorbike",
+        0.2986
+      ],
+      [
+        "the motorcycle is traveling on the road with a view of a landscape",
+        0.2349
+      ],
+      [
+        "a motorcycle racer riding down the track during a race",
+        0.3006
+      ],
+      [
+        "a motorcyclist is going down a road on a sunny day",
+        0.2543
+      ]
+    ],
+    "GIT+rerank": "a man riding a motorcycle on a track.",
+    "GIT candidates": [
+      [
+        "a person riding a motorcycle on a track.",
+        0.2833
+      ],
+      [
+        "a motorcyclist wearing a black leather jacket riding a motorcycle",
+        0.2485
+      ],
+      [
+        "man wearing a black jacket riding a motorcycle.",
+        0.2563
+      ],
+      [
+        "a motorcyclist riding down the street on a motorcycle.",
+        0.2473
+      ],
+      [
+        "a motorcyclist in full protective gear is riding down a track.",
+        0.2809
+      ],
+      [
+        "a man riding a motorcycle on a track.",
+        0.2945
+      ]
+    ]
+  },
+  "99679241_adc853a5c0.jpg": {
+    "ViT-GPT2+rerank": "a bird standing on a beach near the ocean",
+    "ViT-GPT2 candidates": [
+      [
+        "a large bird standing on top of a beach",
+        0.3097
+      ],
+      [
+        "a bird on a beach with waves",
+        0.294
+      ],
+      [
+        "a bird is standing in the sand by the ocean",
+        0.3059
+      ],
+      [
+        "the large bird is standing on the beach by the water",
+        0.3091
+      ],
+      [
+        "a bird standing on a beach near the ocean",
+        0.3151
+      ],
+      [
+        "a long seagull walks on top of a sandy beach",
+        0.2798
+      ]
+    ],
+    "GIT+rerank": "a heron stands on the shoreline of a beach.",
+    "GIT candidates": [
+      [
+        "a bird standing on a beach next to the ocean.",
+        0.3193
+      ],
+      [
+        "a large crane is standing at the edge of the water.",
+        0.2922
+      ],
+      [
+        "a heron stands on the shoreline of a beach.",
+        0.3586
+      ],
+      [
+        "biological species is seen on the beach at low tide.",
+        0.2657
+      ],
+      [
+        "a bird stands in the water at the beach.",
+        0.3216
+      ],
+      [
+        "a bird standing on the beach near the water.",
+        0.3204
+      ]
+    ]
+  },
+  "3079786914_fe598b0e54.jpg": {
+    "ViT-GPT2+rerank": "two children are playing in a small crib",
+    "ViT-GPT2 candidates": [
+      [
+        "two little girls sitting in a bed with a blue blanket",
+        0.3179
+      ],
+      [
+        "two baby children sit on the top of a bed",
+        0.2992
+      ],
+      [
+        "two little kids in an open suitcase in a room",
+        0.296
+      ],
+      [
+        "the girl is lying on the bed with her dad",
+        0.2343
+      ],
+      [
+        "two children are playing in a small crib",
+        0.3276
+      ],
+      [
+        "a child and a little girl who are inside a tent",
+        0.3211
+      ]
+    ],
+    "GIT+rerank": "two young girls sitting in a ball play area.",
+    "GIT candidates": [
+      [
+        "two young girls sitting in a ball play area.",
+        0.3782
+      ],
+      [
+        "two children sitting in a blue circle",
+        0.3281
+      ],
+      [
+        "these are two babies",
+        0.252
+      ],
+      [
+        "this is a picture of a girl and a small girl",
+        0.2692
+      ],
+      [
+        "two kids in a blue play chair.",
+        0.3163
+      ],
+      [
+        "a young girl sitting on a bouncy ball.",
+        0.292
+      ]
+    ]
+  },
+  "533713001_2d36e93509.jpg": {
+    "ViT-GPT2+rerank": "people sitting around a table with umbrellas",
+    "ViT-GPT2 candidates": [
+      [
+        "people sitting around a table with umbrellas",
+        0.3033
+      ],
+      [
+        "a person sitting on a chair under an umbrella outside",
+        0.2512
+      ],
+      [
+        "people in chairs and an umbrella and a table",
+        0.2923
+      ],
+      [
+        "people sit at tables outside",
+        0.2506
+      ],
+      [
+        "people sit outside on a patio table under umbrella lights",
+        0.2998
+      ],
+      [
+        "an outdoor cafe with open umbrellas",
+        0.2845
+      ]
+    ],
+    "GIT+rerank": "a group of people siting outside at a patio table under a shade umbrella.",
+    "GIT candidates": [
+      [
+        "a group of people sitting around a table.",
+        0.2825
+      ],
+      [
+        "a group of people sitting at a table outdoors",
+        0.3071
+      ],
+      [
+        "people sitting around and eating in an outdoor courtyard area.",
+        0.3046
+      ],
+      [
+        "people sitting around a table at an outdoor cafe.",
+        0.3082
+      ],
+      [
+        "a crowd of people sit around an outdoor table.",
+        0.3062
+      ],
+      [
+        "a group of people siting outside at a patio table under a shade umbrella.",
+        0.3438
+      ]
+    ]
+  },
+  "2785115802_137fa30000.jpg": {
+    "ViT-GPT2+rerank": "a black and white dog swimming in the water",
+    "ViT-GPT2 candidates": [
+      [
+        "a black and white dog swimming in the water",
+        0.3413
+      ],
+      [
+        "a black and white dog laying on top of a white pool",
+        0.2676
+      ],
+      [
+        "a black and white dog swimming in a wave",
+        0.335
+      ],
+      [
+        "the black and white dog is running with his surfboard",
+        0.29
+      ],
+      [
+        "a dog standing on a body of water with his mouth open",
+        0.3114
+      ],
+      [
+        "a black and white dog lying on top of a wave",
+        0.3272
+      ]
+    ],
+    "GIT+rerank": "a black and white dog swimming in the water.",
+    "GIT candidates": [
+      [
+        "a black and white dog swimming in the water.",
+        0.3492
+      ],
+      [
+        "a black and white dog floating on top of a water filled body.",
+        0.343
+      ],
+      [
+        "dog swimming in ocean with his teeth showing.",
+        0.3404
+      ],
+      [
+        "this dog is swimming in the ocean and is swimming.",
+        0.3405
+      ],
+      [
+        "a dog in the water in front of the camera.",
+        0.3225
+      ],
+      [
+        "a dog swimming in the water with a stick.",
+        0.3148
+      ]
+    ]
+  },
+  "2193980605_4221c6474d.jpg": {
+    "ViT-GPT2+rerank": "group of people flying a kite",
+    "ViT-GPT2 candidates": [
+      [
+        "people playing frisbee on a beach",
+        0.2641
+      ],
+      [
+        "group of people flying a kite",
+        0.295
+      ],
+      [
+        "two male basketball players in mid air flying into the air",
+        0.2066
+      ],
+      [
+        "the group is playing a game of frisbee",
+        0.2802
+      ],
+      [
+        "people running in the sand on a beach",
+        0.2506
+      ],
+      [
+        "people jumping up and down while playing with a frisbee",
+        0.2689
+      ]
+    ],
+    "GIT+rerank": "a group of people jumping in the air while holding a frisbee.",
+    "GIT candidates": [
+      [
+        "a group of people jumping in the air to catch a frisbee.",
+        0.3189
+      ],
+      [
+        "a group of people jumping into the air while the beach is on the sand",
+        0.2991
+      ],
+      [
+        "some people are jumping into the air in the desert.",
+        0.3073
+      ],
+      [
+        "people jumping in the air at the desert",
+        0.3199
+      ],
+      [
+        "a group of people jumping in the air while holding a frisbee.",
+        0.3276
+      ],
+      [
+        "a group of friends jumping into the air at a sporting event.",
+        0.2741
+      ]
+    ]
+  },
+  "3043501068_be58ac47e1.jpg": {
+    "ViT-GPT2+rerank": "a man riding a dirt bike on top of a field",
+    "ViT-GPT2 candidates": [
+      [
+        "a man riding a dirt bike on top of a field",
+        0.3103
+      ],
+      [
+        "a person on a motor bike doing a trick",
+        0.2804
+      ],
+      [
+        "man in black and yellow suit doing a trick on a racing motorcycle",
+        0.281
+      ],
+      [
+        "the man is running on his motorcycle with his arms crossed",
+        0.2335
+      ],
+      [
+        "man on a motorcycle jumping up in the air",
+        0.2884
+      ],
+      [
+        "a professional athlete on a dirt bike in a field",
+        0.292
+      ]
+    ],
+    "GIT+rerank": "this motorcycle is one of the best stunts in the world.",
+    "GIT candidates": [
+      [
+        "motorcycle racer in action during the competition.",
+        0.2898
+      ],
+      [
+        "he won his fifth win at the race.",
+        0.249
+      ],
+      [
+        "man in the world of person",
+        0.1975
+      ],
+      [
+        "this motorcycle is one of the best stunts in the world.",
+        0.2969
+      ],
+      [
+        "man rides in the competition",
+        0.2605
+      ],
+      [
+        "athlete won his first competition, and was at the opening event.",
+        0.2391
+      ]
+    ]
+  },
+  "485921585_1974b1577a.jpg": {
+    "ViT-GPT2+rerank": "people on skateboards at a skateboard park",
+    "ViT-GPT2 candidates": [
+      [
+        "a man on a skateboard doing a trick on a ramp",
+        0.2957
+      ],
+      [
+        "a person on a skateboard doing a trick",
+        0.2848
+      ],
+      [
+        "a man is grinding on his board in the air",
+        0.2851
+      ],
+      [
+        "the man is performing a trick on a skateboard",
+        0.2903
+      ],
+      [
+        "people on skateboards at a skateboard park",
+        0.3043
+      ],
+      [
+        "a man riding a skateboard up the side of a ramp",
+        0.2959
+      ]
+    ],
+    "GIT+rerank": "a skateboarder doing stunts on a halfpipe",
+    "GIT candidates": [
+      [
+        "a man riding a bike on top of a ramp.",
+        0.3027
+      ],
+      [
+        "a skateboarder doing a trick off a rail",
+        0.3014
+      ],
+      [
+        "man jumping off a ramp in the skatepark",
+        0.2925
+      ],
+      [
+        "a skateboarder doing stunts on a halfpipe",
+        0.324
+      ],
+      [
+        "a crowd watches a skater doing stunts.",
+        0.317
+      ],
+      [
+        "a man riding a bicycle on top of a ramp.",
+        0.2993
+      ]
+    ]
+  },
+  "316577571_27a0e0253e.jpg": {
+    "ViT-GPT2+rerank": "two black dogs stand in tall grass together",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog and a cat standing in a grassy field",
+        0.2774
+      ],
+      [
+        "two dogs stand together on the grass",
+        0.2826
+      ],
+      [
+        "two black dogs stand in tall grass together",
+        0.2916
+      ],
+      [
+        "the black dog is standing in the grass by itself",
+        0.2545
+      ],
+      [
+        "two dogs standing on a lush green field",
+        0.2905
+      ],
+      [
+        "a dog and a cat standing together in a field",
+        0.2826
+      ]
+    ],
+    "GIT+rerank": "dogs in grassy field with tall grass in background.",
+    "GIT candidates": [
+      [
+        "a black and white dog running through a field of grass.",
+        0.2781
+      ],
+      [
+        "a black and white dog running across a field of grass.",
+        0.2734
+      ],
+      [
+        "dogs in grassy field with tall grass in background.",
+        0.302
+      ],
+      [
+        "a dog is running through the grass with its tongue out.",
+        0.269
+      ],
+      [
+        "a dog chasing a larger dog in a field.",
+        0.2814
+      ],
+      [
+        "a dog runs past two other dogs in a field.",
+        0.281
+      ]
+    ]
+  },
+  "2887750774_920eb171aa.jpg": {
+    "ViT-GPT2+rerank": "a dog runs while diving into the water",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog jumping in the water to catch a frisbee",
+        0.3169
+      ],
+      [
+        "a dog diving into water to retrieve a fish",
+        0.3086
+      ],
+      [
+        "a dog is running in the water by itself",
+        0.3111
+      ],
+      [
+        "the dog is running for the water with his surfboard",
+        0.3021
+      ],
+      [
+        "a dog catching a fish in the water",
+        0.3064
+      ],
+      [
+        "a dog runs while diving into the water",
+        0.3235
+      ]
+    ],
+    "GIT+rerank": "a dog jumping in the water on a beach.",
+    "GIT candidates": [
+      [
+        "a dog jumping in the water on a beach.",
+        0.3455
+      ],
+      [
+        "a dog jumps in the water off the shore",
+        0.3376
+      ],
+      [
+        "a brown and black dog in the water and a beach.",
+        0.3024
+      ],
+      [
+        "a dog is in the water chasing after a small object.",
+        0.3268
+      ],
+      [
+        "a dog jumps through the water onto the beach.",
+        0.3358
+      ],
+      [
+        "a dog jumps into the water to catch a frisbee.",
+        0.3165
+      ]
+    ]
+  },
+  "2701042060_92508ea8fa.jpg": {
+    "ViT-GPT2+rerank": "a dog, and an adult dog walking across a body of water",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog and a dog chasing a duck in the water",
+        0.297
+      ],
+      [
+        "a person dogs a deer and an animal at the water",
+        0.2892
+      ],
+      [
+        "a dog, and an adult dog walking across a body of water",
+        0.307
+      ],
+      [
+        "the dogs are running away from the animal by the water",
+        0.2851
+      ],
+      [
+        "people are watching a brown dog and two black dogs walk",
+        0.2667
+      ],
+      [
+        "a dog and a person walking together with a dog",
+        0.2614
+      ]
+    ],
+    "GIT+rerank": "a dog chasing a ball at a beach",
+    "GIT candidates": [
+      [
+        "a brown and white dog",
+        0.28
+      ],
+      [
+        "a dog chasing a ball at a beach",
+        0.3017
+      ],
+      [
+        "dog at the beach playing in the mud.",
+        0.2859
+      ],
+      [
+        "a dog is seen on a beach.",
+        0.2986
+      ],
+      [
+        "a brown and white dog standing in the sand.",
+        0.2994
+      ],
+      [
+        "a dog standing on the sand next to a ball.",
+        0.2962
+      ]
+    ]
+  },
+  "3098714492_19939e3b19.jpg": {
+    "ViT-GPT2+rerank": "people standing around a bride posing for a picture",
+    "ViT-GPT2 candidates": [
+      [
+        "a bride and groom pose for a picture",
+        0.2665
+      ],
+      [
+        "a wedding reception with bride and groom",
+        0.2756
+      ],
+      [
+        "a number of people dressed in formal attire",
+        0.2937
+      ],
+      [
+        "the bride and groom smile for a picture together",
+        0.2609
+      ],
+      [
+        "people standing around a bride posing for a picture",
+        0.2943
+      ],
+      [
+        "an old fashion bride and groom posing with a newly married man in their wedding dress",
+        0.2462
+      ]
+    ],
+    "GIT+rerank": "a bride and groom standing in front of a group of friends and their groomsmen.",
+    "GIT candidates": [
+      [
+        "a group of people standing next to each other.",
+        0.2862
+      ],
+      [
+        "a large group of people posing for a picture",
+        0.2751
+      ],
+      [
+        "a bride and groom standing in front of a group of friends and their groomsmen.",
+        0.3227
+      ],
+      [
+        "this is a wedding photo of people and their wedding party.",
+        0.3005
+      ],
+      [
+        "a bride and groom posing for a group picture.",
+        0.2895
+      ],
+      [
+        "a group of people standing next to each other.",
+        0.2862
+      ]
+    ]
+  },
+  "804087017_330bcc8c56.jpg": {
+    "ViT-GPT2+rerank": "people sitting on a bench in front of a store",
+    "ViT-GPT2 candidates": [
+      [
+        "people sitting on a bench in front of a store",
+        0.2842
+      ],
+      [
+        "a person sitting on a sidewalk next to a store sign",
+        0.2652
+      ],
+      [
+        "people in a town area with an older gentleman",
+        0.2064
+      ],
+      [
+        "people siting outside a business looking at their phones",
+        0.2477
+      ],
+      [
+        "people sit outside a bar on a city street",
+        0.2757
+      ],
+      [
+        "people sitting and standing in front of a bar",
+        0.2552
+      ]
+    ],
+    "GIT+rerank": "people sit on a bench outside a building on a sidewalk.",
+    "GIT candidates": [
+      [
+        "a couple of people sitting on a bench on a sidewalk.",
+        0.261
+      ],
+      [
+        "two men sitting on a bench on the sidewalk near a street.",
+        0.2733
+      ],
+      [
+        "some people sitting outside of an outdoor restaurant.",
+        0.2634
+      ],
+      [
+        "people sit on a bench outside a building on a sidewalk.",
+        0.2865
+      ],
+      [
+        "a couple sits on a bench in front of a store.",
+        0.2835
+      ],
+      [
+        "a couple of men sit on a bench at a restaurant",
+        0.2242
+      ]
+    ]
+  },
+  "2410320522_d967f0b75c.jpg": {
+    "ViT-GPT2+rerank": "the dog is running for the frisbee as the man prepares to catch it",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog jumping in the air to catch a frisbee",
+        0.2775
+      ],
+      [
+        "a person in a field with a dog playing frisbee with a ball",
+        0.2628
+      ],
+      [
+        "a dog is jumping in the air to catch a frisbee",
+        0.2857
+      ],
+      [
+        "the dog is running for the frisbee as the man prepares to catch it",
+        0.2866
+      ],
+      [
+        "a dog jumps to catch a frisbee in the air",
+        0.2748
+      ],
+      [
+        "a dog and a person catching a frisbee",
+        0.2564
+      ]
+    ],
+    "GIT+rerank": "a dog is playing with three dogs.",
+    "GIT candidates": [
+      [
+        "two dogs playing with a frisbee in a park.",
+        0.282
+      ],
+      [
+        "two large dogs playing with a larger white dog",
+        0.3241
+      ],
+      [
+        "dogs playing with a toy in the yard.",
+        0.2903
+      ],
+      [
+        "this dog is chasing another dog as they walk past it.",
+        0.2866
+      ],
+      [
+        "a couple of dogs playing in a fenced in area.",
+        0.3112
+      ],
+      [
+        "a dog is playing with three dogs.",
+        0.3348
+      ]
+    ]
+  },
+  "3171651115_e07b9d08f6.jpg": {
+    "ViT-GPT2+rerank": "man surfing wave on a large wave in the ocean",
+    "ViT-GPT2 candidates": [
+      [
+        "a man riding a wave on top of a surfboard",
+        0.2858
+      ],
+      [
+        "a person on a surf board riding a wave",
+        0.2853
+      ],
+      [
+        "man in black and yellow wetsuit surfing a small wave",
+        0.2675
+      ],
+      [
+        "the man is surfing on the board with his arms crossed",
+        0.2712
+      ],
+      [
+        "man surfing wave on a large wave in the ocean",
+        0.2867
+      ],
+      [
+        "a surfer on a wave with a big blue sky",
+        0.2744
+      ]
+    ],
+    "GIT+rerank": "a surfer is riding a wave as it is crashing down.",
+    "GIT candidates": [
+      [
+        "a man riding a wave on top of a surfboard.",
+        0.2877
+      ],
+      [
+        "a surfer wearing a black wetsuit riding a very high wave.",
+        0.2864
+      ],
+      [
+        "man in wet suit surfing in an ocean wave.",
+        0.2821
+      ],
+      [
+        "a surfer is riding a wave as it is crashing down.",
+        0.3006
+      ],
+      [
+        "a person on a surfboard in the water.",
+        0.2844
+      ],
+      [
+        "a man is riding the waves in a surfboard.",
+        0.2887
+      ]
+    ]
+  },
+  "3690431163_1d81e19549.jpg": {
+    "ViT-GPT2+rerank": "two people are dressed in costumes and having a conversation",
+    "ViT-GPT2 candidates": [
+      [
+        "a woman in a uniform is standing next to a man in a costume",
+        0.2509
+      ],
+      [
+        "a person in a military uniform with a green scarf and red hair",
+        0.1656
+      ],
+      [
+        "two people are dressed in costumes and having a conversation",
+        0.2558
+      ],
+      [
+        "the girl is talking on the phone with her friend",
+        0.2033
+      ],
+      [
+        "people standing in a costume holding a device",
+        0.2489
+      ],
+      [
+        "an unidentified young man is wearing camouflage with a military officer",
+        0.1742
+      ]
+    ],
+    "GIT+rerank": "a police officer stands next to a woman dressed as zombies.",
+    "GIT candidates": [
+      [
+        "a police officer stands next to a woman dressed as zombies.",
+        0.3801
+      ],
+      [
+        "this woman was dressed up as a clown, and was wearing sunglasses",
+        0.2623
+      ],
+      [
+        "person, who has been in the wild!",
+        0.2036
+      ],
+      [
+        "this woman is dressed up as a clown.",
+        0.2607
+      ],
+      [
+        "person waits for a ride in front.",
+        0.2092
+      ],
+      [
+        "a police officer with the blood blood all over his shoulder, a woman with a hand on her hip, and a large head.",
+        0.3659
+      ]
+    ]
+  },
+  "872135364_8c1e47d163.jpg": {
+    "ViT-GPT2+rerank": "two dogs are fighting in a field of grass",
+    "ViT-GPT2 candidates": [
+      [
+        "a dog laying on the ground with its head on the ground",
+        0.2754
+      ],
+      [
+        "a big brown dog standing next to a large brown dog",
+        0.2797
+      ],
+      [
+        "two dogs are fighting in a field of grass",
+        0.3149
+      ],
+      [
+        "the dog is lying on the ground with his trainer",
+        0.2716
+      ],
+      [
+        "an animal laying on a lush green field",
+        0.2544
+      ],
+      [
+        "an elephant laying on the grass with a dog nearby",
+        0.2914
+      ]
+    ],
+    "GIT+rerank": "a large brown dog standing over a white rhino.",
+    "GIT candidates": [
+      [
+        "a dog is playing with a dog in the grass.",
+        0.2905
+      ],
+      [
+        "a large brown dog standing over a white rhino.",
+        0.312
+      ],
+      [
+        "a dog is playing with an elephant in the grass.",
+        0.2987
+      ],
+      [
+        "this dog is biting another dog as it is fighting",
+        0.3005
+      ],
+      [
+        "a dog playing with a dog in the grass.",
+        0.305
+      ],
+      [
+        "a dog is wrestling with an old dog.",
+        0.3003
+      ]
+    ]
+  },
+  "2052202553_373dad145b.jpg": {
+    "ViT-GPT2+rerank": "a brown dog standing on top of a body of water",
+    "ViT-GPT2 candidates": [
+      [
+        "a brown dog standing on top of a body of water",
+        0.3549
+      ],
+      [
+        "a brown dog swimming on the shore",
+        0.3505
+      ],
+      [
+        "a brown dog and its dog in a river",
+        0.3049
+      ],
+      [
+        "the dog is running away from the water",
+        0.3044
+      ],
+      [
+        "a dog standing on a body of water with his mouth open",
+        0.3332
+      ],
+      [
+        "a dog is standing in the water with a raft",
+        0.3098
+      ]
+    ],
+    "GIT+rerank": "a brown dog in shallow water near a shore.",
+    "GIT candidates": [
+      [
+        "a dog is wading in the water near the shore.",
+        0.3575
+      ],
+      [
+        "a dog standing in a lake looking out into the water.",
+        0.3067
+      ],
+      [
+        "a brown dog in shallow water near a shore.",
+        0.3649
+      ],
+      [
+        "a dog is standing in the middle of a large lake.",
+        0.3332
+      ],
+      [
+        "a dog in a lake in front of some trees",
+        0.3056
+      ],
+      [
+        "a dog is wading in the water at a beach.",
+        0.3323
+      ]
+    ]
+  }
+}

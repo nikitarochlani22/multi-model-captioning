@@ -1,0 +1,5 @@
+variant,BLEU-4,METEOR,ROUGE-L,CIDEr,CLIP (chooser B/32),CLIP (judge L/14),unsupported frisbee,avg length
+ViT-GPT2,0.224,0.213,0.488,0.667,0.72,0.557,8,9.64
+ViT-GPT2+rerank,0.184,0.204,0.446,0.595,0.773,0.607,1,9.78
+GIT,0.269,0.241,0.493,0.785,0.775,0.625,3,9.6
+GIT+rerank,0.222,0.211,0.47,0.675,0.83,0.683,1,9.96
