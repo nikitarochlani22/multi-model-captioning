@@ -1,0 +1,4671 @@
+{
+  "2874984466_1aafec2c9f.jpg": {
+    "sheep": 0.998,
+    "sports ball": 0.887,
+    "dog": 0.999
+  },
+  "519228867_2fd25e38d4.jpg": {
+    "person": 0.997
+  },
+  "3163198309_bbfe504f0a.jpg": {
+    "person": 0.996,
+    "skis": 0.974
+  },
+  "2599444370_9e40103027.jpg": {
+    "dog": 0.997
+  },
+  "2344412916_9a5a9b1c82.jpg": {
+    "bench": 0.973,
+    "car": 0.976,
+    "person": 1.0,
+    "handbag": 0.349,
+    "dog": 0.878,
+    "frisbee": 0.326,
+    "bus": 0.444
+  },
+  "3542771548_fcb8fa0cba.jpg": {
+    "person": 0.998,
+    "horse": 1.0
+  },
+  "900144365_03cd1899e3.jpg": {
+    "person": 1.0,
+    "handbag": 0.504,
+    "frisbee": 0.971,
+    "cell phone": 0.634,
+    "backpack": 0.623
+  },
+  "2196107384_361d73a170.jpg": {
+    "baseball bat": 0.817,
+    "person": 0.999
+  },
+  "2456907314_49bc4591c4.jpg": {
+    "boat": 0.978,
+    "person": 0.999
+  },
+  "2089350172_dc2cf9fcf6.jpg": {
+    "dog": 0.997
+  },
+  "3116769029_f5a76f04ba.jpg": {
+    "carrot": 0.345,
+    "horse": 0.556,
+    "person": 0.996
+  },
+  "3600403707_527aa0596e.jpg": {
+    "potted plant": 0.991,
+    "person": 0.999
+  },
+  "424869823_7aec015d87.jpg": {
+    "sports ball": 0.996,
+    "person": 0.999
+  },
+  "1105959054_9c3a738096.jpg": {
+    "knife": 0.304,
+    "person": 1.0
+  },
+  "2158247955_484f0a1f11.jpg": {
+    "dog": 0.999
+  },
+  "2287023569_fd7a9c60b8.jpg": {
+    "truck": 0.941,
+    "dog": 0.999,
+    "car": 0.687
+  },
+  "2845845721_d0bc113ff7.jpg": {
+    "baseball glove": 0.616,
+    "kite": 0.402,
+    "frisbee": 0.822,
+    "person": 1.0
+  },
+  "842960985_91daf0d6ec.jpg": {
+    "umbrella": 0.736,
+    "person": 0.999,
+    "handbag": 0.389,
+    "parking meter": 0.971
+  },
+  "3365602213_dd3287a633.jpg": {
+    "person": 0.992,
+    "bicycle": 0.378
+  },
+  "2259336826_0cb294e1f7.jpg": {
+    "truck": 0.606,
+    "car": 0.916,
+    "person": 0.999,
+    "traffic light": 0.993
+  },
+  "3242263536_a436f19257.jpg": {
+    "skateboard": 0.943,
+    "person": 0.998
+  },
+  "2630806789_6835bbae95.jpg": {
+    "boat": 0.992,
+    "person": 0.988
+  },
+  "2946016853_ceca4f5a07.jpg": {
+    "person": 0.962,
+    "dog": 0.993,
+    "frisbee": 0.997
+  },
+  "2301379282_5fbcf230d1.jpg": {
+    "book": 0.917,
+    "person": 0.998,
+    "bed": 0.521,
+    "clock": 0.926,
+    "couch": 0.897,
+    "remote": 0.917
+  },
+  "3042483842_beb23828b9.jpg": {
+    "person": 0.999,
+    "bottle": 0.93
+  },
+  "3295671644_0e10891b6d.jpg": {
+    "dog": 0.999
+  },
+  "2127207912_9298824e66.jpg": {
+    "backpack": 0.991,
+    "person": 0.995
+  },
+  "484896012_7787d04f41.jpg": {
+    "sports ball": 0.999,
+    "person": 1.0
+  },
+  "2399219552_bbba0a9a59.jpg": {
+    "sports ball": 0.999,
+    "person": 0.999
+  },
+  "241345844_69e1c22464.jpg": {
+    "person": 0.994,
+    "cell phone": 0.871,
+    "baseball glove": 0.583,
+    "handbag": 0.385
+  },
+  "2394857899_76bfdf720b.jpg": {
+    "person": 0.999
+  },
+  "3276895962_c053263d01.jpg": {
+    "dog": 1.0
+  },
+  "3471571540_b4ab77f20d.jpg": {
+    "dog": 1.0,
+    "person": 0.999
+  },
+  "2266144051_614b2d62b0.jpg": {
+    "bicycle": 0.993,
+    "backpack": 0.721,
+    "suitcase": 0.426,
+    "person": 0.999
+  },
+  "3243094580_ccd01679f5.jpg": {
+    "car": 0.999,
+    "person": 0.999,
+    "backpack": 0.947,
+    "handbag": 0.713,
+    "bicycle": 0.998
+  },
+  "1193116658_c0161c35b5.jpg": {
+    "person": 0.999,
+    "handbag": 0.46,
+    "bicycle": 0.988,
+    "skateboard": 0.475
+  },
+  "3150315970_8f045c41a4.jpg": {
+    "person": 0.964,
+    "tie": 0.959
+  },
+  "2864634088_d087494dff.jpg": {
+    "bicycle": 0.98,
+    "person": 0.998
+  },
+  "3259231890_16fe167b31.jpg": {
+    "person": 0.998,
+    "cell phone": 0.613,
+    "tv": 0.706
+  },
+  "3338474677_7376e426c2.jpg": {
+    "car": 0.409,
+    "traffic light": 0.998,
+    "handbag": 0.801,
+    "bicycle": 0.999,
+    "person": 0.999
+  },
+  "3350785999_462f333c44.jpg": {
+    "person": 0.99,
+    "cell phone": 0.781,
+    "backpack": 0.536
+  },
+  "518251319_40e031e818.jpg": {
+    "traffic light": 0.654,
+    "person": 0.994,
+    "backpack": 0.897,
+    "bicycle": 0.85
+  },
+  "2428086758_bce4733f7e.jpg": {
+    "dog": 0.999
+  },
+  "2574509968_e4692ae169.jpg": {
+    "cup": 0.616,
+    "person": 1.0,
+    "cell phone": 0.611
+  },
+  "3254640083_eb34b8edfe.jpg": {
+    "skateboard": 0.314,
+    "teddy bear": 0.422,
+    "person": 0.999
+  },
+  "3260191163_6c1551eee8.jpg": {
+    "dog": 0.971
+  },
+  "2326730558_75c20e5033.jpg": {
+    "dog": 0.981
+  },
+  "3106883334_419f3fb16f.jpg": {
+    "dog": 0.999
+  },
+  "2695962887_a1647c567b.jpg": {
+    "person": 0.998,
+    "dog": 0.999
+  },
+  "3703413486_3c682732a0.jpg": {
+    "person": 0.999,
+    "bus": 0.62,
+    "truck": 0.972,
+    "kite": 0.435
+  },
+  "1835511273_790eaae6e6.jpg": {
+    "cup": 0.95,
+    "person": 0.999,
+    "sports ball": 0.957
+  },
+  "2712352554_1cafd32812.jpg": {
+    "person": 0.999,
+    "skateboard": 1.0
+  },
+  "485738889_c2a00876a6.jpg": {
+    "umbrella": 0.59,
+    "tie": 0.443,
+    "person": 0.986
+  },
+  "2972864304_481aeffe50.jpg": {
+    "person": 0.997,
+    "apple": 0.522
+  },
+  "3532782283_341f0381a3.jpg": {
+    "person": 1.0
+  },
+  "414568315_5adcfc23c0.jpg": {
+    "chair": 0.326,
+    "scissors": 0.702,
+    "bowl": 0.974,
+    "person": 0.985,
+    "refrigerator": 0.622
+  },
+  "207930963_af3a2f1784.jpg": {
+    "backpack": 0.839,
+    "horse": 0.72,
+    "person": 1.0
+  },
+  "2441629086_52f68eb316.jpg": {
+    "bottle": 0.963,
+    "person": 1.0,
+    "cup": 0.996
+  },
+  "3564543247_05cdbc31cf.jpg": {
+    "person": 0.998
+  },
+  "3274691778_94bb57bba3.jpg": {
+    "person": 0.998,
+    "surfboard": 0.714
+  },
+  "1432179046_8e3d75cf81.jpg": {
+    "car": 0.999,
+    "skateboard": 0.409,
+    "person": 0.999,
+    "truck": 0.335
+  },
+  "109738916_236dc456ac.jpg": {
+    "motorcycle": 0.994,
+    "person": 0.99
+  },
+  "1321949151_77b77b4617.jpg": {
+    "cell phone": 0.796,
+    "couch": 0.946,
+    "person": 0.999,
+    "laptop": 0.841,
+    "handbag": 0.354,
+    "backpack": 0.667,
+    "remote": 0.33
+  },
+  "2773400732_5b65a25857.jpg": {
+    "baseball glove": 0.964,
+    "person": 0.999
+  },
+  "2894850774_2d530040a1.jpg": {
+    "handbag": 0.9,
+    "suitcase": 0.758,
+    "person": 0.999
+  },
+  "3074265400_bf9e10621e.jpg": {
+    "handbag": 0.915,
+    "person": 0.997,
+    "potted plant": 0.7,
+    "kite": 0.981
+  },
+  "2203449950_e51d0f9065.jpg": {
+    "person": 0.999,
+    "frisbee": 0.918
+  },
+  "3583903436_028b06c489.jpg": {
+    "bicycle": 0.832,
+    "person": 0.982
+  },
+  "2496370758_a3fbc49837.jpg": {
+    "horse": 0.996
+  },
+  "3514179514_cbc3371b92.jpg": {
+    "chair": 0.985,
+    "sports ball": 0.999,
+    "person": 1.0,
+    "car": 0.75,
+    "baseball glove": 0.905
+  },
+  "3319489465_c65c91e4f2.jpg": {
+    "person": 0.997,
+    "horse": 0.998
+  },
+  "247778426_fd59734130.jpg": {
+    "dog": 0.999
+  },
+  "2500567791_101d5ddee3.jpg": {
+    "cow": 0.997,
+    "dog": 0.925
+  },
+  "33108590_d685bfe51c.jpg": {
+    "handbag": 0.658,
+    "bottle": 0.471,
+    "person": 0.999,
+    "scissors": 0.563,
+    "car": 0.679,
+    "cake": 0.783,
+    "knife": 0.372,
+    "spoon": 0.78
+  },
+  "3429142249_d09a32e291.jpg": {
+    "skis": 0.99,
+    "person": 1.0
+  },
+  "3426789838_8771f0ed56.jpg": {
+    "chair": 0.989,
+    "person": 0.998,
+    "boat": 0.394
+  },
+  "2782433864_5a0c311d87.jpg": {
+    "dog": 0.999
+  },
+  "3544573946_e03aebbfde.jpg": {
+    "truck": 0.826,
+    "car": 0.993,
+    "person": 1.0,
+    "cell phone": 0.862
+  },
+  "2232518012_8cb0bbc43b.jpg": {
+    "horse": 0.778,
+    "cow": 0.766,
+    "person": 0.999
+  },
+  "3337461409_e4e317853d.jpg": {
+    "sheep": 0.999
+  },
+  "2267819545_446c5a3e18.jpg": {
+    "person": 0.999,
+    "chair": 0.952,
+    "bottle": 0.302,
+    "tv": 0.443,
+    "remote": 0.378
+  },
+  "3012513414_86180c44cb.jpg": {
+    "skis": 0.954,
+    "person": 0.994
+  },
+  "3315726723_64c9b0a945.jpg": {
+    "person": 0.998,
+    "teddy bear": 0.884
+  },
+  "3421177332_a05741cfa4.jpg": {
+    "person": 0.999,
+    "cell phone": 0.962,
+    "clock": 0.533,
+    "car": 0.514,
+    "truck": 0.91,
+    "airplane": 0.401
+  },
+  "3584561689_b6eb24dd70.jpg": {
+    "person": 0.998,
+    "kite": 0.571,
+    "sports ball": 0.988
+  },
+  "3104400277_1524e4f758.jpg": {
+    "motorcycle": 0.997,
+    "person": 0.999
+  },
+  "1056249424_ef2a2e041c.jpg": {
+    "person": 1.0,
+    "sports ball": 0.44
+  },
+  "3484820303_7be0e914b4.jpg": {
+    "handbag": 0.995,
+    "umbrella": 0.999,
+    "backpack": 0.566,
+    "person": 0.994,
+    "bicycle": 0.997
+  },
+  "3474912569_7165dc1d06.jpg": {
+    "person": 1.0,
+    "handbag": 0.963,
+    "chair": 0.387,
+    "backpack": 0.479,
+    "cell phone": 0.837
+  },
+  "2473737724_355599a263.jpg": {
+    "tennis racket": 0.955,
+    "bench": 0.868,
+    "person": 0.999
+  },
+  "3172283002_3c0fc624de.jpg": {
+    "person": 0.983,
+    "handbag": 0.606
+  },
+  "2271264741_aa8f73f87c.jpg": {
+    "dog": 0.999
+  },
+  "451326127_2d95a2e1c2.jpg": {
+    "dog": 0.994
+  },
+  "2222559267_6fd31e3941.jpg": {
+    "traffic light": 0.953,
+    "car": 0.998,
+    "person": 1.0,
+    "cell phone": 0.724,
+    "truck": 0.788
+  },
+  "3726170067_094cc1b7e5.jpg": {
+    "banana": 0.972,
+    "person": 0.999
+  },
+  "488089932_c3a5fa4140.jpg": {
+    "chair": 0.995,
+    "person": 0.998,
+    "handbag": 0.896,
+    "frisbee": 0.935,
+    "bus": 0.858,
+    "traffic light": 0.339,
+    "tennis racket": 0.624
+  },
+  "2256320794_0286c31bfa.jpg": {
+    "dog": 1.0
+  },
+  "429851331_b248ca01cd.jpg": {
+    "dog": 1.0,
+    "frisbee": 0.998
+  },
+  "452345346_afe1248586.jpg": {
+    "dog": 0.975
+  },
+  "1263126002_881ebd7ac9.jpg": {
+    "couch": 0.972,
+    "bowl": 0.437,
+    "chair": 0.412,
+    "person": 0.981,
+    "bed": 0.493
+  },
+  "3342822192_082f932ef2.jpg": {
+    "person": 0.973,
+    "motorcycle": 0.406
+  },
+  "3286111436_891ae7dab9.jpg": {
+    "person": 0.999,
+    "tie": 0.941,
+    "sports ball": 0.999
+  },
+  "2863027424_9c75105660.jpg": {
+    "bicycle": 0.997,
+    "person": 0.999
+  },
+  "278002800_3817135105.jpg": {
+    "handbag": 0.958,
+    "person": 0.999,
+    "pizza": 0.997
+  },
+  "293879742_5fe0ffd894.jpg": {
+    "dog": 0.999
+  },
+  "3681414069_71ba164f71.jpg": {
+    "dog": 0.914,
+    "frisbee": 0.655,
+    "sheep": 0.985
+  },
+  "431410325_f4916b5460.jpg": {
+    "bird": 0.559
+  },
+  "472661386_723aae880b.jpg": {
+    "book": 0.975,
+    "person": 0.998,
+    "chair": 0.307,
+    "bench": 0.403,
+    "tie": 0.52
+  },
+  "3085973779_29f44fbdaa.jpg": {
+    "donut": 0.956,
+    "person": 0.999
+  },
+  "2694890967_7c7a89de16.jpg": {
+    "person": 0.998,
+    "chair": 0.658,
+    "umbrella": 0.987,
+    "handbag": 0.341
+  },
+  "276699720_fe6718fd03.jpg": {
+    "person": 1.0,
+    "motorcycle": 0.997
+  },
+  "825918657_d92f1761f4.jpg": {
+    "frisbee": 1.0,
+    "car": 0.996,
+    "dog": 1.0,
+    "person": 0.999
+  },
+  "2911919938_6bb6587a36.jpg": {
+    "toilet": 0.518,
+    "bottle": 0.904,
+    "person": 0.999
+  },
+  "1277185009_06478dd457.jpg": {
+    "backpack": 0.977,
+    "person": 1.0
+  },
+  "261490838_2f3ac98b12.jpg": {
+    "dog": 0.98,
+    "sheep": 0.992
+  },
+  "3090593241_93a975fe2b.jpg": {
+    "handbag": 0.977,
+    "person": 0.999,
+    "suitcase": 0.59,
+    "backpack": 0.479,
+    "cell phone": 0.532
+  },
+  "3471841031_a949645ba8.jpg": {
+    "backpack": 0.61,
+    "handbag": 0.496,
+    "bird": 0.996,
+    "bench": 0.829,
+    "person": 0.999,
+    "bottle": 0.997
+  },
+  "3696246123_99d4d10140.jpg": {
+    "dog": 0.999,
+    "sports ball": 0.974
+  },
+  "3604383863_5e387cb8e6.jpg": {
+    "tie": 0.927,
+    "person": 0.996,
+    "cell phone": 0.908,
+    "backpack": 0.424,
+    "car": 0.628
+  },
+  "2775249812_f4db95e818.jpg": {
+    "person": 0.999
+  },
+  "3362049454_ea0c22e57b.jpg": {
+    "dog": 1.0
+  },
+  "3047749814_621ed0786b.jpg": {
+    "backpack": 0.644,
+    "person": 1.0
+  },
+  "3319177177_130a72b8ae.jpg": {
+    "skateboard": 0.996,
+    "person": 0.998,
+    "bicycle": 0.997,
+    "bench": 0.512
+  },
+  "1884727806_d84f209868.jpg": {
+    "person": 0.996,
+    "baseball bat": 0.47
+  },
+  "241346434_0527ea1c07.jpg": {
+    "person": 0.999,
+    "sports ball": 0.994,
+    "baseball bat": 0.329
+  },
+  "3456862740_7550bcddc2.jpg": {
+    "motorcycle": 0.973,
+    "person": 0.988
+  },
+  "1343426964_cde3fb54e8.jpg": {
+    "surfboard": 0.97,
+    "person": 0.998
+  },
+  "3216926094_bc975e84b9.jpg": {
+    "dog": 0.994,
+    "frisbee": 0.995
+  },
+  "309687244_4bdf3b591f.jpg": {
+    "cell phone": 0.923,
+    "person": 1.0
+  },
+  "241345656_861aacefde.jpg": {
+    "tie": 0.936,
+    "person": 0.998,
+    "bottle": 0.842,
+    "handbag": 0.311,
+    "chair": 0.306
+  },
+  "3262793378_773b21ec19.jpg": {
+    "person": 1.0,
+    "bicycle": 0.811
+  },
+  "3435648640_b2f68efb78.jpg": {
+    "dog": 0.999
+  },
+  "3540515072_8c951b738b.jpg": {
+    "dog": 0.999
+  },
+  "247619370_a01fb21dd3.jpg": {
+    "handbag": 0.931,
+    "person": 0.999,
+    "bench": 0.997
+  },
+  "3119903318_d032141839.jpg": {
+    "person": 0.999,
+    "handbag": 0.425
+  },
+  "514036362_5f2b9b7314.jpg": {
+    "car": 0.989,
+    "person": 0.999,
+    "truck": 0.321
+  },
+  "2218609886_892dcd6915.jpg": {
+    "toothbrush": 0.965,
+    "person": 0.999
+  },
+  "3222702477_34d2d24f1f.jpg": {
+    "person": 1.0,
+    "sports ball": 0.999,
+    "backpack": 0.481
+  },
+  "278002875_d011ae9dc5.jpg": {
+    "handbag": 0.864,
+    "person": 1.0,
+    "bottle": 0.982
+  },
+  "3244171699_ace4b5d999.jpg": {
+    "spoon": 0.99,
+    "cup": 0.994,
+    "bowl": 0.993,
+    "chair": 0.995,
+    "person": 0.999,
+    "knife": 0.866,
+    "dining table": 0.985
+  },
+  "2696636252_91ef1491ea.jpg": {
+    "car": 0.998,
+    "skateboard": 0.62,
+    "person": 0.999,
+    "motorcycle": 0.491,
+    "bench": 0.37
+  },
+  "3067971348_69af5bb309.jpg": {
+    "person": 0.998,
+    "bicycle": 0.995,
+    "traffic light": 0.854
+  },
+  "3547499166_67fb4af4ea.jpg": {
+    "tie": 0.942,
+    "person": 0.999
+  },
+  "2557922709_24d2a9655a.jpg": {
+    "umbrella": 0.343,
+    "person": 0.974
+  },
+  "857914283_270d7d1c87.jpg": {
+    "bed": 0.969,
+    "person": 0.999
+  },
+  "3025438110_40af7e6a80.jpg": {
+    "frisbee": 0.834,
+    "person": 1.0
+  },
+  "1975531316_8b00eeaaf7.jpg": {
+    "person": 0.998,
+    "dog": 0.999
+  },
+  "3146232740_df3da0163b.jpg": {
+    "dog": 0.811
+  },
+  "2598979962_c01811cfca.jpg": {
+    "sports ball": 0.999,
+    "person": 1.0,
+    "tennis racket": 0.998
+  },
+  "3376439178_159e4126de.jpg": {
+    "skis": 0.962,
+    "person": 0.998
+  },
+  "3525417522_7beb617f8b.jpg": {
+    "cell phone": 0.47,
+    "person": 0.996,
+    "dog": 0.999
+  },
+  "385186343_464f5fc186.jpg": {
+    "book": 0.819,
+    "person": 0.404,
+    "dog": 0.998
+  },
+  "1048710776_bb5b0a5c7c.jpg": {
+    "person": 0.999,
+    "kite": 0.973,
+    "backpack": 0.93
+  },
+  "2906054175_e33af79522.jpg": {
+    "person": 0.999,
+    "surfboard": 0.725,
+    "car": 0.935,
+    "traffic light": 0.445
+  },
+  "3433470650_a8b1c27173.jpg": {
+    "handbag": 0.865,
+    "person": 0.999,
+    "umbrella": 0.857,
+    "backpack": 0.781,
+    "tie": 0.336,
+    "cup": 0.657,
+    "cell phone": 0.419
+  },
+  "3234719720_5bb2fc5ffa.jpg": {
+    "person": 0.995
+  },
+  "2982928615_06db40f4cd.jpg": {
+    "dog": 1.0
+  },
+  "2086534745_1e4ab80078.jpg": {
+    "person": 0.998,
+    "surfboard": 0.999
+  },
+  "3627011534_485f667b10.jpg": {
+    "person": 0.999
+  },
+  "172097783_292c5413d8.jpg": {
+    "surfboard": 0.897,
+    "person": 0.998
+  },
+  "2265096094_8cc34d669c.jpg": {
+    "cow": 0.363,
+    "person": 0.997
+  },
+  "2847859796_4d9cb0d31f.jpg": {
+    "person": 0.971
+  },
+  "2192802444_b14bb87b95.jpg": {
+    "person": 0.998,
+    "surfboard": 0.935
+  },
+  "101654506_8eb26cfb60.jpg": {
+    "dog": 1.0
+  },
+  "3589052481_059e5e2c37.jpg": {
+    "cell phone": 0.98,
+    "person": 0.994
+  },
+  "3305767464_d64a336f60.jpg": {
+    "person": 0.997,
+    "motorcycle": 0.786,
+    "hot dog": 0.97,
+    "bottle": 0.952
+  },
+  "2992614450_b5a6692239.jpg": {
+    "person": 0.976,
+    "bicycle": 0.724
+  },
+  "3457460673_800d7f7dd9.jpg": {
+    "chair": 0.818,
+    "cell phone": 0.54,
+    "person": 0.991
+  },
+  "3373870185_f79163fa51.jpg": {
+    "bird": 0.999
+  },
+  "2868575889_2c030aa8ae.jpg": {
+    "car": 0.613,
+    "person": 1.0,
+    "skateboard": 1.0
+  },
+  "2690538407_7ca157be85.jpg": {
+    "bird": 0.934,
+    "person": 1.0
+  },
+  "1096395242_fc69f0ae5a.jpg": {
+    "suitcase": 0.914,
+    "sports ball": 0.895,
+    "person": 1.0,
+    "backpack": 0.967,
+    "hair drier": 0.982
+  },
+  "3333826465_9c84c1b3c6.jpg": {
+    "person": 0.999
+  },
+  "3334300164_e75e0479ae.jpg": {
+    "surfboard": 0.998,
+    "person": 0.999
+  },
+  "483136916_16976f4902.jpg": {
+    "sports ball": 0.354,
+    "dog": 0.999
+  },
+  "2085726719_a57a75dbe5.jpg": {
+    "cup": 0.996,
+    "cell phone": 0.976,
+    "person": 0.995
+  },
+  "400851260_5911898657.jpg": {
+    "person": 1.0
+  },
+  "2423856014_8df0e7f656.jpg": {
+    "person": 1.0
+  },
+  "111497985_38e9f88856.jpg": {
+    "car": 0.361,
+    "person": 1.0
+  },
+  "599366440_a238e805cf.jpg": {
+    "potted plant": 0.988,
+    "dog": 0.999,
+    "sports ball": 0.616
+  },
+  "3156991513_3bf03333d8.jpg": {
+    "skis": 0.437,
+    "horse": 0.322,
+    "person": 0.966
+  },
+  "2346401538_f5e8da66fc.jpg": {
+    "person": 0.999
+  },
+  "611910909_4f8e43e070.jpg": {
+    "person": 0.877
+  },
+  "1464120327_d90279ca3a.jpg": {
+    "cake": 0.95,
+    "donut": 0.712,
+    "person": 0.997,
+    "train": 0.611,
+    "bench": 0.562
+  },
+  "1313961775_824b87d155.jpg": {
+    "boat": 0.371,
+    "person": 0.997,
+    "surfboard": 0.425
+  },
+  "3490597800_8f94f7d353.jpg": {
+    "boat": 0.648,
+    "dog": 0.999
+  },
+  "2211593099_4a4f1c85d2.jpg": {
+    "person": 0.998,
+    "scissors": 0.807
+  },
+  "1921398767_771743bf4e.jpg": {
+    "boat": 0.32,
+    "kite": 0.513,
+    "dog": 0.999
+  },
+  "99171998_7cc800ceef.jpg": {
+    "person": 0.999,
+    "backpack": 0.984,
+    "clock": 0.816
+  },
+  "3472703856_568d9778b5.jpg": {
+    "sports ball": 0.486,
+    "person": 0.999
+  },
+  "3199645963_a681fe04f8.jpg": {
+    "chair": 0.986,
+    "person": 0.999,
+    "umbrella": 0.945
+  },
+  "3319899418_4bcf1b00d8.jpg": {
+    "person": 0.998,
+    "snowboard": 0.996
+  },
+  "2985679744_75a7102aab.jpg": {
+    "cell phone": 0.965,
+    "book": 0.857,
+    "bus": 0.304,
+    "person": 0.999,
+    "chair": 0.819
+  },
+  "242109387_e497277e07.jpg": {
+    "chair": 0.978,
+    "person": 0.999
+  },
+  "2488795251_c108c77b13.jpg": {
+    "person": 0.997,
+    "tie": 0.353
+  },
+  "448916362_17f3f1d0e1.jpg": {
+    "dog": 0.999
+  },
+  "2353102255_67d9d2e40a.jpg": {
+    "couch": 0.887,
+    "sports ball": 0.999,
+    "dog": 0.999
+  },
+  "3351667632_00f586a30c.jpg": {
+    "person": 0.999,
+    "handbag": 0.377,
+    "backpack": 0.507,
+    "tie": 0.477,
+    "cell phone": 0.974
+  },
+  "418667611_b9995000f4.jpg": {
+    "surfboard": 0.991,
+    "person": 0.998
+  },
+  "763577068_4b96ed768b.jpg": {
+    "person": 0.995,
+    "horse": 0.959
+  },
+  "3234890865_bb3c316968.jpg": {
+    "person": 0.99,
+    "skateboard": 0.907
+  },
+  "146577645_91b570c0d0.jpg": {
+    "surfboard": 0.972,
+    "person": 0.997
+  },
+  "3247693965_845b3b4349.jpg": {
+    "backpack": 0.304,
+    "dog": 0.998,
+    "bowl": 0.728
+  },
+  "3286198467_8880be127e.jpg": {
+    "frisbee": 0.792,
+    "dog": 0.999
+  },
+  "275516348_cbccebc125.jpg": {
+    "dog": 1.0
+  },
+  "632251903_b36701a5e9.jpg": {
+    "person": 1.0
+  },
+  "2519812011_f85c3b5cb5.jpg": {
+    "person": 1.0,
+    "car": 0.993,
+    "traffic light": 0.726,
+    "bench": 0.698,
+    "umbrella": 0.905
+  },
+  "3211316116_a2462e327d.jpg": {
+    "surfboard": 0.982,
+    "person": 0.999
+  },
+  "3369258147_03db257f0f.jpg": {
+    "potted plant": 0.995,
+    "person": 0.998,
+    "chair": 0.996,
+    "backpack": 0.739,
+    "tv": 0.84,
+    "couch": 0.93
+  },
+  "525887861_4cc7a1beca.jpg": {
+    "skateboard": 1.0,
+    "handbag": 0.937,
+    "person": 1.0
+  },
+  "3652584682_5b5c43e445.jpg": {
+    "bird": 0.93,
+    "person": 0.999,
+    "frisbee": 0.785
+  },
+  "2716903793_fb7a3d8ba6.jpg": {
+    "bottle": 0.591,
+    "bicycle": 0.906,
+    "person": 1.0
+  },
+  "2303016989_0deb96c8d9.jpg": {
+    "frisbee": 0.911,
+    "dog": 0.998
+  },
+  "1191338263_a4fa073154.jpg": {
+    "chair": 0.807,
+    "handbag": 0.982,
+    "tv": 0.992,
+    "person": 1.0,
+    "umbrella": 0.942,
+    "bench": 0.346
+  },
+  "3579842996_3a62ec1bc7.jpg": {
+    "person": 1.0
+  },
+  "3565021218_d2bc1aa644.jpg": {
+    "bed": 0.989,
+    "person": 0.999
+  },
+  "2765747519_2b851e01d6.jpg": {
+    "person": 0.979,
+    "refrigerator": 0.309
+  },
+  "1859726819_9a793b3b44.jpg": {
+    "person": 0.999,
+    "refrigerator": 0.579,
+    "tie": 0.985
+  },
+  "318667317_108c402140.jpg": {
+    "handbag": 0.884,
+    "traffic light": 0.995,
+    "person": 1.0,
+    "car": 0.935
+  },
+  "2812590023_50182bc417.jpg": {
+    "person": 0.999,
+    "car": 0.528,
+    "backpack": 0.969,
+    "traffic light": 0.982,
+    "truck": 0.897
+  },
+  "350588129_6aef7b7fe2.jpg": {
+    "handbag": 0.793,
+    "dog": 0.995,
+    "person": 0.993
+  },
+  "3072730593_b7322d2e05.jpg": {
+    "person": 0.998,
+    "handbag": 0.308
+  },
+  "453473508_682c0a7189.jpg": {
+    "dog": 0.999
+  },
+  "3551447084_becc6a4666.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.999
+  },
+  "2877637572_641cd29901.jpg": {
+    "frisbee": 0.985,
+    "dog": 1.0
+  },
+  "2589241160_3832440850.jpg": {
+    "cow": 0.793,
+    "dog": 0.999
+  },
+  "2980118787_2099de53ec.jpg": {
+    "person": 0.999,
+    "bicycle": 0.997
+  },
+  "2272823323_3b7291cd47.jpg": {
+    "backpack": 0.95,
+    "person": 0.999
+  },
+  "1121416483_c7902d0d49.jpg": {
+    "person": 0.998,
+    "bed": 0.995
+  },
+  "3533775651_9d7e93dacf.jpg": {
+    "person": 0.999,
+    "handbag": 0.993,
+    "car": 1.0,
+    "traffic light": 0.986
+  },
+  "2887103049_a867e74358.jpg": {
+    "bowl": 0.971,
+    "person": 0.999,
+    "skateboard": 1.0,
+    "tie": 0.453,
+    "potted plant": 0.494
+  },
+  "3171250845_5ae0d2a8bc.jpg": {
+    "person": 0.978,
+    "dog": 0.997
+  },
+  "2913207978_9e9624e249.jpg": {
+    "person": 1.0,
+    "motorcycle": 0.907,
+    "bus": 0.997,
+    "cell phone": 0.327
+  },
+  "3697675767_97796334e4.jpg": {
+    "motorcycle": 0.996,
+    "person": 0.999
+  },
+  "365584746_681f33fa46.jpg": {
+    "person": 0.986,
+    "backpack": 0.844,
+    "motorcycle": 0.482
+  },
+  "2873648844_8efc7d78f1.jpg": {
+    "dog": 0.999,
+    "frisbee": 0.901
+  },
+  "518610439_b64ab21c02.jpg": {
+    "surfboard": 0.507,
+    "person": 1.0,
+    "frisbee": 0.991
+  },
+  "3025315215_a5d367971a.jpg": {
+    "frisbee": 0.635,
+    "dog": 0.998
+  },
+  "2363100645_c3423a0433.jpg": {
+    "bed": 0.965,
+    "potted plant": 0.783,
+    "person": 0.996
+  },
+  "3613264553_97b687f172.jpg": {
+    "dog": 0.999
+  },
+  "3235542079_2fcf4951a1.jpg": {
+    "skis": 0.766,
+    "person": 0.992
+  },
+  "3620492762_7f6a9b4746.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.999
+  },
+  "1174525839_7c1e6cfa86.jpg": {
+    "person": 1.0
+  },
+  "3329169877_175cb16845.jpg": {
+    "snowboard": 0.998,
+    "person": 1.0
+  },
+  "3461110860_37ef15af8e.jpg": {
+    "person": 1.0,
+    "handbag": 0.328,
+    "cell phone": 0.996,
+    "umbrella": 0.761
+  },
+  "3422219732_3d0be52cc3.jpg": {
+    "skis": 0.987,
+    "backpack": 0.968,
+    "person": 0.999
+  },
+  "3726076549_0efb38854b.jpg": {
+    "person": 0.999,
+    "car": 0.447,
+    "bicycle": 0.998
+  },
+  "494921598_af73bda568.jpg": {
+    "person": 0.99
+  },
+  "3198962089_e647d1b0cd.jpg": {
+    "surfboard": 0.782,
+    "person": 0.998
+  },
+  "2097489021_ca1b9f5c3b.jpg": {
+    "person": 0.996,
+    "vase": 0.565
+  },
+  "3517362674_0f5296de19.jpg": {
+    "umbrella": 0.739,
+    "person": 0.995
+  },
+  "3251648670_9339943ba2.jpg": {
+    "person": 0.999,
+    "umbrella": 0.811,
+    "bench": 0.959,
+    "surfboard": 0.56,
+    "dining table": 0.61
+  },
+  "496380034_d22aeeedb3.jpg": {
+    "dog": 0.999,
+    "sports ball": 0.998
+  },
+  "2884092603_786b53a74b.jpg": {
+    "person": 0.997
+  },
+  "2708686056_1b8f356264.jpg": {
+    "person": 0.999,
+    "surfboard": 0.375
+  },
+  "3628017876_4ac27e687b.jpg": {
+    "sports ball": 0.97,
+    "baseball glove": 0.708,
+    "person": 0.998
+  },
+  "2100909581_b7dde5b704.jpg": {
+    "frisbee": 0.308,
+    "dog": 0.999
+  },
+  "3255482333_5bcee79f7e.jpg": {
+    "backpack": 0.897,
+    "skis": 0.935,
+    "person": 0.992
+  },
+  "140526326_da07305c1c.jpg": {
+    "person": 0.997
+  },
+  "2062607137_dac194ad02.jpg": {
+    "dog": 0.999
+  },
+  "3217893350_57be430d06.jpg": {
+    "person": 1.0
+  },
+  "2909811789_ed8f3fd972.jpg": {
+    "person": 0.998,
+    "truck": 0.864,
+    "fire hydrant": 0.731,
+    "bench": 0.716,
+    "car": 0.998,
+    "bus": 0.999,
+    "bicycle": 0.979,
+    "traffic light": 0.336
+  },
+  "2699733386_c346c87ea6.jpg": {
+    "dog": 1.0
+  },
+  "3472066410_065b4f99d3.jpg": {
+    "car": 0.998,
+    "person": 1.0
+  },
+  "247637795_fdf26a03cf.jpg": {
+    "person": 0.999,
+    "boat": 0.982
+  },
+  "2710698257_2e4ca8dd44.jpg": {
+    "person": 1.0
+  },
+  "2663794355_e726ec7e05.jpg": {
+    "person": 0.999,
+    "backpack": 0.906,
+    "handbag": 0.581
+  },
+  "505929313_7668f021ab.jpg": {
+    "dog": 0.991,
+    "frisbee": 0.722
+  },
+  "448658518_eec0b648a6.jpg": {
+    "traffic light": 0.996,
+    "fire hydrant": 0.374,
+    "person": 1.0
+  },
+  "505944126_f9a6ab8944.jpg": {
+    "dog": 1.0
+  },
+  "517102724_a0f3069156.jpg": {
+    "dog": 1.0
+  },
+  "2937942758_712be5c610.jpg": {
+    "bicycle": 0.972,
+    "person": 0.999,
+    "car": 0.993,
+    "clock": 0.922,
+    "handbag": 0.968
+  },
+  "3595992258_6f192e6ae7.jpg": {
+    "dog": 0.999
+  },
+  "1837976956_3c45d0f9b8.jpg": {
+    "cell phone": 0.982,
+    "person": 0.989,
+    "backpack": 0.341
+  },
+  "2354540393_a149722680.jpg": {
+    "bed": 0.871,
+    "person": 1.0,
+    "wine glass": 0.33,
+    "remote": 0.92
+  },
+  "3500829879_a643818d84.jpg": {
+    "person": 0.923,
+    "motorcycle": 0.998
+  },
+  "3163323414_d1ce127aa6.jpg": {
+    "clock": 0.394,
+    "person": 1.0,
+    "handbag": 0.33
+  },
+  "1079274291_9aaf896cc1.jpg": {
+    "bed": 0.983,
+    "person": 0.996
+  },
+  "3639547922_0b00fed5cd.jpg": {
+    "skateboard": 0.973,
+    "boat": 0.593,
+    "person": 0.994
+  },
+  "3437273677_47d4462974.jpg": {
+    "fork": 0.998,
+    "person": 0.999,
+    "cup": 0.993,
+    "chair": 0.77,
+    "dining table": 0.911,
+    "knife": 0.983,
+    "bowl": 0.985,
+    "spoon": 0.96,
+    "tie": 0.852
+  },
+  "3609032038_005c789f64.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.984
+  },
+  "3183883750_b6acc40397.jpg": {
+    "chair": 0.849,
+    "handbag": 0.985,
+    "person": 0.999,
+    "book": 0.946
+  },
+  "2102315758_a9148a842f.jpg": {
+    "frisbee": 0.451,
+    "person": 0.999
+  },
+  "3634828052_3b6aeda7d6.jpg": {
+    "car": 0.995,
+    "person": 1.0,
+    "cell phone": 0.922,
+    "handbag": 0.844,
+    "stop sign": 0.633,
+    "parking meter": 0.446,
+    "truck": 0.596
+  },
+  "3155400369_69e3d6d70f.jpg": {
+    "person": 1.0,
+    "backpack": 0.564,
+    "boat": 0.972,
+    "bottle": 0.655,
+    "cup": 0.893,
+    "handbag": 0.461,
+    "airplane": 0.64
+  },
+  "3591094476_b61acd63d6.jpg": {
+    "dog": 1.0,
+    "person": 0.999,
+    "umbrella": 0.435
+  },
+  "3560125106_691c292893.jpg": {
+    "cell phone": 0.314,
+    "person": 0.926,
+    "truck": 0.809,
+    "car": 0.967,
+    "dog": 0.919
+  },
+  "2935649082_1ca60180c6.jpg": {
+    "person": 0.997,
+    "surfboard": 0.99,
+    "boat": 0.622
+  },
+  "948196883_e190a483b1.jpg": {
+    "person": 1.0,
+    "handbag": 0.992,
+    "bench": 0.404
+  },
+  "2641770481_c98465ff35.jpg": {
+    "boat": 0.996,
+    "cell phone": 0.399,
+    "person": 1.0
+  },
+  "3126225245_96cd2c053f.jpg": {
+    "person": 0.999,
+    "skateboard": 0.835,
+    "cell phone": 0.409
+  },
+  "3515904775_f8acc5909e.jpg": {
+    "frisbee": 0.638,
+    "dog": 0.998
+  },
+  "3293751640_d81a6f3a0c.jpg": {
+    "person": 0.999
+  },
+  "3188044631_ca3a9cc737.jpg": {
+    "cell phone": 0.605,
+    "potted plant": 0.324,
+    "sports ball": 0.957,
+    "handbag": 0.959,
+    "person": 1.0
+  },
+  "3174228611_6cf9d2266b.jpg": {
+    "chair": 0.68,
+    "person": 0.999,
+    "tv": 0.398,
+    "sports ball": 1.0
+  },
+  "3263741906_6e4508d1c8.jpg": {
+    "dog": 0.999
+  },
+  "3232030272_b2480a5fe7.jpg": {
+    "truck": 0.954,
+    "person": 1.0,
+    "handbag": 0.992,
+    "hot dog": 0.612,
+    "car": 0.877,
+    "backpack": 0.665
+  },
+  "3259992164_94600858b3.jpg": {
+    "handbag": 0.94,
+    "person": 0.998,
+    "bench": 0.91
+  },
+  "2980348138_91cc6f6d0f.jpg": {
+    "skateboard": 0.713,
+    "backpack": 0.34,
+    "person": 0.998
+  },
+  "2867736861_43c9487a65.jpg": {
+    "sports ball": 0.96,
+    "dog": 1.0
+  },
+  "2314722788_6262c3aa40.jpg": {
+    "dog": 0.998
+  },
+  "502884177_25939ac000.jpg": {
+    "person": 0.993,
+    "truck": 0.595,
+    "car": 0.993
+  },
+  "1302657647_46b36c0d66.jpg": {
+    "person": 0.999
+  },
+  "3211581957_df2f7e2236.jpg": {
+    "person": 0.995,
+    "horse": 0.999
+  },
+  "1917265421_aeccf1ca38.jpg": {
+    "person": 0.997,
+    "car": 0.969,
+    "handbag": 0.884,
+    "dog": 0.496,
+    "truck": 0.703
+  },
+  "3558251719_3af5ae2d02.jpg": {
+    "person": 1.0,
+    "dog": 0.995,
+    "kite": 0.904
+  },
+  "420355149_f2076770df.jpg": {
+    "couch": 0.563,
+    "book": 0.952,
+    "scissors": 0.73,
+    "bed": 0.96,
+    "person": 0.998
+  },
+  "3503689049_63212220be.jpg": {
+    "person": 1.0
+  },
+  "3565598162_56044bc2f7.jpg": {
+    "person": 0.999,
+    "handbag": 0.903,
+    "bottle": 0.988,
+    "chair": 0.641,
+    "dog": 0.554,
+    "tie": 0.972
+  },
+  "241345905_5826a72da1.jpg": {
+    "person": 0.999,
+    "clock": 0.484,
+    "baseball glove": 0.351,
+    "baseball bat": 0.852
+  },
+  "2218519240_cac5aab53c.jpg": {
+    "person": 0.996
+  },
+  "3326086533_23a0a54a8e.jpg": {
+    "frisbee": 1.0,
+    "dog": 0.999
+  },
+  "307321761_606fc91673.jpg": {
+    "person": 0.998,
+    "dog": 0.998,
+    "car": 0.906,
+    "truck": 0.742
+  },
+  "2644430445_47c985a2ee.jpg": {
+    "person": 0.984,
+    "cell phone": 0.995,
+    "handbag": 0.909,
+    "backpack": 0.42
+  },
+  "3640870001_acbd1d5ceb.jpg": {
+    "frisbee": 0.832,
+    "elephant": 0.909
+  },
+  "3504479370_ff2d89a043.jpg": {
+    "person": 0.999,
+    "umbrella": 0.987,
+    "stop sign": 0.521
+  },
+  "3368865171_597d51cdd5.jpg": {
+    "person": 0.999,
+    "chair": 0.981,
+    "bicycle": 0.994,
+    "handbag": 0.354
+  },
+  "3014773357_f66bd09290.jpg": {
+    "bird": 0.979
+  },
+  "1952896009_cee8147c90.jpg": {
+    "handbag": 0.985,
+    "stop sign": 0.997,
+    "person": 0.996
+  },
+  "2857609295_16aaa85293.jpg": {
+    "person": 0.991,
+    "umbrella": 0.975,
+    "chair": 0.318,
+    "frisbee": 0.999,
+    "dog": 1.0
+  },
+  "241347700_ef2451d256.jpg": {
+    "person": 0.999,
+    "cell phone": 0.998
+  },
+  "1359101233_16c2c150e3.jpg": {
+    "dog": 0.999
+  },
+  "2475162978_2c51048dca.jpg": {
+    "sports ball": 0.995,
+    "person": 0.999
+  },
+  "3594566537_55bd712fdb.jpg": {
+    "surfboard": 0.996,
+    "person": 0.999
+  },
+  "2508313118_524e93d48c.jpg": {
+    "frisbee": 0.983,
+    "dog": 0.514
+  },
+  "421706022_1ddb6a7a78.jpg": {
+    "person": 0.999,
+    "teddy bear": 0.92,
+    "wine glass": 0.311,
+    "backpack": 0.724
+  },
+  "3247500085_c4f641aa84.jpg": {
+    "bottle": 0.511,
+    "chair": 0.831,
+    "person": 0.851,
+    "bowl": 0.376
+  },
+  "3677239603_95865a9073.jpg": {
+    "handbag": 0.991,
+    "person": 0.999,
+    "kite": 0.325
+  },
+  "1303727828_d1052ee341.jpg": {
+    "chair": 0.958,
+    "person": 0.999,
+    "handbag": 0.684
+  },
+  "2284239186_c827f4defa.jpg": {
+    "chair": 0.989,
+    "potted plant": 0.922,
+    "tv": 0.456,
+    "dog": 0.999
+  },
+  "3459858555_c3f0087a72.jpg": {
+    "bird": 0.425
+  },
+  "3533922605_a2b1e276f6.jpg": {
+    "backpack": 0.892,
+    "bench": 0.569,
+    "person": 0.998
+  },
+  "3636055584_65a60426f8.jpg": {
+    "sports ball": 0.997,
+    "person": 0.998,
+    "baseball bat": 0.912,
+    "tennis racket": 0.676
+  },
+  "2183967273_d182e18cf6.jpg": {
+    "person": 0.924,
+    "tv": 0.999,
+    "car": 0.486,
+    "teddy bear": 0.991,
+    "dog": 0.999
+  },
+  "3231751379_10ebf7150c.jpg": {
+    "baseball glove": 0.456,
+    "person": 0.997
+  },
+  "1304100320_c8990a1539.jpg": {
+    "horse": 0.658,
+    "dog": 0.897
+  },
+  "2194797921_96af7a9467.jpg": {
+    "backpack": 0.996,
+    "person": 1.0,
+    "cell phone": 0.975
+  },
+  "2685139184_4ff45e0f76.jpg": {
+    "handbag": 0.339,
+    "umbrella": 0.976,
+    "person": 0.999,
+    "bowl": 0.643,
+    "car": 0.972,
+    "truck": 0.913,
+    "cup": 0.985,
+    "dining table": 0.867,
+    "book": 0.429,
+    "motorcycle": 0.996
+  },
+  "2653552905_4301449235.jpg": {
+    "person": 0.999
+  },
+  "872622575_ba1d3632cc.jpg": {
+    "person": 0.964
+  },
+  "319185571_56162796da.jpg": {
+    "dog": 1.0
+  },
+  "3484906808_ee20714408.jpg": {
+    "tie": 0.51,
+    "handbag": 0.986,
+    "person": 0.999
+  },
+  "3618504267_d7eaa495d0.jpg": {
+    "dog": 0.997,
+    "person": 0.999,
+    "handbag": 0.941,
+    "sheep": 0.928
+  },
+  "3466891862_9afde75568.jpg": {
+    "dog": 1.0
+  },
+  "272156850_c4445a53f4.jpg": {
+    "skateboard": 0.981,
+    "person": 1.0
+  },
+  "365759754_6cf7068c9a.jpg": {
+    "dog": 0.974
+  },
+  "2635483351_bc1a8273aa.jpg": {
+    "couch": 0.967,
+    "chair": 0.825,
+    "person": 0.998,
+    "dog": 0.958
+  },
+  "2870875612_2cbb9e4a3c.jpg": {
+    "boat": 0.976,
+    "dog": 0.992
+  },
+  "2949337912_beba55698b.jpg": {
+    "person": 1.0,
+    "surfboard": 0.999
+  },
+  "111766423_4522d36e56.jpg": {
+    "bird": 0.999,
+    "person": 0.999
+  },
+  "3708266246_97a033fcc7.jpg": {
+    "cup": 0.657,
+    "chair": 0.312,
+    "dog": 0.984
+  },
+  "56489627_e1de43de34.jpg": {
+    "backpack": 0.942,
+    "person": 0.999,
+    "horse": 0.999
+  },
+  "1263801010_5c74bf1715.jpg": {
+    "person": 0.999
+  },
+  "2883099128_0b056eed9e.jpg": {
+    "sports ball": 0.999,
+    "tennis racket": 0.471,
+    "person": 1.0
+  },
+  "2282043629_91b7831352.jpg": {
+    "backpack": 0.353,
+    "skis": 0.938,
+    "snowboard": 0.94,
+    "person": 0.999
+  },
+  "684255145_db3f8e3e46.jpg": {
+    "person": 0.998
+  },
+  "3401039304_424ffc7dbf.jpg": {
+    "person": 0.999,
+    "chair": 0.977,
+    "suitcase": 0.62
+  },
+  "965444691_fe7e85bf0e.jpg": {
+    "person": 0.994
+  },
+  "3614582606_16bd88dab2.jpg": {
+    "person": 0.978
+  },
+  "700884207_d3ec546494.jpg": {
+    "bed": 0.962,
+    "person": 0.994
+  },
+  "3269895626_7b253c82ed.jpg": {
+    "motorcycle": 0.919,
+    "elephant": 0.344
+  },
+  "2389107995_ec756f3514.jpg": {
+    "dog": 0.997
+  },
+  "505062117_a70b4e10ab.jpg": {
+    "sports ball": 0.514,
+    "dog": 0.999
+  },
+  "3247052319_da8aba1983.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.924
+  },
+  "337793983_ac5b2e848e.jpg": {
+    "cup": 0.993,
+    "dining table": 0.792,
+    "bench": 0.614,
+    "chair": 0.995,
+    "person": 1.0,
+    "laptop": 0.998
+  },
+  "3295391572_cbfde03a10.jpg": {
+    "suitcase": 0.764,
+    "handbag": 0.392,
+    "person": 0.999,
+    "bench": 0.896
+  },
+  "2512682478_b67cc525c7.jpg": {
+    "cell phone": 0.601,
+    "person": 0.99
+  },
+  "2708634088_a4686be24c.jpg": {
+    "dog": 0.998
+  },
+  "174466741_329a52b2fe.jpg": {
+    "person": 0.998
+  },
+  "200771289_31902164a7.jpg": {
+    "person": 1.0,
+    "backpack": 0.973,
+    "handbag": 0.399,
+    "umbrella": 0.892
+  },
+  "2169951750_495820a215.jpg": {
+    "dog": 0.998
+  },
+  "241347214_5f19e7998c.jpg": {
+    "person": 0.99,
+    "baseball glove": 0.962
+  },
+  "1271210445_7f7ecf3791.jpg": {
+    "dining table": 0.787,
+    "person": 0.994,
+    "bowl": 0.987,
+    "wine glass": 0.997,
+    "cake": 0.991
+  },
+  "2707835735_6537b27e8f.jpg": {
+    "person": 0.997
+  },
+  "3722572342_6904d11d52.jpg": {
+    "car": 0.885,
+    "boat": 0.895
+  },
+  "485245061_5a5de43e20.jpg": {
+    "backpack": 0.974,
+    "person": 0.998
+  },
+  "522652105_a89f1cf260.jpg": {
+    "apple": 0.483,
+    "person": 0.994
+  },
+  "1989145280_3b54452188.jpg": {
+    "cell phone": 0.325,
+    "tie": 0.465,
+    "person": 0.999
+  },
+  "2302516347_26054442f9.jpg": {
+    "handbag": 0.994,
+    "backpack": 0.422,
+    "person": 1.0
+  },
+  "3030962048_f71948226c.jpg": {
+    "truck": 0.897,
+    "motorcycle": 0.984,
+    "car": 0.524,
+    "cup": 0.984,
+    "person": 0.999
+  },
+  "1141718391_24164bf1b1.jpg": {
+    "backpack": 0.355,
+    "person": 0.999,
+    "tie": 0.308
+  },
+  "2839807428_efe42423f2.jpg": {
+    "chair": 0.956,
+    "person": 0.999,
+    "sports ball": 0.843,
+    "dog": 0.988,
+    "frisbee": 0.999
+  },
+  "3285214689_f0219e9671.jpg": {
+    "person": 0.996,
+    "sports ball": 1.0
+  },
+  "3593220756_5c416c3ceb.jpg": {
+    "surfboard": 0.999,
+    "person": 0.999
+  },
+  "3221036999_3f7b152d8a.jpg": {
+    "skateboard": 0.999,
+    "person": 0.998
+  },
+  "2324917982_f3db8c11e9.jpg": {
+    "person": 0.997
+  },
+  "2196050115_e236d91f52.jpg": {
+    "dining table": 0.964,
+    "person": 1.0
+  },
+  "2782850287_1408f7ec43.jpg": {
+    "person": 0.976,
+    "boat": 0.73
+  },
+  "2427558437_3e839056d7.jpg": {
+    "dog": 1.0
+  },
+  "2313822078_282dc07531.jpg": {
+    "person": 0.973,
+    "elephant": 0.652
+  },
+  "3427023324_f1f6504bf4.jpg": {
+    "person": 0.999,
+    "couch": 0.769
+  },
+  "3454621502_73af6742fb.jpg": {
+    "person": 0.654,
+    "dog": 0.998
+  },
+  "2752084369_52e7867da7.jpg": {
+    "umbrella": 0.996,
+    "person": 0.997,
+    "handbag": 0.873
+  },
+  "2762702644_2aa3bf9680.jpg": {
+    "person": 1.0
+  },
+  "3457364788_3514a52091.jpg": {
+    "person": 0.97,
+    "baseball glove": 0.617
+  },
+  "56494233_1824005879.jpg": {
+    "person": 0.999
+  },
+  "3482474257_a88bfe5c57.jpg": {
+    "bird": 0.859,
+    "person": 0.997
+  },
+  "3498482871_4e02f31c35.jpg": {
+    "person": 0.996,
+    "cow": 0.999
+  },
+  "2888386138_578d21033a.jpg": {
+    "person": 0.999
+  },
+  "2598012140_832863fcb9.jpg": {
+    "cat": 0.945,
+    "dog": 0.998,
+    "bed": 0.992
+  },
+  "2269961438_cae7a9c725.jpg": {
+    "kite": 0.95,
+    "dog": 0.994
+  },
+  "380034515_4fbdfa6b26.jpg": {
+    "vase": 0.975,
+    "potted plant": 0.997,
+    "dog": 1.0
+  },
+  "381976882_0063d16d88.jpg": {
+    "person": 0.891,
+    "dog": 0.999,
+    "kite": 0.364
+  },
+  "557601144_50b8c40393.jpg": {
+    "chair": 0.986,
+    "potted plant": 0.996,
+    "sports ball": 0.973,
+    "dog": 0.999,
+    "bench": 0.987
+  },
+  "3249278583_95cd8206da.jpg": {
+    "dog": 0.997,
+    "person": 0.999
+  },
+  "3281580623_8c3ba0fdb2.jpg": {
+    "dog": 0.998
+  },
+  "148512773_bae6901fd6.jpg": {
+    "backpack": 0.919,
+    "person": 0.999
+  },
+  "161905204_247c6ca6de.jpg": {
+    "person": 0.999,
+    "frisbee": 0.995
+  },
+  "3437315443_ba2263f92e.jpg": {
+    "person": 0.999
+  },
+  "3201666946_04fe837aff.jpg": {
+    "person": 0.993
+  },
+  "3189307452_aebc12380b.jpg": {
+    "dog": 0.883
+  },
+  "3069037969_bb7319e0dc.jpg": {
+    "sports ball": 0.998,
+    "dog": 1.0
+  },
+  "2860872588_f2c7b30e1a.jpg": {
+    "cup": 0.589,
+    "bowl": 0.713,
+    "dog": 0.999
+  },
+  "3264464625_c711cc40c6.jpg": {
+    "person": 0.991,
+    "surfboard": 0.485
+  },
+  "2149968397_a7411729d1.jpg": {
+    "person": 0.999,
+    "boat": 0.621,
+    "airplane": 0.98
+  },
+  "3072782873_3278f3b3a7.jpg": {
+    "person": 0.999,
+    "handbag": 0.894,
+    "backpack": 0.373,
+    "car": 0.993,
+    "cell phone": 0.319,
+    "traffic light": 0.309
+  },
+  "2810333931_47fd8dd340.jpg": {
+    "person": 0.998,
+    "handbag": 0.62,
+    "umbrella": 0.519,
+    "toothbrush": 0.475
+  },
+  "2748729903_3c7c920c4d.jpg": {
+    "person": 0.986,
+    "boat": 0.554
+  },
+  "2319197581_94f807b204.jpg": {
+    "dog": 0.66
+  },
+  "3606355203_1260f43ec0.jpg": {
+    "person": 1.0,
+    "suitcase": 0.436,
+    "surfboard": 0.983,
+    "handbag": 0.958,
+    "cup": 0.973
+  },
+  "2102581664_5ea50f85c6.jpg": {
+    "dog": 0.999
+  },
+  "899810584_61e1578d3f.jpg": {
+    "person": 0.992
+  },
+  "3676561090_9828a9f6d0.jpg": {
+    "bird": 0.603
+  },
+  "3535056297_e16f014cb7.jpg": {
+    "backpack": 0.58,
+    "person": 0.999,
+    "baseball glove": 0.762,
+    "bench": 0.44,
+    "cell phone": 0.673
+  },
+  "2540326842_bb26cec999.jpg": {
+    "baseball bat": 0.526,
+    "person": 0.999,
+    "handbag": 0.978,
+    "sports ball": 0.818,
+    "horse": 0.484
+  },
+  "2308256827_3c0a7d514d.jpg": {
+    "person": 1.0,
+    "baseball glove": 0.839,
+    "baseball bat": 0.862,
+    "bench": 0.968
+  },
+  "2061944672_0383e65c8a.jpg": {
+    "handbag": 0.977,
+    "cell phone": 0.31,
+    "bicycle": 0.988,
+    "backpack": 0.708,
+    "person": 1.0
+  },
+  "3473320907_3884a7203b.jpg": {
+    "tennis racket": 0.782,
+    "baseball bat": 0.367,
+    "sports ball": 0.988,
+    "person": 1.0
+  },
+  "3413669228_ec64efeb34.jpg": {
+    "motorcycle": 0.553,
+    "person": 0.996
+  },
+  "3596459539_a47aa80612.jpg": {
+    "person": 0.997,
+    "motorcycle": 0.999
+  },
+  "3497255828_f27e009aac.jpg": {
+    "person": 0.995,
+    "baseball bat": 0.945
+  },
+  "3051998298_38da5746fa.jpg": {
+    "chair": 0.967,
+    "surfboard": 0.917,
+    "dining table": 0.929,
+    "boat": 0.643,
+    "umbrella": 0.865,
+    "person": 0.999
+  },
+  "2255338013_566127590b.jpg": {
+    "person": 1.0
+  },
+  "3647693147_0d0434351b.jpg": {
+    "person": 0.999
+  },
+  "2595102568_347f6d4b07.jpg": {
+    "person": 1.0,
+    "bus": 0.302,
+    "traffic light": 0.959,
+    "handbag": 0.982,
+    "car": 0.996,
+    "fire hydrant": 0.992,
+    "umbrella": 0.681,
+    "cup": 0.877
+  },
+  "535249787_0fcaa613a0.jpg": {
+    "bench": 0.985,
+    "chair": 0.991,
+    "sports ball": 0.997,
+    "car": 0.985,
+    "person": 0.999,
+    "baseball bat": 0.988
+  },
+  "3486324591_9f5eeb24b9.jpg": {
+    "bird": 0.981,
+    "person": 0.941
+  },
+  "3119887967_271a097464.jpg": {
+    "person": 0.993,
+    "tie": 0.717
+  },
+  "2493469969_11b6190615.jpg": {
+    "dog": 0.997
+  },
+  "290650302_ade636da35.jpg": {
+    "person": 0.999,
+    "chair": 0.994,
+    "tie": 0.845
+  },
+  "3563668905_689ed479c5.jpg": {
+    "person": 0.996,
+    "motorcycle": 0.782
+  },
+  "3014169370_fc4059352e.jpg": {
+    "backpack": 0.938,
+    "person": 1.0
+  },
+  "2327240505_e73cc73246.jpg": {
+    "car": 0.994,
+    "clock": 0.331,
+    "truck": 0.651,
+    "skateboard": 0.999,
+    "person": 1.0
+  },
+  "2508918369_2659db1cb6.jpg": {
+    "person": 1.0,
+    "surfboard": 0.524
+  },
+  "2223382277_9efa58ec45.jpg": {
+    "skis": 0.746,
+    "person": 0.999
+  },
+  "2920969723_83918fe909.jpg": {
+    "car": 0.329,
+    "person": 0.999,
+    "skateboard": 0.998
+  },
+  "219730733_6a55382dd2.jpg": {
+    "person": 1.0,
+    "car": 0.622,
+    "handbag": 0.58,
+    "teddy bear": 0.94,
+    "bicycle": 0.582,
+    "truck": 0.353
+  },
+  "3612538549_2828b45867.jpg": {
+    "sheep": 0.95,
+    "person": 0.998
+  },
+  "664470170_6a1ad20c45.jpg": {
+    "vase": 0.573,
+    "person": 0.999,
+    "chair": 0.429
+  },
+  "3549011001_26cace3646.jpg": {
+    "person": 0.998,
+    "boat": 0.997
+  },
+  "3119875880_22f9129a1c.jpg": {
+    "person": 0.993,
+    "backpack": 0.612,
+    "snowboard": 0.49
+  },
+  "3339916063_63b960ed46.jpg": {
+    "car": 0.932,
+    "person": 1.0,
+    "traffic light": 0.324,
+    "sports ball": 0.999
+  },
+  "1155138244_859fd6e079.jpg": {
+    "handbag": 0.838,
+    "backpack": 0.914,
+    "cup": 0.996,
+    "spoon": 0.494,
+    "person": 0.997,
+    "umbrella": 0.72,
+    "bench": 0.626,
+    "dining table": 0.969
+  },
+  "2937697444_2367ff0e28.jpg": {
+    "surfboard": 0.944,
+    "person": 0.999
+  },
+  "250406927_a5028a31d4.jpg": {
+    "potted plant": 0.919,
+    "sports ball": 0.987,
+    "dog": 0.999
+  },
+  "2896668718_0c3cff910f.jpg": {
+    "person": 0.996,
+    "sports ball": 0.733
+  },
+  "415793623_6c1225ae27.jpg": {
+    "person": 0.997,
+    "handbag": 0.927
+  },
+  "3445296377_1e5082b44b.jpg": {
+    "bench": 0.32,
+    "person": 0.997
+  },
+  "3210457502_c6030ce567.jpg": {
+    "bird": 1.0
+  },
+  "3504881781_6a842e043b.jpg": {
+    "person": 0.965,
+    "bench": 0.528,
+    "tie": 0.795
+  },
+  "3128164023_ebe8da4c32.jpg": {
+    "dog": 0.999
+  },
+  "136644885_f7d2bbf546.jpg": {
+    "person": 0.986
+  },
+  "2586911841_41b7a48c91.jpg": {
+    "car": 0.438,
+    "cell phone": 0.785,
+    "person": 0.999
+  },
+  "3335370208_460fc19bfa.jpg": {
+    "motorcycle": 0.971,
+    "person": 0.999
+  },
+  "473988700_570422001b.jpg": {
+    "bear": 0.997
+  },
+  "2268601066_b018b124fd.jpg": {
+    "tie": 0.835,
+    "person": 0.993
+  },
+  "3208074567_ac44aeb3f3.jpg": {
+    "stop sign": 0.758,
+    "person": 0.899
+  },
+  "1287931016_fb015e2e10.jpg": {
+    "dog": 0.999
+  },
+  "3496028495_431cfdc042.jpg": {
+    "sports ball": 0.999,
+    "dog": 0.998
+  },
+  "795081510_53fd17d101.jpg": {
+    "person": 0.972,
+    "handbag": 0.983,
+    "boat": 0.999,
+    "bench": 0.414
+  },
+  "2285570521_05015cbf4b.jpg": {
+    "skis": 0.978,
+    "backpack": 0.995,
+    "person": 1.0
+  },
+  "3467941308_ae6989e29c.jpg": {
+    "dog": 1.0,
+    "person": 0.999
+  },
+  "2531942624_c3c072064e.jpg": {
+    "truck": 0.991,
+    "person": 1.0,
+    "car": 0.715
+  },
+  "562928217_21f967a807.jpg": {
+    "sports ball": 0.995,
+    "frisbee": 0.997,
+    "giraffe": 0.969,
+    "dog": 0.929,
+    "cow": 0.514
+  },
+  "219301555_17883a51bd.jpg": {
+    "person": 1.0
+  },
+  "2648165716_02e2e74fd6.jpg": {
+    "baseball bat": 0.378,
+    "person": 0.999
+  },
+  "1472249944_d887c3aeda.jpg": {
+    "handbag": 0.99,
+    "bench": 0.955,
+    "person": 0.999,
+    "backpack": 0.317,
+    "suitcase": 0.486
+  },
+  "457945610_1a23b9ced0.jpg": {
+    "person": 1.0
+  },
+  "3317073508_7e13565c1b.jpg": {
+    "chair": 0.945,
+    "person": 0.999,
+    "sports ball": 0.993
+  },
+  "2054869561_ff723e9eab.jpg": {
+    "frisbee": 0.999,
+    "dog": 1.0
+  },
+  "526955751_f519d62b58.jpg": {
+    "surfboard": 0.972,
+    "person": 0.999
+  },
+  "221973402_ecb1cd51f1.jpg": {
+    "dog": 0.998,
+    "person": 0.999,
+    "frisbee": 0.973
+  },
+  "3430607596_7e4f74e3ff.jpg": {
+    "surfboard": 0.988,
+    "person": 0.999
+  },
+  "3175849727_bf30b892cb.jpg": {
+    "skateboard": 0.331,
+    "person": 0.993
+  },
+  "3066491113_86569e15be.jpg": {
+    "dog": 0.999,
+    "frisbee": 0.997
+  },
+  "3090386315_87ed417814.jpg": {
+    "dog": 0.999
+  },
+  "3207676216_48478bce97.jpg": {
+    "bicycle": 0.957,
+    "dog": 0.999,
+    "car": 0.333,
+    "backpack": 0.774,
+    "person": 0.999
+  },
+  "2347921097_f2e35753c0.jpg": {
+    "dog": 0.999,
+    "bed": 0.973
+  },
+  "3643074723_94d42b7a0c.jpg": {
+    "cup": 0.642,
+    "person": 0.994
+  },
+  "511749704_3037806cb1.jpg": {
+    "person": 0.999,
+    "skateboard": 0.999
+  },
+  "3544803461_a418ca611e.jpg": {
+    "sports ball": 0.635,
+    "person": 0.952,
+    "hair drier": 0.416
+  },
+  "3627676364_1dc9294ec5.jpg": {
+    "person": 0.999,
+    "handbag": 0.712,
+    "backpack": 0.874,
+    "cell phone": 0.729
+  },
+  "3643684616_9d2be87a5a.jpg": {
+    "bottle": 0.992,
+    "cup": 0.997,
+    "dining table": 0.808,
+    "person": 0.971
+  },
+  "2921793132_ef19f1dd44.jpg": {
+    "person": 0.999,
+    "sports ball": 0.996,
+    "bottle": 0.951
+  },
+  "3207358897_bfa61fa3c6.jpg": {
+    "handbag": 0.966,
+    "person": 1.0,
+    "kite": 0.975,
+    "backpack": 0.308
+  },
+  "3174417550_d2e6100278.jpg": {
+    "person": 0.984,
+    "snowboard": 0.985
+  },
+  "3225058391_a12d38d911.jpg": {
+    "person": 0.995,
+    "bicycle": 0.69
+  },
+  "352382023_7605223d1c.jpg": {
+    "dog": 1.0
+  },
+  "223299142_521aedf9e7.jpg": {
+    "person": 0.996,
+    "backpack": 0.874
+  },
+  "2045023435_181854c013.jpg": {
+    "sports ball": 0.722,
+    "dog": 0.998
+  },
+  "3349308309_92cff519f3.jpg": {
+    "horse": 0.988,
+    "umbrella": 0.31,
+    "backpack": 0.335,
+    "handbag": 0.972,
+    "person": 0.999,
+    "car": 0.698
+  },
+  "327415627_6313d32a64.jpg": {
+    "dog": 0.999
+  },
+  "2766926202_4201bf2bf9.jpg": {
+    "person": 1.0,
+    "frisbee": 0.667
+  },
+  "2571096893_694ce79768.jpg": {
+    "person": 0.996
+  },
+  "2415803492_56a673dc25.jpg": {
+    "person": 0.999,
+    "umbrella": 0.458,
+    "cell phone": 0.748,
+    "bench": 0.372,
+    "book": 0.353,
+    "chair": 0.736,
+    "backpack": 0.367
+  },
+  "514073775_56796be990.jpg": {
+    "bench": 0.549,
+    "person": 0.999,
+    "car": 0.721,
+    "dining table": 0.831,
+    "truck": 0.994,
+    "handbag": 0.574,
+    "umbrella": 0.72
+  },
+  "1427391496_ea512cbe7f.jpg": {
+    "dining table": 0.613,
+    "bench": 0.96,
+    "chair": 0.981,
+    "backpack": 0.722,
+    "person": 1.0
+  },
+  "2076865206_53918c820c.jpg": {
+    "person": 1.0
+  },
+  "2885387575_9127ea10f1.jpg": {
+    "sports ball": 1.0,
+    "dog": 1.0
+  },
+  "2646615552_3aeeb2473b.jpg": {
+    "person": 0.999
+  },
+  "2358561039_e215a8d6cd.jpg": {
+    "person": 0.999,
+    "dog": 1.0,
+    "tie": 0.428,
+    "bicycle": 0.991
+  },
+  "3576259024_9c05b163aa.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.989,
+    "car": 0.971
+  },
+  "482088914_e6ea4501e9.jpg": {
+    "surfboard": 0.956,
+    "person": 0.997
+  },
+  "3157039116_d82da4e66b.jpg": {
+    "tennis racket": 0.427,
+    "person": 1.0
+  },
+  "2531837969_6f28637811.jpg": {
+    "person": 0.999
+  },
+  "3493255026_5fdaa52cbe.jpg": {
+    "dog": 0.938
+  },
+  "3480052428_c034b98a08.jpg": {
+    "truck": 0.849,
+    "handbag": 0.621,
+    "person": 0.997,
+    "bottle": 0.982,
+    "cup": 0.444,
+    "umbrella": 0.587,
+    "car": 0.979
+  },
+  "2860400846_2c1026a573.jpg": {
+    "frisbee": 0.999,
+    "dog": 0.999
+  },
+  "3724487641_d2096f10e5.jpg": {
+    "tennis racket": 0.94,
+    "person": 0.999,
+    "sports ball": 0.319
+  },
+  "3425573919_409d9e15b2.jpg": {
+    "handbag": 0.961,
+    "backpack": 0.87,
+    "person": 0.999,
+    "bench": 0.97,
+    "fire hydrant": 0.329,
+    "tie": 0.604,
+    "bicycle": 0.978,
+    "car": 0.352
+  },
+  "3258396041_69717247f7.jpg": {
+    "bicycle": 0.607,
+    "person": 0.999
+  },
+  "2662816021_ac474e0fde.jpg": {
+    "dog": 0.999
+  },
+  "2234910971_80e0325918.jpg": {
+    "surfboard": 0.44,
+    "person": 0.999,
+    "skateboard": 0.521
+  },
+  "3296150666_aae2f64348.jpg": {
+    "truck": 0.991
+  },
+  "326585030_e1dcca2562.jpg": {
+    "person": 0.998,
+    "boat": 0.997
+  },
+  "3610836023_3a972b10b0.jpg": {
+    "person": 1.0
+  },
+  "2377460540_8cfb62463a.jpg": {
+    "sheep": 0.433
+  },
+  "3351418768_596ef7fd6f.jpg": {
+    "person": 0.999,
+    "backpack": 0.549,
+    "handbag": 0.877
+  },
+  "2959581023_54402c8d88.jpg": {
+    "person": 1.0,
+    "surfboard": 0.969
+  },
+  "3537920947_6c5a956f47.jpg": {
+    "skateboard": 0.994,
+    "person": 0.999
+  },
+  "2291485126_b8d41a63f4.jpg": {
+    "person": 1.0,
+    "skis": 0.99
+  },
+  "3453019315_cfd5c10dae.jpg": {
+    "motorcycle": 0.998,
+    "person": 0.998
+  },
+  "459814265_d48ba48978.jpg": {
+    "dog": 1.0
+  },
+  "2561319255_ce5ede291e.jpg": {
+    "potted plant": 0.993,
+    "person": 0.997,
+    "scissors": 0.766,
+    "knife": 0.653
+  },
+  "3440104178_6871a24e13.jpg": {
+    "dog": 0.999
+  },
+  "526661994_21838fc72c.jpg": {
+    "dog": 1.0
+  },
+  "1405221276_21634dcd58.jpg": {
+    "sports ball": 0.996,
+    "bear": 0.708,
+    "dog": 0.995
+  },
+  "3537218226_478d2e4f26.jpg": {
+    "handbag": 0.834,
+    "person": 1.0
+  },
+  "3482668767_66004ce736.jpg": {
+    "bottle": 0.998,
+    "chair": 0.991,
+    "person": 0.999,
+    "vase": 0.349,
+    "dining table": 0.517,
+    "bowl": 0.558,
+    "bed": 0.323
+  },
+  "2830880811_d7f66dd2cf.jpg": {
+    "dog": 0.999,
+    "sports ball": 0.996,
+    "chair": 0.778
+  },
+  "3704698586_a42c25d0c1.jpg": {
+    "person": 0.999,
+    "bicycle": 0.996,
+    "car": 0.855
+  },
+  "2597958208_e03aa149c9.jpg": {
+    "frisbee": 0.994,
+    "person": 1.0
+  },
+  "138705546_be7a6845dd.jpg": {
+    "handbag": 0.964,
+    "boat": 0.997,
+    "person": 0.999
+  },
+  "1517721825_10176d0683.jpg": {
+    "dog": 0.999
+  },
+  "3267644370_f2728d6c7a.jpg": {
+    "skis": 0.975,
+    "person": 0.998
+  },
+  "2738077433_10e6264b6f.jpg": {
+    "dog": 1.0
+  },
+  "3534046564_4f8546e364.jpg": {
+    "frisbee": 0.559,
+    "dog": 1.0
+  },
+  "3587596696_9c5964c94d.jpg": {
+    "person": 0.987,
+    "frisbee": 1.0
+  },
+  "464506846_1734302b58.jpg": {
+    "dog": 0.997
+  },
+  "3706653103_e777a825e4.jpg": {
+    "bicycle": 0.999,
+    "person": 0.999
+  },
+  "3331102049_bc65cf6198.jpg": {
+    "bird": 1.0
+  },
+  "2858759108_6e697c5f3e.jpg": {
+    "kite": 0.96
+  },
+  "2596475173_58f11fc583.jpg": {
+    "dog": 0.984
+  },
+  "136644343_0e2b423829.jpg": {
+    "person": 1.0,
+    "bicycle": 0.333
+  },
+  "501699433_f8df386cf9.jpg": {
+    "surfboard": 0.939,
+    "person": 0.98,
+    "sports ball": 0.793,
+    "tennis racket": 0.915
+  },
+  "2272750492_91e8f67328.jpg": {
+    "person": 1.0,
+    "snowboard": 1.0
+  },
+  "2264316030_600e55748d.jpg": {
+    "dog": 1.0
+  },
+  "468141298_3154d717e1.jpg": {
+    "car": 0.982,
+    "potted plant": 0.98,
+    "bicycle": 0.401,
+    "person": 0.999,
+    "stop sign": 0.591,
+    "backpack": 0.532,
+    "truck": 0.537,
+    "handbag": 0.538
+  },
+  "3171188674_717eee0183.jpg": {
+    "person": 0.999,
+    "handbag": 0.975,
+    "backpack": 0.552,
+    "book": 0.508,
+    "cell phone": 0.715,
+    "bus": 0.548
+  },
+  "3103587323_7f093d5b90.jpg": {
+    "teddy bear": 0.979,
+    "person": 0.998
+  },
+  "1434607942_da5432c28c.jpg": {
+    "person": 0.998
+  },
+  "2752175795_c9def67895.jpg": {
+    "person": 1.0,
+    "bottle": 0.953,
+    "skateboard": 0.975,
+    "bench": 0.991
+  },
+  "3736786640_70df13be2c.jpg": {
+    "hair drier": 0.315,
+    "person": 0.97,
+    "book": 0.805
+  },
+  "2324979199_4193ef7537.jpg": {
+    "chair": 0.987,
+    "person": 0.918
+  },
+  "2162564553_96de62c7e6.jpg": {
+    "backpack": 0.986,
+    "person": 1.0
+  },
+  "2394763838_99d1435b85.jpg": {
+    "dog": 0.999
+  },
+  "3260768565_2b725be090.jpg": {
+    "traffic light": 0.984,
+    "person": 0.999
+  },
+  "358114269_96fdb5f7c3.jpg": {
+    "bicycle": 0.997,
+    "person": 0.995
+  },
+  "2971211296_2587c3924d.jpg": {
+    "sports ball": 0.972,
+    "person": 1.0
+  },
+  "2420546021_4a59790da6.jpg": {
+    "person": 0.946,
+    "bench": 0.434
+  },
+  "3143991972_7193381aeb.jpg": {
+    "cup": 0.989,
+    "handbag": 0.693,
+    "suitcase": 0.997,
+    "chair": 0.504,
+    "person": 0.997
+  },
+  "416788726_5b4eb1466e.jpg": {
+    "chair": 0.974,
+    "person": 0.999,
+    "skateboard": 0.415,
+    "surfboard": 0.992
+  },
+  "3336808362_c17837afd8.jpg": {
+    "person": 0.999,
+    "backpack": 0.394,
+    "handbag": 0.981,
+    "tv": 0.938
+  },
+  "2092177624_13ab757e8b.jpg": {
+    "person": 0.999
+  },
+  "3576312396_799c873f3e.jpg": {
+    "boat": 0.995,
+    "person": 0.993
+  },
+  "2497420371_74788d7ba1.jpg": {
+    "bottle": 0.983,
+    "backpack": 0.667,
+    "bicycle": 0.998,
+    "person": 1.0
+  },
+  "3101378069_f8caa14c0a.jpg": {
+    "boat": 0.953,
+    "person": 0.989
+  },
+  "3293018193_e4e0c8db7c.jpg": {
+    "backpack": 0.983,
+    "person": 1.0
+  },
+  "2114126343_a0f74ff63b.jpg": {
+    "person": 0.999,
+    "sports ball": 0.989
+  },
+  "2816259113_461f8dedb0.jpg": {
+    "person": 0.999,
+    "chair": 0.974,
+    "bench": 0.987,
+    "dog": 0.998
+  },
+  "2189181027_a445b13438.jpg": {
+    "bird": 0.999,
+    "dog": 0.973
+  },
+  "3556598205_86c180769d.jpg": {
+    "car": 0.978,
+    "truck": 0.872,
+    "motorcycle": 0.909,
+    "umbrella": 0.623,
+    "person": 0.999
+  },
+  "3216901052_269ace7b3c.jpg": {
+    "tie": 0.984,
+    "person": 0.998,
+    "potted plant": 0.957
+  },
+  "3717531382_e1e05e22c5.jpg": {
+    "backpack": 0.901,
+    "person": 1.0
+  },
+  "3662406028_29b9e46a6f.jpg": {
+    "backpack": 0.942,
+    "person": 0.999,
+    "tie": 0.995,
+    "handbag": 0.551
+  },
+  "368954110_821ccf005c.jpg": {
+    "person": 0.997
+  },
+  "3559429170_3183c404b9.jpg": {
+    "person": 0.999,
+    "bicycle": 0.999
+  },
+  "3077166963_fe172c709d.jpg": {
+    "cow": 0.932,
+    "sheep": 0.842,
+    "person": 1.0,
+    "cup": 0.83
+  },
+  "3248352729_ab264b2222.jpg": {
+    "snowboard": 1.0,
+    "person": 0.997
+  },
+  "1285874746_486731a954.jpg": {
+    "person": 0.999,
+    "handbag": 0.684
+  },
+  "241347580_a1e20321d3.jpg": {
+    "person": 0.999,
+    "umbrella": 0.786,
+    "book": 0.729,
+    "cup": 0.95,
+    "bench": 0.557
+  },
+  "136552115_6dc3e7231c.jpg": {
+    "bicycle": 0.999,
+    "backpack": 0.993,
+    "person": 0.999
+  },
+  "3726025663_e7d35d23f6.jpg": {
+    "bicycle": 0.999,
+    "person": 0.999,
+    "bottle": 0.375
+  },
+  "2267923837_ae88678497.jpg": {
+    "person": 0.999
+  },
+  "2467853482_17009933e8.jpg": {
+    "cup": 0.79,
+    "toothbrush": 0.44,
+    "person": 1.0
+  },
+  "2374652725_32f90fa15c.jpg": {
+    "dog": 0.999
+  },
+  "2058472558_7dd5014abd.jpg": {
+    "bench": 0.382,
+    "person": 1.0
+  },
+  "469029994_349e138606.jpg": {
+    "backpack": 0.994,
+    "person": 0.999
+  },
+  "3083016677_5782bc337c.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.986,
+    "car": 0.991
+  },
+  "3425918361_3b890d9575.jpg": {
+    "bicycle": 0.997,
+    "person": 0.999
+  },
+  "3431121650_056db85987.jpg": {
+    "bear": 0.946
+  },
+  "3263141261_db3a4798b5.jpg": {
+    "bench": 0.873,
+    "person": 1.0
+  },
+  "2573141440_28a762d537.jpg": {
+    "kite": 0.514,
+    "person": 0.991,
+    "chair": 0.959
+  },
+  "974924582_10bed89b8d.jpg": {
+    "backpack": 0.78,
+    "truck": 0.793,
+    "car": 0.713,
+    "person": 0.999
+  },
+  "2077079696_03380d218b.jpg": {
+    "person": 1.0
+  },
+  "3416091866_a96003d652.jpg": {
+    "bowl": 0.835,
+    "donut": 0.642,
+    "person": 0.999,
+    "dining table": 0.951,
+    "car": 0.396,
+    "sandwich": 0.493,
+    "traffic light": 0.446
+  },
+  "2543247940_083f1b7969.jpg": {
+    "dog": 0.97
+  },
+  "3286406057_a1668655af.jpg": {
+    "person": 0.997,
+    "donut": 0.388,
+    "cake": 0.796
+  },
+  "3541962817_78bcd3835b.jpg": {
+    "person": 0.994,
+    "horse": 1.0
+  },
+  "2635905544_dbc65d0622.jpg": {
+    "dog": 0.97,
+    "sports ball": 1.0
+  },
+  "172092464_d9eb4f4f2f.jpg": {
+    "boat": 0.996,
+    "person": 1.0,
+    "surfboard": 0.928,
+    "backpack": 0.898
+  },
+  "3353328134_dd9ed0edab.jpg": {
+    "skis": 0.76,
+    "person": 0.825
+  },
+  "1355450069_c0675b0706.jpg": {
+    "person": 0.997
+  },
+  "1118557877_736f339752.jpg": {
+    "surfboard": 0.977,
+    "person": 0.997
+  },
+  "2423550887_ffc9bbcf71.jpg": {
+    "person": 0.999,
+    "tie": 0.948
+  },
+  "2750867389_4b815f793a.jpg": {
+    "person": 0.997,
+    "cup": 0.512,
+    "car": 0.632,
+    "truck": 0.994
+  },
+  "3662871327_b128d25f04.jpg": {
+    "person": 0.995,
+    "couch": 0.849,
+    "chair": 0.817
+  },
+  "3091594712_2166604334.jpg": {
+    "chair": 0.843,
+    "dining table": 0.847,
+    "person": 0.999
+  },
+  "2603792708_18a97bac97.jpg": {
+    "person": 0.999,
+    "suitcase": 0.428
+  },
+  "2714878018_1593c38d69.jpg": {
+    "person": 0.999
+  },
+  "2955099064_1815b00825.jpg": {
+    "person": 0.972,
+    "sports ball": 0.999
+  },
+  "3690189273_927d42ff43.jpg": {
+    "person": 0.999,
+    "bicycle": 0.315,
+    "bottle": 0.785,
+    "handbag": 0.445
+  },
+  "2115620856_4fa5025ac6.jpg": {
+    "traffic light": 0.861,
+    "car": 0.979,
+    "truck": 0.985,
+    "bicycle": 0.992,
+    "train": 0.474,
+    "person": 0.998,
+    "backpack": 0.709
+  },
+  "477254932_56b48d775d.jpg": {
+    "handbag": 0.435,
+    "umbrella": 0.663,
+    "person": 0.998,
+    "chair": 0.972,
+    "dining table": 0.888,
+    "bench": 0.594
+  },
+  "979201222_75b6456d34.jpg": {
+    "car": 0.989,
+    "person": 1.0,
+    "truck": 0.89,
+    "handbag": 0.844
+  },
+  "3081363964_d404eccae8.jpg": {
+    "dog": 0.999
+  },
+  "3383037991_8f07784b81.jpg": {
+    "person": 0.997,
+    "teddy bear": 0.317,
+    "dog": 1.0,
+    "bed": 0.976
+  },
+  "3162095736_cc41dd41ff.jpg": {
+    "person": 0.998,
+    "handbag": 0.487,
+    "bench": 0.486
+  },
+  "2593406865_ab98490c1f.jpg": {
+    "skateboard": 1.0,
+    "person": 1.0
+  },
+  "272940778_a184dbea42.jpg": {
+    "dog": 0.993
+  },
+  "3297323827_f582356478.jpg": {
+    "person": 0.985
+  },
+  "2097407245_c798e0dcaf.jpg": {
+    "tie": 0.52,
+    "person": 1.0
+  },
+  "2660480624_45f88b3022.jpg": {
+    "car": 0.998,
+    "person": 1.0,
+    "bicycle": 0.968,
+    "parking meter": 0.336,
+    "surfboard": 0.364
+  },
+  "2192475933_d779bf42eb.jpg": {
+    "person": 0.999,
+    "umbrella": 0.941
+  },
+  "2355093195_87fb7f82cb.jpg": {
+    "person": 0.984
+  },
+  "3616771728_2c16bf8d85.jpg": {
+    "horse": 1.0,
+    "person": 0.998
+  },
+  "2951092164_4940b9a517.jpg": {
+    "frisbee": 0.947,
+    "person": 0.999
+  },
+  "3091921457_83eee69591.jpg": {
+    "potted plant": 0.98,
+    "umbrella": 0.653,
+    "handbag": 0.338,
+    "person": 0.985
+  },
+  "512306469_1392697d32.jpg": {
+    "person": 0.997
+  },
+  "2529205842_bdcb49d65b.jpg": {
+    "person": 0.97,
+    "sports ball": 0.999
+  },
+  "3451345621_fe470d4cf8.jpg": {
+    "person": 0.993,
+    "cup": 0.987,
+    "handbag": 0.588,
+    "bench": 0.394
+  },
+  "3204922011_185e48949a.jpg": {
+    "surfboard": 0.981,
+    "person": 1.0
+  },
+  "766099402_cdda6964f0.jpg": {
+    "person": 0.998,
+    "kite": 0.914
+  },
+  "3292277400_f95cdd13d1.jpg": {
+    "person": 0.347,
+    "dog": 0.99
+  },
+  "3637013_c675de7705.jpg": {
+    "person": 0.993
+  },
+  "2187720319_112d00f07d.jpg": {
+    "dog": 0.998
+  },
+  "1107471216_4336c9b328.jpg": {
+    "cell phone": 0.962,
+    "person": 0.998,
+    "scissors": 0.378
+  },
+  "566384456_97da3c7bd6.jpg": {
+    "boat": 0.881,
+    "umbrella": 0.985,
+    "person": 0.999
+  },
+  "3319338707_892ae2a660.jpg": {
+    "chair": 0.997,
+    "backpack": 0.606,
+    "dining table": 0.956,
+    "person": 0.998,
+    "handbag": 0.722,
+    "bottle": 0.995,
+    "bowl": 0.941,
+    "bench": 0.646,
+    "dog": 0.875
+  },
+  "3349258288_5300c40430.jpg": {
+    "skateboard": 0.999,
+    "person": 0.999
+  },
+  "3430287726_94a1825bbf.jpg": {
+    "motorcycle": 0.349,
+    "person": 0.872
+  },
+  "3346614841_698f9aa486.jpg": {
+    "tie": 0.855,
+    "person": 1.0
+  },
+  "3091382602_60b9b53ed1.jpg": {
+    "person": 0.999,
+    "clock": 0.883,
+    "tie": 0.563
+  },
+  "3196100539_102fe877b3.jpg": {
+    "person": 1.0,
+    "tie": 0.381,
+    "backpack": 0.336,
+    "frisbee": 0.474,
+    "chair": 0.343,
+    "bottle": 0.339
+  },
+  "2735558076_0d7bbc18fc.jpg": {
+    "person": 0.952,
+    "bench": 0.374,
+    "baseball glove": 0.575,
+    "sports ball": 0.661
+  },
+  "2493974889_50ae29f1e1.jpg": {
+    "person": 0.999
+  },
+  "1798209205_77dbf525b0.jpg": {
+    "wine glass": 0.995,
+    "bowl": 0.472,
+    "bottle": 0.945,
+    "person": 0.992,
+    "cup": 0.991,
+    "dining table": 0.9,
+    "chair": 0.453
+  },
+  "3055716848_b253324afc.jpg": {
+    "skateboard": 0.999,
+    "car": 0.348,
+    "dog": 0.957,
+    "person": 0.999
+  },
+  "3139393607_f0a54ca46d.jpg": {
+    "snowboard": 0.998,
+    "person": 0.999
+  },
+  "1434005938_ad75c8598c.jpg": {
+    "backpack": 0.942,
+    "person": 1.0
+  },
+  "2683985894_167d267dcb.jpg": {
+    "person": 0.999,
+    "bottle": 0.85,
+    "tie": 0.997,
+    "cell phone": 0.79,
+    "car": 0.996
+  },
+  "3430100177_5864bf1e73.jpg": {
+    "handbag": 0.963,
+    "person": 0.999,
+    "cell phone": 0.694,
+    "backpack": 0.701,
+    "bowl": 0.423,
+    "cup": 0.982
+  },
+  "3441399292_60c83bd5db.jpg": {
+    "person": 0.982,
+    "dog": 0.981,
+    "suitcase": 0.471,
+    "bicycle": 0.379
+  },
+  "3591462960_86045906bd.jpg": {
+    "person": 0.999,
+    "elephant": 0.812
+  },
+  "3038045802_93f2cd5fbc.jpg": {
+    "skis": 0.798,
+    "person": 0.949
+  },
+  "3677514746_26f5588150.jpg": {
+    "person": 0.999
+  },
+  "267836606_bbea2267c8.jpg": {
+    "dog": 0.999
+  },
+  "3236677456_75821e3583.jpg": {
+    "person": 0.996,
+    "frisbee": 1.0,
+    "dog": 1.0
+  },
+  "282960970_574aa1ba49.jpg": {
+    "person": 0.979,
+    "umbrella": 0.876,
+    "bird": 0.898,
+    "bench": 0.339
+  },
+  "2934121315_4969eeda1b.jpg": {
+    "dog": 0.999
+  },
+  "485054073_fef8b80b4b.jpg": {
+    "frisbee": 1.0,
+    "dog": 0.999
+  },
+  "496555371_3e1ee0d97d.jpg": {
+    "dog": 1.0,
+    "frisbee": 0.536
+  },
+  "3632258003_6a0a69bf3a.jpg": {
+    "person": 0.999,
+    "surfboard": 0.731
+  },
+  "2768248810_06d543c080.jpg": {
+    "surfboard": 0.989,
+    "person": 0.978
+  },
+  "3375920709_ef7370fa09.jpg": {
+    "dog": 0.999
+  },
+  "3276448136_0d9f5069c5.jpg": {
+    "handbag": 0.966,
+    "person": 0.999,
+    "backpack": 0.946,
+    "cell phone": 0.355
+  },
+  "3650986674_3e101c606b.jpg": {
+    "dog": 0.999,
+    "person": 0.998
+  },
+  "199463720_329a802206.jpg": {
+    "backpack": 0.988,
+    "bottle": 0.997,
+    "handbag": 0.925,
+    "bicycle": 0.995,
+    "person": 1.0
+  },
+  "2853407781_c9fea8eef4.jpg": {
+    "cup": 0.997,
+    "cell phone": 0.349,
+    "person": 0.999
+  },
+  "2542415282_9240e1b5fc.jpg": {
+    "person": 0.999
+  },
+  "3364026240_645d533fda.jpg": {
+    "backpack": 0.979,
+    "skis": 0.996,
+    "person": 0.999
+  },
+  "3408130183_f038bdaa4f.jpg": {
+    "dog": 0.999
+  },
+  "3241965735_8742782a70.jpg": {
+    "person": 0.996,
+    "skis": 0.974
+  },
+  "241347460_81d5d62bf6.jpg": {
+    "person": 0.999,
+    "baseball glove": 0.802,
+    "cup": 0.385,
+    "bench": 0.366,
+    "sports ball": 0.466,
+    "baseball bat": 0.906
+  },
+  "1319634306_816f21677f.jpg": {
+    "dog": 0.999
+  },
+  "2529116152_4331dabf50.jpg": {
+    "person": 0.999,
+    "skateboard": 0.696
+  },
+  "3155365418_43df5486f9.jpg": {
+    "person": 0.999,
+    "snowboard": 1.0
+  },
+  "2066241589_b80e9f676c.jpg": {
+    "dog": 0.996
+  },
+  "2872806249_00bea3c4e7.jpg": {
+    "car": 0.998,
+    "person": 1.0,
+    "backpack": 0.545,
+    "stop sign": 0.524,
+    "bicycle": 0.998
+  },
+  "3219065971_702c4e8c34.jpg": {
+    "stop sign": 0.536,
+    "couch": 0.932,
+    "potted plant": 0.957,
+    "cell phone": 0.984,
+    "person": 0.939
+  },
+  "2208055895_37cd8e1edf.jpg": {
+    "person": 0.99
+  },
+  "3564436847_57825db87d.jpg": {
+    "car": 0.999,
+    "person": 1.0,
+    "skateboard": 1.0
+  },
+  "2890057168_c712f932e0.jpg": {
+    "person": 1.0,
+    "motorcycle": 0.983,
+    "car": 0.999,
+    "handbag": 0.424
+  },
+  "419116771_642800891d.jpg": {
+    "person": 0.994,
+    "dog": 0.999,
+    "truck": 0.391,
+    "motorcycle": 0.997,
+    "car": 0.995
+  },
+  "2045928594_92510c1c2a.jpg": {
+    "handbag": 0.97,
+    "bottle": 0.977,
+    "person": 1.0
+  },
+  "2102724238_3cf921d7bb.jpg": {
+    "person": 0.993,
+    "banana": 0.858,
+    "handbag": 0.913,
+    "cell phone": 0.507
+  },
+  "2994179598_a45c2732b5.jpg": {
+    "person": 0.999
+  },
+  "1124448967_2221af8dc5.jpg": {
+    "bicycle": 0.997,
+    "potted plant": 0.996,
+    "chair": 0.993,
+    "person": 0.999
+  },
+  "1311132744_5ffd03f831.jpg": {
+    "dog": 0.938
+  },
+  "281419391_522557ce27.jpg": {
+    "person": 0.997,
+    "car": 0.495
+  },
+  "1925434818_2949a8f6d8.jpg": {
+    "bench": 0.483,
+    "chair": 0.37,
+    "apple": 0.304,
+    "person": 0.999
+  },
+  "2409312675_7755a7b816.jpg": {
+    "person": 0.989,
+    "cell phone": 0.563,
+    "truck": 0.998,
+    "car": 0.493
+  },
+  "3252588185_3210fe94be.jpg": {
+    "bird": 0.891,
+    "person": 1.0,
+    "handbag": 0.532
+  },
+  "3025546819_ce031d2fc3.jpg": {
+    "dog": 0.999
+  },
+  "2445654384_4ee3e486e1.jpg": {
+    "person": 0.999,
+    "boat": 0.888
+  },
+  "436015762_8d0bae90c3.jpg": {
+    "person": 0.998
+  },
+  "2420696992_22e0dd467d.jpg": {
+    "person": 1.0,
+    "chair": 0.32
+  },
+  "3183195653_11b66acb34.jpg": {
+    "person": 0.996,
+    "backpack": 0.307
+  },
+  "1322323208_c7ecb742c6.jpg": {
+    "handbag": 0.452,
+    "bird": 0.992,
+    "person": 1.0
+  },
+  "3025495499_b15797b452.jpg": {
+    "tennis racket": 0.991,
+    "person": 0.999,
+    "sports ball": 0.999
+  },
+  "3256272547_5ae6c66293.jpg": {
+    "person": 0.998
+  },
+  "3159641529_c2c74f3eaf.jpg": {
+    "dog": 1.0
+  },
+  "3346289227_198fced308.jpg": {
+    "person": 1.0,
+    "snowboard": 0.736
+  },
+  "166654939_80ea4ddbcc.jpg": {
+    "person": 0.986,
+    "truck": 0.991,
+    "car": 0.47
+  },
+  "2944193661_7b255af9cc.jpg": {
+    "bench": 0.879,
+    "person": 0.999,
+    "chair": 0.881,
+    "couch": 0.801
+  },
+  "2873431806_86a56cdae8.jpg": {
+    "car": 0.769,
+    "truck": 0.973,
+    "person": 0.998
+  },
+  "2974501005_346f74e5d8.jpg": {
+    "person": 0.998,
+    "skateboard": 1.0
+  },
+  "2354792215_eef2bdc753.jpg": {
+    "person": 0.999,
+    "sports ball": 0.999
+  },
+  "3272071680_648a99f7d2.jpg": {
+    "person": 0.999,
+    "handbag": 0.395
+  },
+  "2477623312_58e8e8c8af.jpg": {
+    "backpack": 0.975,
+    "handbag": 0.632,
+    "person": 0.999
+  },
+  "3144705706_391d7b77c7.jpg": {
+    "car": 0.974,
+    "person": 1.0,
+    "truck": 0.9,
+    "snowboard": 0.381
+  },
+  "3425069551_aba046a1b6.jpg": {
+    "person": 1.0,
+    "tennis racket": 0.997
+  },
+  "2565237642_bdd46d7cef.jpg": {
+    "dog": 0.982
+  },
+  "2549452277_873cb80d3e.jpg": {
+    "person": 0.996
+  },
+  "3515358125_9e1d796244.jpg": {
+    "car": 0.998,
+    "truck": 0.834,
+    "sports ball": 0.973,
+    "dog": 0.999
+  },
+  "3359551687_68f2f0212a.jpg": {
+    "person": 0.999,
+    "chair": 0.609,
+    "handbag": 0.683,
+    "kite": 0.976,
+    "bottle": 0.902
+  },
+  "2222498879_9e82a100ab.jpg": {
+    "dog": 1.0
+  },
+  "3402638444_dab914a3de.jpg": {
+    "chair": 0.92,
+    "person": 0.994,
+    "train": 0.895,
+    "handbag": 0.328,
+    "bench": 0.926
+  },
+  "322103537_184367bf88.jpg": {
+    "person": 1.0,
+    "frisbee": 0.488
+  },
+  "399212516_d68046b277.jpg": {
+    "person": 0.999,
+    "umbrella": 0.865,
+    "cell phone": 0.566
+  },
+  "3185787277_b412d7f5b7.jpg": {
+    "couch": 0.948,
+    "cell phone": 0.531,
+    "cup": 0.801,
+    "bottle": 0.869,
+    "vase": 0.899,
+    "teddy bear": 0.725,
+    "person": 1.0,
+    "toothbrush": 0.906,
+    "chair": 0.689
+  },
+  "3046431231_dc48851062.jpg": {
+    "handbag": 0.801,
+    "person": 0.999,
+    "teddy bear": 0.442,
+    "cell phone": 0.808,
+    "tie": 0.923
+  },
+  "3262475923_f1f77fcd9f.jpg": {
+    "car": 0.996,
+    "truck": 0.834,
+    "person": 1.0,
+    "frisbee": 0.999
+  },
+  "2978394277_4572967b97.jpg": {
+    "person": 1.0
+  },
+  "1443807993_aebfb2784a.jpg": {
+    "person": 0.999,
+    "bed": 0.572
+  },
+  "3474999131_788cbf253f.jpg": {
+    "chair": 0.997,
+    "person": 0.999,
+    "dog": 0.999
+  },
+  "2438085746_588dce8724.jpg": {
+    "frisbee": 0.996,
+    "dog": 1.0,
+    "car": 0.628
+  },
+  "2256231539_05c27179f1.jpg": {
+    "sports ball": 0.983,
+    "person": 0.999,
+    "car": 0.562,
+    "umbrella": 0.812
+  },
+  "3251234434_d01e25a50a.jpg": {
+    "person": 0.996,
+    "dog": 0.999,
+    "backpack": 0.72,
+    "handbag": 0.376
+  },
+  "3452982513_36f2bc81fa.jpg": {
+    "snowboard": 0.998,
+    "person": 0.999
+  },
+  "3564385317_1bf5094068.jpg": {
+    "cell phone": 0.37,
+    "person": 1.0
+  },
+  "2452686995_621878f561.jpg": {
+    "person": 0.998
+  },
+  "3484576025_a8c50942aa.jpg": {
+    "potted plant": 0.988,
+    "dog": 0.999
+  },
+  "54501196_a9ac9d66f2.jpg": {
+    "person": 1.0,
+    "backpack": 0.995
+  },
+  "1479857177_9d4a6f38fd.jpg": {
+    "suitcase": 0.996,
+    "handbag": 0.572
+  },
+  "3066338314_2c3fb731d1.jpg": {
+    "bowl": 0.997,
+    "book": 0.573,
+    "person": 0.998,
+    "bottle": 0.344,
+    "dining table": 0.973
+  },
+  "3497238310_2abde3965d.jpg": {
+    "person": 1.0,
+    "sports ball": 0.994,
+    "bottle": 0.448
+  },
+  "1236964638_1808784a3c.jpg": {
+    "person": 0.999,
+    "surfboard": 0.31
+  },
+  "1174629344_a2e1a2bdbf.jpg": {
+    "person": 0.999,
+    "traffic light": 0.993,
+    "handbag": 0.994,
+    "bus": 0.966,
+    "backpack": 0.914,
+    "car": 0.926,
+    "bottle": 0.982
+  },
+  "3328646934_5cca4cebce.jpg": {
+    "person": 1.0,
+    "skateboard": 0.382,
+    "surfboard": 0.899
+  },
+  "2914737181_0c8e052da8.jpg": {
+    "boat": 0.692,
+    "surfboard": 0.998,
+    "person": 0.998
+  },
+  "2596619849_7b635dd310.jpg": {
+    "bench": 0.978,
+    "person": 0.999
+  },
+  "3697153626_90fb177731.jpg": {
+    "person": 0.999
+  },
+  "3044745642_1d0784ff29.jpg": {
+    "chair": 0.967,
+    "sports ball": 0.99,
+    "person": 1.0,
+    "dining table": 0.588
+  },
+  "757046028_ff5999f91b.jpg": {
+    "person": 1.0,
+    "handbag": 0.399,
+    "surfboard": 0.339
+  },
+  "3447155358_5b5b59b15e.jpg": {
+    "tennis racket": 0.999,
+    "person": 1.0
+  },
+  "269650644_059a84ece5.jpg": {
+    "backpack": 0.953,
+    "person": 0.99,
+    "snowboard": 0.808,
+    "bench": 0.921,
+    "handbag": 0.753
+  },
+  "1394620454_bf708cc501.jpg": {
+    "person": 1.0
+  },
+  "2877511986_c965ced502.jpg": {
+    "surfboard": 0.498,
+    "person": 0.991
+  },
+  "2977246776_b14be8290d.jpg": {
+    "handbag": 0.768,
+    "person": 0.999,
+    "kite": 0.548
+  },
+  "765929807_de381cc764.jpg": {
+    "person": 0.999,
+    "bench": 0.466,
+    "frisbee": 0.989
+  },
+  "256292144_b53aadae27.jpg": {
+    "bench": 0.995,
+    "person": 0.998,
+    "dog": 0.999
+  },
+  "2496399593_a24954a5ca.jpg": {
+    "handbag": 0.602,
+    "person": 0.999
+  },
+  "3497106366_d1a256e723.jpg": {
+    "surfboard": 0.969,
+    "person": 1.0
+  },
+  "3224227640_31865b3651.jpg": {
+    "dog": 0.999
+  },
+  "509123893_07b8ea82a9.jpg": {
+    "person": 0.996
+  },
+  "3571675421_7e07ac07c5.jpg": {
+    "dog": 1.0
+  },
+  "2251992614_0c601fae2c.jpg": {
+    "bicycle": 0.94,
+    "person": 0.999,
+    "handbag": 0.983,
+    "umbrella": 0.996,
+    "tie": 0.303,
+    "traffic light": 0.986
+  },
+  "109671650_f7bbc297fa.jpg": {
+    "person": 1.0
+  },
+  "2826647354_650ff5eb03.jpg": {
+    "bicycle": 0.64,
+    "person": 0.999
+  },
+  "1308617539_54e1a3dfbe.jpg": {
+    "boat": 0.924,
+    "person": 1.0,
+    "surfboard": 0.997
+  },
+  "1042020065_fb3d3ba5ba.jpg": {
+    "boat": 0.981,
+    "person": 0.998
+  },
+  "2563578471_9a4e4c2ecc.jpg": {
+    "kite": 0.895,
+    "person": 1.0
+  },
+  "2355763034_9fb61a8165.jpg": {
+    "person": 0.972
+  },
+  "1801188148_a176954965.jpg": {
+    "dog": 0.999
+  },
+  "3163281186_e2f43dfb5f.jpg": {
+    "person": 0.999,
+    "backpack": 0.962,
+    "elephant": 0.994
+  },
+  "3204712107_5a06a81002.jpg": {
+    "potted plant": 0.963,
+    "car": 0.999,
+    "person": 0.999,
+    "truck": 0.938,
+    "umbrella": 0.983
+  },
+  "3436259762_43709321ff.jpg": {
+    "book": 0.535,
+    "sports ball": 0.379,
+    "couch": 0.334,
+    "dog": 0.999
+  },
+  "3103231330_db98b14501.jpg": {
+    "potted plant": 0.816,
+    "tie": 0.784,
+    "person": 0.999,
+    "handbag": 0.974,
+    "car": 0.892,
+    "traffic light": 0.97
+  },
+  "1235681222_819231767a.jpg": {
+    "handbag": 0.387,
+    "bench": 0.833,
+    "person": 0.997,
+    "backpack": 0.465
+  },
+  "3304712466_18cbdb85fe.jpg": {
+    "bicycle": 0.995,
+    "person": 1.0,
+    "umbrella": 0.868,
+    "truck": 0.558,
+    "cell phone": 0.535,
+    "backpack": 0.957,
+    "car": 0.445
+  },
+  "1584315962_5b0b45d02d.jpg": {
+    "backpack": 0.989,
+    "skis": 0.914,
+    "person": 1.0
+  },
+  "749840385_e004bf3b7c.jpg": {
+    "cell phone": 0.997,
+    "person": 0.999
+  },
+  "2880874989_a33b632924.jpg": {
+    "microwave": 0.776,
+    "bottle": 0.979,
+    "vase": 0.372,
+    "oven": 0.464,
+    "person": 1.0
+  },
+  "244760289_f4467b2b67.jpg": {
+    "person": 1.0,
+    "backpack": 0.888,
+    "car": 0.475
+  },
+  "2579572274_826598b14a.jpg": {
+    "couch": 0.968,
+    "person": 1.0,
+    "cell phone": 0.998
+  },
+  "2178064851_bb39652d28.jpg": {
+    "surfboard": 0.454,
+    "person": 0.998
+  },
+  "1362128028_8422d53dc4.jpg": {
+    "person": 0.993,
+    "suitcase": 0.921,
+    "cup": 0.693
+  },
+  "104136873_5b5d41be75.jpg": {
+    "cell phone": 0.711,
+    "person": 1.0,
+    "backpack": 0.989,
+    "frisbee": 0.506
+  },
+  "1316247213_1d2c726dd5.jpg": {
+    "baseball glove": 0.972,
+    "person": 0.999
+  },
+  "1167662968_e466f1e80a.jpg": {
+    "remote": 0.891,
+    "person": 0.943
+  },
+  "2565618804_8d7ed87389.jpg": {
+    "person": 0.997,
+    "handbag": 0.848,
+    "umbrella": 0.991,
+    "bicycle": 0.902
+  },
+  "476760133_c33d2bd83d.jpg": {
+    "dog": 0.999
+  },
+  "2088532947_c628e44c4a.jpg": {
+    "person": 0.983,
+    "toothbrush": 0.893
+  },
+  "3453313865_1ebff5393c.jpg": {
+    "person": 0.999,
+    "skateboard": 1.0
+  },
+  "3142055158_01b9e4caa4.jpg": {
+    "person": 0.987,
+    "cell phone": 0.949,
+    "sports ball": 0.39,
+    "baseball glove": 0.492
+  },
+  "2288099178_41091aa00c.jpg": {
+    "baseball glove": 0.988,
+    "person": 0.999
+  },
+  "2501595799_6316001e89.jpg": {
+    "person": 1.0,
+    "surfboard": 0.947
+  },
+  "2558312618_13d362df66.jpg": {
+    "dog": 0.999
+  },
+  "506343925_b30a235de6.jpg": {
+    "dog": 0.999
+  },
+  "313051099_1bb87d6c56.jpg": {
+    "apple": 0.913,
+    "dog": 0.99,
+    "person": 0.403
+  },
+  "2531531628_b4a5041680.jpg": {
+    "person": 0.999,
+    "bench": 0.99
+  },
+  "3206919175_e3a11b6874.jpg": {
+    "couch": 0.908,
+    "person": 0.991,
+    "bottle": 0.491,
+    "tie": 0.985
+  },
+  "1527333441_af65636a74.jpg": {
+    "chair": 0.905,
+    "dining table": 0.906,
+    "person": 0.999,
+    "bottle": 0.78,
+    "motorcycle": 0.759,
+    "truck": 0.96
+  },
+  "393987665_91d28f0ed0.jpg": {
+    "umbrella": 0.914,
+    "person": 0.999,
+    "handbag": 0.923,
+    "car": 0.681
+  },
+  "405615014_03be7ef618.jpg": {
+    "person": 1.0,
+    "backpack": 0.683,
+    "car": 0.995
+  },
+  "2861932486_52befd8592.jpg": {
+    "handbag": 0.977,
+    "person": 1.0,
+    "carrot": 0.347,
+    "orange": 0.402
+  },
+  "2356664078_4b1e6e465d.jpg": {
+    "frisbee": 0.956,
+    "dog": 0.999
+  },
+  "3240558825_cd859d6230.jpg": {
+    "person": 0.99,
+    "boat": 0.99,
+    "clock": 0.824
+  },
+  "2745663684_650f84e1e6.jpg": {
+    "person": 1.0,
+    "skateboard": 0.994
+  },
+  "2265367960_7928c5642f.jpg": {
+    "hot dog": 0.867,
+    "person": 0.999,
+    "cell phone": 0.944
+  },
+  "2991575785_bd4868e215.jpg": {
+    "car": 0.993,
+    "orange": 0.956,
+    "motorcycle": 0.985,
+    "cup": 0.996,
+    "person": 1.0,
+    "frisbee": 0.423,
+    "truck": 0.827
+  },
+  "3547368652_0d85c665d3.jpg": {
+    "person": 0.999,
+    "skateboard": 1.0
+  },
+  "1445123245_c7b9db0e0c.jpg": {
+    "dog": 0.999
+  },
+  "3092370204_029b6bc10a.jpg": {
+    "person": 0.998
+  },
+  "3685373706_37f2ced9ff.jpg": {
+    "person": 0.958,
+    "clock": 0.354,
+    "cake": 0.863,
+    "handbag": 0.335,
+    "cell phone": 0.902,
+    "umbrella": 0.437
+  },
+  "3132832452_c354c6396c.jpg": {
+    "remote": 0.423,
+    "person": 0.999,
+    "couch": 0.852,
+    "book": 0.441,
+    "chair": 0.963,
+    "clock": 0.8
+  },
+  "1149179852_acad4d7300.jpg": {
+    "horse": 0.999,
+    "person": 0.999
+  },
+  "256085101_2c2617c5d0.jpg": {
+    "dog": 0.994
+  },
+  "3674521435_89ff681074.jpg": {
+    "bicycle": 0.997,
+    "bench": 0.863,
+    "person": 1.0,
+    "umbrella": 0.598,
+    "backpack": 0.323
+  },
+  "843616798_5ab0ecb525.jpg": {
+    "sheep": 0.997,
+    "dog": 0.999
+  },
+  "3326204251_2f9e446a2f.jpg": {
+    "cell phone": 0.93,
+    "backpack": 0.892,
+    "person": 0.999,
+    "handbag": 0.716
+  },
+  "2425262733_afe0718276.jpg": {
+    "skateboard": 1.0,
+    "person": 1.0
+  },
+  "3583321426_f373c52161.jpg": {
+    "handbag": 0.963,
+    "book": 0.987,
+    "chair": 0.371,
+    "person": 1.0
+  },
+  "2229509318_be3fef006b.jpg": {
+    "dog": 0.999,
+    "person": 1.0
+  },
+  "1356543628_c13ebe38fb.jpg": {
+    "hair drier": 0.975,
+    "person": 0.963,
+    "teddy bear": 0.817,
+    "backpack": 0.312
+  },
+  "3344948183_5b89379585.jpg": {
+    "person": 0.998,
+    "tie": 0.548
+  },
+  "3351360323_91bb341350.jpg": {
+    "tie": 0.879,
+    "handbag": 0.572,
+    "person": 0.998
+  },
+  "3268908792_c24529fe88.jpg": {
+    "person": 0.998,
+    "umbrella": 0.972,
+    "motorcycle": 0.999
+  },
+  "2051194177_fbeee211e3.jpg": {
+    "dog": 0.999
+  },
+  "3724718895_bd03f4a4dc.jpg": {
+    "dog": 0.993,
+    "sports ball": 0.699
+  },
+  "2228022180_9597b2a458.jpg": {
+    "handbag": 0.965,
+    "bottle": 0.941,
+    "person": 0.995,
+    "backpack": 0.988,
+    "cell phone": 0.662
+  },
+  "3029715635_43ab414dfb.jpg": {
+    "frisbee": 0.982,
+    "dog": 0.999
+  },
+  "3429581486_4556471d1a.jpg": {
+    "dog": 0.999
+  },
+  "2867026654_38be983b44.jpg": {
+    "dog": 1.0,
+    "frisbee": 0.998
+  },
+  "442918418_0f29c97fa9.jpg": {
+    "person": 0.418,
+    "dog": 0.999
+  },
+  "1122944218_8eb3607403.jpg": {
+    "wine glass": 0.961,
+    "person": 1.0
+  },
+  "2218334049_e649dbdb1a.jpg": {
+    "frisbee": 0.66,
+    "dog": 0.999
+  },
+  "1918573100_d31cbb6b77.jpg": {
+    "dog": 1.0
+  },
+  "244870123_dcb6e53643.jpg": {
+    "dog": 0.999
+  },
+  "2664102751_d5a737a566.jpg": {
+    "person": 0.999
+  },
+  "3541162969_68fa4a60df.jpg": {
+    "person": 0.998
+  },
+  "2900274587_f2cbca4c58.jpg": {
+    "person": 0.998,
+    "boat": 0.99
+  },
+  "2320125735_27fe729948.jpg": {
+    "sports ball": 0.999,
+    "dog": 0.999
+  },
+  "2675397335_1dcdbd12f5.jpg": {
+    "cow": 0.997
+  },
+  "262963190_a78b799e89.jpg": {
+    "snowboard": 0.693,
+    "backpack": 0.831,
+    "person": 1.0
+  },
+  "975131015_9acd25db9c.jpg": {
+    "zebra": 0.903,
+    "person": 0.999,
+    "elephant": 0.43
+  },
+  "3357194782_c261bb6cbf.jpg": {
+    "person": 0.999,
+    "train": 0.942,
+    "truck": 0.342
+  },
+  "3146937399_8c046b7b1a.jpg": {
+    "dog": 0.805,
+    "backpack": 0.799,
+    "person": 0.999,
+    "handbag": 0.415
+  },
+  "3228069008_edb2961fc4.jpg": {
+    "dog": 0.998
+  },
+  "3677302645_8cd3fac70d.jpg": {
+    "person": 0.999,
+    "kite": 0.937,
+    "handbag": 0.44
+  },
+  "2825668136_107223182c.jpg": {
+    "bicycle": 0.998,
+    "person": 0.998
+  },
+  "278388986_78ba84eb8f.jpg": {
+    "person": 0.999,
+    "skis": 0.793,
+    "backpack": 0.978,
+    "suitcase": 0.324
+  },
+  "240696675_7d05193aa0.jpg": {
+    "dog": 1.0
+  },
+  "560278886_df4bd2e212.jpg": {
+    "person": 1.0,
+    "backpack": 0.33,
+    "sports ball": 0.999
+  },
+  "3655326478_4472c5c630.jpg": {
+    "person": 0.999,
+    "dog": 1.0,
+    "frisbee": 0.994,
+    "backpack": 0.426
+  },
+  "3161044966_27bf6f9dec.jpg": {
+    "dog": 0.999,
+    "chair": 0.692,
+    "couch": 0.996
+  },
+  "2715035273_8fc8b1291c.jpg": {
+    "cell phone": 0.389,
+    "handbag": 0.579,
+    "motorcycle": 0.567,
+    "person": 0.999,
+    "tie": 0.679,
+    "backpack": 0.958,
+    "bus": 0.404
+  },
+  "3318564834_4ccea90497.jpg": {
+    "couch": 0.376,
+    "person": 0.999
+  },
+  "2278110011_ba846e7795.jpg": {
+    "person": 1.0
+  },
+  "2731171552_4a808c7d5a.jpg": {
+    "person": 0.998
+  },
+  "3157220149_cc3c8cc84d.jpg": {
+    "backpack": 0.804,
+    "person": 0.999,
+    "cell phone": 0.979,
+    "book": 0.962,
+    "handbag": 0.978
+  },
+  "288025239_5e59ba9c3b.jpg": {
+    "umbrella": 0.989,
+    "person": 0.995
+  },
+  "2528552898_9e49a7033f.jpg": {
+    "person": 0.996,
+    "handbag": 0.367,
+    "dog": 0.756,
+    "car": 0.999,
+    "truck": 0.36
+  },
+  "2300229745_af7a20c959.jpg": {
+    "frisbee": 0.79,
+    "dog": 0.989
+  },
+  "2393924525_1bf45ca217.jpg": {
+    "sports ball": 0.999,
+    "person": 0.999,
+    "tennis racket": 0.996
+  },
+  "3446586125_cafa0bfd67.jpg": {
+    "dog": 0.999,
+    "frisbee": 0.961
+  },
+  "3330680118_4e541889c1.jpg": {
+    "skis": 0.953,
+    "person": 0.998
+  },
+  "2348491126_30db0d46ef.jpg": {
+    "person": 0.996,
+    "backpack": 0.963,
+    "car": 0.928
+  },
+  "2718027742_70a72f99ae.jpg": {
+    "person": 0.999,
+    "surfboard": 0.902
+  },
+  "3564312955_716e86c48b.jpg": {
+    "person": 0.999
+  },
+  "3182570190_48214e54c7.jpg": {
+    "bicycle": 0.987,
+    "person": 0.998,
+    "bottle": 0.472,
+    "book": 0.766,
+    "backpack": 0.988
+  },
+  "3173928684_4ea0ee5114.jpg": {
+    "dog": 0.974
+  },
+  "861608773_bdafd5c996.jpg": {
+    "sports ball": 0.677,
+    "bench": 0.998,
+    "dog": 0.991
+  },
+  "2734219983_fe86a60bf9.jpg": {
+    "handbag": 0.843,
+    "truck": 0.858,
+    "backpack": 0.422,
+    "umbrella": 0.993,
+    "bicycle": 0.917,
+    "motorcycle": 0.329,
+    "person": 0.999,
+    "car": 0.991
+  },
+  "1282392036_5a0328eb86.jpg": {
+    "bicycle": 0.943,
+    "person": 0.996,
+    "handbag": 0.81
+  },
+  "2444935470_7b0226b756.jpg": {
+    "person": 0.999,
+    "frisbee": 0.988
+  },
+  "2120411340_104eb610b1.jpg": {
+    "dog": 0.999,
+    "cow": 0.999
+  },
+  "3551787566_b5ebbe2440.jpg": {
+    "backpack": 0.98,
+    "person": 1.0,
+    "bicycle": 0.998
+  },
+  "3524519277_bd0c3e7382.jpg": {
+    "backpack": 0.975,
+    "person": 1.0,
+    "handbag": 0.888,
+    "bottle": 0.998
+  },
+  "2101808682_0d66ef4a08.jpg": {
+    "bird": 0.995,
+    "person": 0.994
+  },
+  "3149804151_1cc8d10783.jpg": {
+    "motorcycle": 0.998,
+    "person": 0.999
+  },
+  "181777261_84c48b31cb.jpg": {
+    "chair": 0.891,
+    "person": 0.995,
+    "kite": 0.942
+  },
+  "241347823_6b25c3e58e.jpg": {
+    "person": 0.995,
+    "baseball glove": 0.841
+  },
+  "3333675897_0043f992d3.jpg": {
+    "couch": 0.31,
+    "sports ball": 0.993,
+    "dog": 0.999,
+    "person": 0.999,
+    "chair": 0.985
+  },
+  "3683592946_262e9bfbfd.jpg": {
+    "bird": 0.998
+  },
+  "2837808847_5407af1986.jpg": {
+    "boat": 0.61,
+    "dog": 0.999
+  },
+  "2708176152_1634cb754d.jpg": {
+    "bicycle": 0.993,
+    "person": 0.999,
+    "handbag": 0.666
+  },
+  "3540598210_972f0ff573.jpg": {
+    "bench": 0.935,
+    "dining table": 0.457,
+    "person": 1.0,
+    "car": 0.994,
+    "parking meter": 0.538,
+    "banana": 0.991,
+    "chair": 0.454
+  },
+  "2394267183_735d2dc868.jpg": {
+    "car": 0.998,
+    "truck": 0.978,
+    "fire hydrant": 0.986,
+    "person": 1.0,
+    "dog": 0.999
+  },
+  "1547883892_e29b3db42e.jpg": {
+    "chair": 0.852,
+    "truck": 0.929,
+    "car": 0.953,
+    "book": 0.662,
+    "handbag": 0.341,
+    "dining table": 0.922,
+    "cup": 0.952,
+    "person": 1.0,
+    "bench": 0.977
+  },
+  "3004291289_c4892898ae.jpg": {
+    "person": 1.0
+  },
+  "2875528143_94d9480fdd.jpg": {
+    "person": 1.0
+  },
+  "3684680947_f1c460242f.jpg": {
+    "person": 1.0
+  },
+  "2053777548_108e54c826.jpg": {
+    "dog": 0.999,
+    "sports ball": 0.94
+  },
+  "2136514643_93d8f75a77.jpg": {
+    "potted plant": 0.759,
+    "cell phone": 0.988,
+    "handbag": 0.997,
+    "person": 1.0
+  },
+  "2121140070_a09644550b.jpg": {
+    "person": 1.0,
+    "car": 0.379,
+    "frisbee": 0.998
+  },
+  "3622216490_1314a58b66.jpg": {
+    "person": 0.999,
+    "skateboard": 1.0
+  },
+  "1801663973_5ad393caeb.jpg": {
+    "person": 0.998,
+    "cell phone": 0.5
+  },
+  "3262849619_0bc4f88ef9.jpg": {
+    "frisbee": 0.998,
+    "dog": 1.0
+  },
+  "3474958471_9106beb07f.jpg": {
+    "snowboard": 0.997,
+    "person": 0.999
+  },
+  "3104690333_4314d979de.jpg": {
+    "snowboard": 0.973,
+    "person": 1.0
+  },
+  "2883324329_24361e2d49.jpg": {
+    "kite": 0.898,
+    "person": 0.995,
+    "sports ball": 0.888,
+    "stop sign": 0.614
+  },
+  "3152317129_177b4678b7.jpg": {
+    "person": 0.986,
+    "surfboard": 0.632
+  },
+  "2604305843_ebe3e8a328.jpg": {
+    "motorcycle": 0.743,
+    "person": 0.916
+  },
+  "2565685680_c30972455d.jpg": {
+    "dog": 0.975,
+    "surfboard": 0.554
+  },
+  "3085667767_66041b202e.jpg": {
+    "person": 0.998,
+    "surfboard": 0.997
+  },
+  "543326592_70bd4d8602.jpg": {
+    "person": 0.999,
+    "bottle": 0.58,
+    "backpack": 0.985,
+    "handbag": 0.79
+  },
+  "2525270674_4ab536e7ec.jpg": {
+    "bench": 0.516,
+    "truck": 0.526,
+    "frisbee": 0.953,
+    "person": 0.988,
+    "bus": 0.878,
+    "dog": 0.997,
+    "car": 0.934
+  },
+  "241345522_c3c266a02a.jpg": {
+    "person": 0.999,
+    "chair": 0.617,
+    "baseball bat": 0.334,
+    "sports ball": 0.991
+  },
+  "1077546505_a4f6c4daa9.jpg": {
+    "person": 0.999
+  },
+  "1600208439_e94527b80f.jpg": {
+    "dog": 0.999
+  },
+  "3053916979_848d32261b.jpg": {
+    "person": 1.0,
+    "cell phone": 0.634,
+    "remote": 0.944
+  },
+  "3294952558_96bb8c8cf3.jpg": {
+    "cow": 0.995
+  },
+  "125319704_49ead3463c.jpg": {
+    "backpack": 0.884,
+    "bicycle": 0.998,
+    "person": 1.0
+  },
+  "2466093839_33bbc8cbd9.jpg": {
+    "person": 0.998,
+    "skateboard": 0.978,
+    "sports ball": 0.537
+  },
+  "2268109835_d6edbe1c2b.jpg": {
+    "kite": 0.971,
+    "bird": 0.81,
+    "giraffe": 0.898
+  },
+  "401079494_562454c4d6.jpg": {
+    "sheep": 0.994
+  },
+  "3208987435_780ae35ef0.jpg": {
+    "person": 0.994
+  },
+  "3203872773_6c30f64be3.jpg": {
+    "person": 1.0
+  },
+  "2832453252_a06f7826a8.jpg": {
+    "person": 1.0,
+    "handbag": 0.538,
+    "car": 0.885
+  },
+  "2843695880_eeea6c67db.jpg": {
+    "person": 0.999
+  },
+  "2301867590_98c0ecb0cb.jpg": {
+    "snowboard": 0.769,
+    "person": 0.999
+  },
+  "3084018061_df66d98325.jpg": {
+    "wine glass": 0.832,
+    "tv": 0.956,
+    "person": 0.998,
+    "tie": 0.302,
+    "cup": 0.97,
+    "bottle": 0.672
+  },
+  "3159995270_17334ccb5b.jpg": {
+    "skis": 0.991,
+    "person": 1.0
+  },
+  "3701878677_8f2c26227b.jpg": {
+    "bicycle": 0.956,
+    "person": 0.999
+  },
+  "3702436188_2c26192fd0.jpg": {
+    "car": 0.981,
+    "truck": 0.995,
+    "person": 0.999,
+    "skateboard": 0.859,
+    "stop sign": 0.953
+  },
+  "2335428699_4eba9b6245.jpg": {
+    "person": 0.999
+  },
+  "3485599424_94de8ede51.jpg": {
+    "dog": 1.0
+  },
+  "1425485485_d7c97a5470.jpg": {
+    "chair": 0.867,
+    "couch": 0.535,
+    "person": 0.988,
+    "dining table": 0.318
+  },
+  "2328106090_b7c2725501.jpg": {
+    "bicycle": 0.998,
+    "person": 1.0
+  },
+  "3529211822_1dabdb3a9c.jpg": {
+    "bench": 0.41,
+    "dog": 0.989,
+    "bowl": 0.994
+  },
+  "2092419948_eea8001d0f.jpg": {
+    "boat": 0.629,
+    "person": 0.999
+  },
+  "2215165918_2bf5b659dd.jpg": {
+    "dog": 0.999
+  },
+  "3021780428_497542a072.jpg": {
+    "bicycle": 0.951,
+    "cell phone": 0.379,
+    "person": 1.0
+  },
+  "2309860995_c2e2a0feeb.jpg": {
+    "tie": 0.561,
+    "backpack": 0.914,
+    "person": 0.999
+  },
+  "1352398363_9cc8ffcce9.jpg": {
+    "handbag": 0.615,
+    "person": 0.999
+  },
+  "424379231_23f1ade134.jpg": {
+    "dog": 1.0,
+    "bench": 0.878
+  },
+  "3163477256_073605e06e.jpg": {
+    "person": 0.987,
+    "sports ball": 0.989
+  },
+  "1104133405_c04a00707f.jpg": {
+    "person": 1.0,
+    "bench": 0.985,
+    "sports ball": 0.999,
+    "chair": 0.333
+  },
+  "3234115903_f4dfc8fc75.jpg": {
+    "person": 0.998,
+    "sports ball": 0.998,
+    "baseball bat": 0.978
+  },
+  "2483792149_a9b4ffecec.jpg": {
+    "orange": 0.373,
+    "person": 0.998
+  },
+  "155221027_b23a4331b7.jpg": {
+    "person": 1.0,
+    "kite": 0.998,
+    "backpack": 0.534
+  },
+  "97406261_5eea044056.jpg": {
+    "chair": 0.804,
+    "couch": 0.96,
+    "dog": 0.985,
+    "clock": 0.727,
+    "remote": 0.365
+  },
+  "859620561_de417cac1e.jpg": {
+    "dog": 0.999,
+    "frisbee": 0.999
+  },
+  "1222322358_225067636e.jpg": {
+    "suitcase": 0.914,
+    "person": 0.999
+  },
+  "3281078518_630a7a7f4f.jpg": {
+    "bottle": 0.973,
+    "cat": 0.962,
+    "bird": 0.992,
+    "bench": 0.656
+  },
+  "3619806638_7480883039.jpg": {
+    "skateboard": 0.999,
+    "person": 1.0
+  },
+  "3415311628_c220a65762.jpg": {
+    "person": 0.997,
+    "motorcycle": 0.408
+  },
+  "3259160693_067ec7ebc3.jpg": {
+    "cell phone": 0.461,
+    "person": 0.998,
+    "handbag": 0.926,
+    "skateboard": 0.789,
+    "bench": 0.712
+  },
+  "354642192_3b7666a2dd.jpg": {
+    "person": 0.999,
+    "surfboard": 0.436
+  },
+  "2967549094_d32422eb01.jpg": {
+    "person": 0.995,
+    "train": 0.99
+  },
+  "2392625002_83a5a0978f.jpg": {
+    "backpack": 0.984,
+    "dog": 0.995
+  },
+  "3667157255_4e66d11dc2.jpg": {
+    "person": 1.0,
+    "traffic light": 0.307,
+    "carrot": 0.355
+  },
+  "3165826902_6bf9c4bdb2.jpg": {
+    "skateboard": 0.991,
+    "person": 1.0
+  },
+  "765091078_a8a11c6f9e.jpg": {
+    "person": 1.0
+  },
+  "260231029_966e2f1727.jpg": {
+    "dog": 0.992
+  },
+  "2984704498_29b53df5df.jpg": {
+    "car": 0.767,
+    "person": 0.999
+  },
+  "3602676311_824b2c04ba.jpg": {
+    "person": 0.986,
+    "motorcycle": 0.792
+  },
+  "2131762850_5293a288d9.jpg": {
+    "backpack": 0.344,
+    "person": 0.998
+  },
+  "310715139_7f05468042.jpg": {
+    "dog": 0.995
+  },
+  "2792195540_af5fb95caa.jpg": {
+    "person": 1.0,
+    "skateboard": 0.967
+  },
+  "2271890493_da441718ba.jpg": {
+    "person": 0.989,
+    "dog": 0.97
+  },
+  "1356796100_b265479721.jpg": {
+    "bird": 0.448,
+    "person": 0.993
+  },
+  "2698119128_62b4741043.jpg": {
+    "person": 0.999
+  },
+  "3073579130_7c95d16a7f.jpg": {
+    "cell phone": 0.973,
+    "person": 0.998
+  },
+  "3339105374_cc41e0b7d7.jpg": {
+    "dog": 0.994,
+    "handbag": 0.771,
+    "backpack": 0.897,
+    "person": 1.0
+  },
+  "2642688531_8fb68b2147.jpg": {
+    "person": 0.999
+  },
+  "2199083344_3aa77f4879.jpg": {
+    "person": 0.998,
+    "bottle": 0.995
+  },
+  "2275372714_017c269742.jpg": {
+    "bottle": 0.952,
+    "person": 0.999,
+    "baseball bat": 0.709
+  },
+  "2288315705_5f4c37d932.jpg": {
+    "dog": 1.0
+  },
+  "1163282319_b729b24c46.jpg": {
+    "frisbee": 0.41,
+    "person": 0.999
+  },
+  "3346918203_986dca6641.jpg": {
+    "bicycle": 0.998,
+    "backpack": 0.981,
+    "person": 0.999
+  },
+  "2616508003_fa5ca5780d.jpg": {
+    "person": 0.997,
+    "motorcycle": 0.998
+  },
+  "3463523977_f2ed231585.jpg": {
+    "person": 0.999,
+    "bird": 0.999,
+    "bench": 0.996
+  },
+  "107582366_d86f2d3347.jpg": {
+    "chair": 0.622,
+    "person": 0.999,
+    "cup": 0.879,
+    "dining table": 0.964,
+    "bottle": 0.964,
+    "bowl": 0.518
+  },
+  "1164765687_7aca07bbe7.jpg": {
+    "teddy bear": 0.998,
+    "person": 0.944,
+    "dog": 0.91,
+    "bed": 0.899
+  },
+  "3652572138_34d6b72999.jpg": {
+    "person": 0.969,
+    "cell phone": 0.733,
+    "potted plant": 0.757,
+    "bench": 0.5
+  },
+  "278608022_4175813019.jpg": {
+    "person": 1.0,
+    "sports ball": 0.999
+  },
+  "2738255684_0324ed062d.jpg": {
+    "horse": 0.972,
+    "chair": 0.554
+  },
+  "3535304540_0247e8cf8c.jpg": {
+    "airplane": 0.999
+  },
+  "3380364224_2626d9d354.jpg": {
+    "person": 1.0,
+    "snowboard": 0.999
+  },
+  "3587781729_bd21ce7b11.jpg": {
+    "car": 0.994,
+    "bench": 0.991,
+    "person": 0.998
+  },
+  "3003612178_8230d65833.jpg": {
+    "person": 0.976
+  },
+  "485357535_b45ba5b6da.jpg": {
+    "person": 0.999,
+    "car": 0.59,
+    "skateboard": 0.999
+  },
+  "1312954382_cf6d70d63a.jpg": {
+    "person": 0.999
+  },
+  "3351111378_b5d80783a1.jpg": {
+    "surfboard": 0.924,
+    "person": 0.988
+  },
+  "2100046085_69b59b6645.jpg": {
+    "dog": 0.998
+  },
+  "407678652_1f475acd65.jpg": {
+    "person": 0.999,
+    "backpack": 0.996,
+    "sports ball": 0.502
+  },
+  "1009434119_febe49276a.jpg": {
+    "dog": 1.0
+  },
+  "3676432043_0ca418b861.jpg": {
+    "person": 0.994
+  },
+  "2593695271_4d9cc9bd6f.jpg": {
+    "backpack": 0.995,
+    "handbag": 0.616,
+    "person": 0.999
+  },
+  "252124738_796599e94b.jpg": {
+    "bench": 0.424,
+    "person": 0.999,
+    "handbag": 0.987,
+    "cell phone": 0.542,
+    "clock": 0.715,
+    "umbrella": 0.845
+  },
+  "2255342813_5b2ac6d633.jpg": {
+    "person": 0.999
+  },
+  "384465575_31294122c0.jpg": {
+    "backpack": 0.983,
+    "bicycle": 0.999,
+    "traffic light": 0.738,
+    "person": 1.0
+  },
+  "2260369648_e21ae6494a.jpg": {
+    "person": 0.993
+  },
+  "2716251485_d6113f4c8a.jpg": {
+    "car": 0.997,
+    "person": 0.999,
+    "train": 0.457
+  },
+  "3519155763_045a6a55e2.jpg": {
+    "dog": 0.996
+  },
+  "3398746625_5199beea71.jpg": {
+    "skateboard": 0.965,
+    "kite": 0.829,
+    "person": 1.0
+  },
+  "2635908229_b9fc90d3fb.jpg": {
+    "person": 1.0
+  }
+}
