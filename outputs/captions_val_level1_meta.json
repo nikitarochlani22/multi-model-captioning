@@ -1,0 +1,7 @@
+{
+ "temperature": "0.7",
+ "delta": 0.03,
+ "detector": "detr t0.3 + consensus>=2",
+ "sensitive": "unconfirmed by any other model",
+ "chooser_clip": "openai/clip-vit-base-patch32"
+}
