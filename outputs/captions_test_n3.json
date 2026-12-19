@@ -1,0 +1,17 @@
+{
+  "2874984466_1aafec2c9f.jpg": {
+    "BLIP": "a dog chasing a sheep",
+    "ViT-GPT2": "a dog chasing a sheep in a field",
+    "GIT": "a black and white dog chasing a sheep in a field."
+  },
+  "519228867_2fd25e38d4.jpg": {
+    "BLIP": "a little girl in the water",
+    "ViT-GPT2": "a little girl in a pool of water holding a toy",
+    "GIT": "little girl playing in the water"
+  },
+  "3163198309_bbfe504f0a.jpg": {
+    "BLIP": "the snow is white",
+    "ViT-GPT2": "a snowboarder is in the middle of a jump",
+    "GIT": "a man flying through the air while riding skis."
+  }
+}

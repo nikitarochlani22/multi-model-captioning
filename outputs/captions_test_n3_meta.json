@@ -1,0 +1,20 @@
+{
+  "split": "test",
+  "num_images": 3,
+  "device": "cpu",
+  "batch_size": 4,
+  "pad": false,
+  "num_beams": 3,
+  "max_new_tokens": 30,
+  "candidates_t1.0": {
+    "n": 5,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "seed": 42
+  },
+  "seconds_per_model": {
+    "BLIP": 9.5,
+    "ViT-GPT2": 7.2,
+    "GIT": 10.3
+  }
+}

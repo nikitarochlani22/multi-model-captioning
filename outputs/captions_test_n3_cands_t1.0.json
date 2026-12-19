@@ -1,0 +1,71 @@
+{
+  "2874984466_1aafec2c9f.jpg": {
+    "BLIP": [
+      "fence on the back of the field",
+      "the sheep is running",
+      "brown grass in a field",
+      "sheep running away from sheep",
+      "grass in the ground"
+    ],
+    "ViT-GPT2": [
+      "a dog playing with a sheep in a field",
+      "a dog and a dog together in a field",
+      "a dog running next to a cat in the grass",
+      "dogs playing frisbee in an open area",
+      "a dog running in the grass to catch a frisbee"
+    ],
+    "GIT": [
+      "two sheep are chasing a dog on a field.",
+      "a sheep is running in the grass with a dog",
+      "two sheep running on grass next to each other.",
+      "a dog chasing a sheep through a field.",
+      "a dog chasing a sheep while another dog chasing it"
+    ]
+  },
+  "519228867_2fd25e38d4.jpg": {
+    "BLIP": [
+      "little girl in a metal tub in the water",
+      "the little boy in the tub",
+      "a green lawn in the water",
+      "a baby boy swimming",
+      "this is a pool"
+    ],
+    "ViT-GPT2": [
+      "a little girl in the bathtub while holding a large plastic container",
+      "a little girl that is sitting in the pool",
+      "a little girl playing in a pool",
+      "a young child standing in a bucket of water",
+      "a toddler in a bath tub spraying herself with a pool"
+    ],
+    "GIT": [
+      "my daughter went for a swim.",
+      "a young girl takes a bath at the beach in sherbet.",
+      "girl in the water in a swimming pool",
+      "a child plays in the water in the backyard.",
+      "little girl playing in the water"
+    ]
+  },
+  "3163198309_bbfe504f0a.jpg": {
+    "BLIP": [
+      "snow covered area in fore",
+      "the snow is white",
+      "snow capped mountains in the background",
+      "a snowboarder jumps off a slope as others look on",
+      "skiers and snowmobiles on the mountain"
+    ],
+    "ViT-GPT2": [
+      "people on some skis in the snow",
+      "skiers make their way down a snow covered slope",
+      "a person on snowboard jumping a hill on a ski slope",
+      "snowboarders are snowboarding down a mountain",
+      "a person riding a snowboard up the side of a mountain"
+    ],
+    "GIT": [
+      "a skier is going down the snow covered mountain",
+      "skier doing a trick on a slope in the snow.",
+      "a man doing tricks on skis in the air",
+      "a skier jumping on a snow covered slope",
+      "a person on skis jumping over a snowy mountain"
+    ]
+  }
+}
