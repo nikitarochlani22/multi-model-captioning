@@ -1,0 +1,220 @@
+{
+  "3336211088_4c294a870b.jpg": {
+    "handbag": 0.967,
+    "person": 1.0,
+    "book": 0.653,
+    "umbrella": 0.97,
+    "suitcase": 0.354
+  },
+  "1469358746_2a879abaf3.jpg": {
+    "backpack": 0.607,
+    "dog": 0.895,
+    "person": 0.936
+  },
+  "2892467862_52a3c67418.jpg": {
+    "horse": 0.596,
+    "person": 0.999
+  },
+  "478209058_21e2c37c73.jpg": {
+    "snowboard": 0.946,
+    "person": 0.983
+  },
+  "3409947123_a8d07edecf.jpg": {
+    "handbag": 0.534,
+    "person": 0.998
+  },
+  "3410899419_4f8dca6f3f.jpg": {
+    "person": 0.996,
+    "teddy bear": 0.611,
+    "bowl": 0.729
+  },
+  "543363241_74d8246fab.jpg": {
+    "suitcase": 0.715,
+    "person": 1.0,
+    "car": 0.674
+  },
+  "2709648336_15455e60b2.jpg": {
+    "person": 0.998,
+    "frisbee": 1.0,
+    "backpack": 0.656,
+    "dog": 0.999
+  },
+  "3522989916_f20319cc59.jpg": {
+    "dog": 0.999
+  },
+  "3289893683_d4cc3ce208.jpg": {
+    "sports ball": 0.999,
+    "person": 0.998
+  },
+  "2406591500_403f145905.jpg": {
+    "toilet": 0.901,
+    "person": 1.0
+  },
+  "3522076584_7c603d2ac5.jpg": {
+    "person": 0.874,
+    "motorcycle": 0.668
+  },
+  "3356642567_f1d92cb81b.jpg": {
+    "person": 0.976,
+    "bird": 0.561
+  },
+  "3711664623_ef87105ea7.jpg": {
+    "person": 0.999
+  },
+  "3120648767_812c72eabe.jpg": {
+    "motorcycle": 0.999,
+    "person": 0.999
+  },
+  "2540360421_f7c2401da8.jpg": {
+    "person": 0.999
+  },
+  "3048211972_db71d104c2.jpg": {
+    "person": 0.767,
+    "dog": 0.999,
+    "truck": 0.612
+  },
+  "3482859574_3908de3427.jpg": {
+    "backpack": 0.972,
+    "person": 0.999,
+    "handbag": 0.945,
+    "car": 0.478,
+    "umbrella": 0.976,
+    "suitcase": 0.605,
+    "book": 0.79
+  },
+  "430803349_a66c91f64e.jpg": {
+    "dog": 0.889,
+    "surfboard": 0.998
+  },
+  "3356494271_6103d0b556.jpg": {
+    "handbag": 0.747,
+    "person": 0.999,
+    "dog": 0.999
+  },
+  "2312984882_bec7849e09.jpg": {
+    "person": 0.999,
+    "umbrella": 0.675,
+    "chair": 0.362
+  },
+  "3330675488_8692476a4a.jpg": {
+    "skis": 0.969,
+    "person": 0.999
+  },
+  "236476706_175081ce18.jpg": {
+    "person": 0.999,
+    "umbrella": 0.981
+  },
+  "957230475_48f4285ffe.jpg": {
+    "toothbrush": 0.922,
+    "person": 0.992
+  },
+  "3603116579_4a28a932e2.jpg": {
+    "sports ball": 0.999,
+    "person": 1.0,
+    "baseball glove": 0.999
+  },
+  "944788251_a0bcd4b960.jpg": {
+    "person": 0.999,
+    "dog": 0.999
+  },
+  "2410618963_fb78307d18.jpg": {
+    "surfboard": 0.653,
+    "person": 1.0
+  },
+  "379006645_b9a2886b51.jpg": {
+    "dog": 0.999
+  },
+  "3275527950_41aca690a1.jpg": {
+    "person": 0.999
+  },
+  "2635400219_2e1a984fd3.jpg": {
+    "person": 0.998
+  },
+  "453756106_711c20471a.jpg": {
+    "dog": 0.999
+  },
+  "58357057_dea882479e.jpg": {
+    "person": 0.999
+  },
+  "3183060123_ea3af6278b.jpg": {
+    "person": 0.999,
+    "motorcycle": 0.999
+  },
+  "99679241_adc853a5c0.jpg": {
+    "bird": 0.999
+  },
+  "3079786914_fe598b0e54.jpg": {
+    "person": 0.991,
+    "umbrella": 0.984
+  },
+  "533713001_2d36e93509.jpg": {
+    "chair": 0.971,
+    "person": 0.999,
+    "potted plant": 0.996,
+    "dining table": 0.96,
+    "wine glass": 0.307,
+    "umbrella": 0.938,
+    "cup": 0.932,
+    "handbag": 0.402
+  },
+  "2785115802_137fa30000.jpg": {
+    "dog": 0.999
+  },
+  "2193980605_4221c6474d.jpg": {
+    "sports ball": 0.924,
+    "handbag": 0.302,
+    "person": 0.999,
+    "backpack": 0.842
+  },
+  "3043501068_be58ac47e1.jpg": {
+    "person": 0.998,
+    "motorcycle": 0.999
+  },
+  "485921585_1974b1577a.jpg": {
+    "bicycle": 0.99,
+    "person": 0.995
+  },
+  "316577571_27a0e0253e.jpg": {
+    "dog": 1.0
+  },
+  "2887750774_920eb171aa.jpg": {
+    "dog": 0.999,
+    "surfboard": 0.81
+  },
+  "2701042060_92508ea8fa.jpg": {
+    "sports ball": 0.999,
+    "horse": 0.963,
+    "person": 0.996,
+    "dog": 0.999
+  },
+  "3098714492_19939e3b19.jpg": {
+    "tie": 0.991,
+    "potted plant": 0.68,
+    "person": 0.998
+  },
+  "804087017_330bcc8c56.jpg": {
+    "bench": 0.982,
+    "cell phone": 0.428,
+    "person": 0.999,
+    "handbag": 0.626,
+    "umbrella": 0.929,
+    "clock": 0.358
+  },
+  "2410320522_d967f0b75c.jpg": {
+    "dog": 0.999,
+    "bench": 0.798
+  },
+  "3171651115_e07b9d08f6.jpg": {
+    "surfboard": 0.979,
+    "person": 0.999
+  },
+  "3690431163_1d81e19549.jpg": {
+    "person": 1.0
+  },
+  "872135364_8c1e47d163.jpg": {
+    "dog": 0.965
+  },
+  "2052202553_373dad145b.jpg": {
+    "dog": 0.999
+  }
+}
