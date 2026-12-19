@@ -29,11 +29,11 @@ from models.common import get_device, NUM_BEAMS, MAX_NEW_TOKENS
 
 # key used on the command line -> (module, class name, display name used in the JSON)
 MODELS = {
-    "blip":    ("models.blip_model",    "BLIPCaptioner",    "BLIP"),
-    "vitgpt2": ("models.vitgpt2_model", "ViTGPT2Captioner", "ViT-GPT2"),
-    "git":     ("models.git_model",     "GITCaptioner",     "GIT"),
+    "blip":     ("models.blip_model",     "BLIPCaptioner",     "BLIP"),
+    "vitgpt2":  ("models.vitgpt2_model",  "ViTGPT2Captioner",  "ViT-GPT2"),
+    "git":      ("models.git_model",      "GITCaptioner",      "GIT"),
+    "florence": ("models.florence_model", "FlorenceCaptioner", "Florence-2"),
 }
-
 
 def save_json_safely(obj, path):
     """Write to a temporary file first, then replace, so an interruption can't corrupt the file."""

@@ -9,6 +9,7 @@
   "seconds_per_model": {
     "BLIP": 64.5,
     "ViT-GPT2": 30.7,
-    "GIT": 53.4
+    "GIT": 53.4,
+    "Florence-2": 3232.4
   }
 }

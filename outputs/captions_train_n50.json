@@ -2,251 +2,301 @@
   "3336211088_4c294a870b.jpg": {
     "BLIP": "a group of people standing on a sidewalk",
     "ViT-GPT2": "a crowd of people walking down a street",
-    "GIT": "a group of people standing on a city street."
+    "GIT": "a group of people standing on a city street.",
+    "Florence-2": "A group of people standing on a sidewalk."
   },
   "1469358746_2a879abaf3.jpg": {
     "BLIP": "the sky is clear and blue",
     "ViT-GPT2": "a man sitting on top of a ski slope with a dog",
-    "GIT": "a man and his dog sit on a mountain top."
+    "GIT": "a man and his dog sit on a mountain top.",
+    "Florence-2": "A man sitting on a mountain with a dog."
   },
   "2892467862_52a3c67418.jpg": {
     "BLIP": "a boy playing in the water",
     "ViT-GPT2": "a man is spraying water on a flooded street",
-    "GIT": "a boy playing in a fountain with a dog."
+    "GIT": "a boy playing in a fountain with a dog.",
+    "Florence-2": "A young boy is playing in a fountain."
   },
   "478209058_21e2c37c73.jpg": {
     "BLIP": "a person standing on top of a snow covered mountain",
     "ViT-GPT2": "a snow covered mountain with a mountain range",
-    "GIT": "a man riding a snowboard down a snow covered slope."
+    "GIT": "a man riding a snowboard down a snow covered slope.",
+    "Florence-2": "A person on a rock in the snow."
   },
   "3409947123_a8d07edecf.jpg": {
     "BLIP": "a group of people standing around a food stand",
     "ViT-GPT2": "a crowd of people standing around at a carnival",
-    "GIT": "a group of people standing next to each other."
+    "GIT": "a group of people standing next to each other.",
+    "Florence-2": "A group of people standing in front of a food stand."
   },
   "3410899419_4f8dca6f3f.jpg": {
     "BLIP": "kids playing in water",
     "ViT-GPT2": "young children playing in a pool of water",
-    "GIT": "a group of children standing around a water fountain."
+    "GIT": "a group of children standing around a water fountain.",
+    "Florence-2": "A group of naked children standing around a bucket."
   },
   "543363241_74d8246fab.jpg": {
     "BLIP": "a man wearing a pirate costume",
     "ViT-GPT2": "a man with a beard and a backpack",
-    "GIT": "a man in a leather jacket holding keys."
+    "GIT": "a man in a leather jacket holding keys.",
+    "Florence-2": "A man wearing a leather jacket and a red bandana."
   },
   "2709648336_15455e60b2.jpg": {
     "BLIP": "a dog jumping in the air",
     "ViT-GPT2": "a dog jumping in the air to catch a frisbee",
-    "GIT": "a dog jumping in the air to catch a frisbee."
+    "GIT": "a dog jumping in the air to catch a frisbee.",
+    "Florence-2": "A dog jumping in the air to catch a frisbee."
   },
   "3522989916_f20319cc59.jpg": {
     "BLIP": "two dogs playing in the grass",
     "ViT-GPT2": "a dog running with a frisbee in its mouth",
-    "GIT": "two dogs playing with each other in a field."
+    "GIT": "two dogs playing with each other in a field.",
+    "Florence-2": "A dog and a dog running in the grass."
   },
   "3289893683_d4cc3ce208.jpg": {
     "BLIP": "two men playing basketball",
     "ViT-GPT2": "young men playing a game of basketball",
-    "GIT": "person, left, and battle for a loose ball in the first half of their basketball game."
+    "GIT": "person, left, and battle for a loose ball in the first half of their basketball game.",
+    "Florence-2": "A couple of men playing a game of basketball."
   },
   "2406591500_403f145905.jpg": {
     "BLIP": "a group of kids playing with a frc",
     "ViT-GPT2": "a young boy is playing with a frisbee in a park",
-    "GIT": "a couple of kids that are skateboarding in some plants"
+    "GIT": "a couple of kids that are skateboarding in some plants",
+    "Florence-2": "A couple of young boys running through a forest."
   },
   "3522076584_7c603d2ac5.jpg": {
     "BLIP": "a man doing a trick on a bike",
     "ViT-GPT2": "a person riding a bike on a dirt road",
-    "GIT": "a man flying through the air while riding a bike."
+    "GIT": "a man flying through the air while riding a bike.",
+    "Florence-2": "A person on a bike doing a trick in the air."
   },
   "3356642567_f1d92cb81b.jpg": {
     "BLIP": "a little girl in a tree",
     "ViT-GPT2": "a little girl sitting on a tree branch holding a frisbee",
-    "GIT": "a little girl standing in a tree with a smile on her face."
+    "GIT": "a little girl standing in a tree with a smile on her face.",
+    "Florence-2": "A little girl standing next to a tree."
   },
   "3711664623_ef87105ea7.jpg": {
     "BLIP": "a group of people sitting on top of a mountain",
     "ViT-GPT2": "a family posing for a picture on a hillside",
-    "GIT": "family photo on the summit."
+    "GIT": "family photo on the summit.",
+    "Florence-2": "A family sitting on top of a mountain next to a lake."
   },
   "3120648767_812c72eabe.jpg": {
     "BLIP": "a man doing a trick on a motorcycle",
     "ViT-GPT2": "a man riding a dirt bike on top of a dirt field",
-    "GIT": "a man riding a motorcycle on top of a dirt field."
+    "GIT": "a man riding a motorcycle on top of a dirt field.",
+    "Florence-2": "A person on a dirt bike jumping in the air."
   },
   "2540360421_f7c2401da8.jpg": {
     "BLIP": "a man climbing on a rock",
     "ViT-GPT2": "a man that is sitting on a rock",
-    "GIT": "a man climbs up a rock in a cave."
+    "GIT": "a man climbs up a rock in a cave.",
+    "Florence-2": "A man climbing up the side of a rock."
   },
   "3048211972_db71d104c2.jpg": {
     "BLIP": "a pile of trash",
     "ViT-GPT2": "a pile of rubble sitting on top of a building",
-    "GIT": "a cat standing on top of a pile of scrap metal."
+    "GIT": "a cat standing on top of a pile of scrap metal.",
+    "Florence-2": "A dog standing on top of a pile of cement."
   },
   "3482859574_3908de3427.jpg": {
     "BLIP": "a group of women standing on a brick sidewalk",
     "ViT-GPT2": "a woman in a black dress and a man in a white dress",
-    "GIT": "a group of women standing next to each other."
+    "GIT": "a group of women standing next to each other.",
+    "Florence-2": "A group of young women standing next to each other."
   },
   "430803349_a66c91f64e.jpg": {
     "BLIP": "the dog is wet",
     "ViT-GPT2": "a dog in the water with a frisbee in its mouth",
-    "GIT": "a dog in the water with a frisbee in its mouth."
+    "GIT": "a dog in the water with a frisbee in its mouth.",
+    "Florence-2": "A dog in the water with a bone in its mouth."
   },
   "3356494271_6103d0b556.jpg": {
     "BLIP": "two dogs on a dirt road",
     "ViT-GPT2": "two dogs are walking in the woods",
-    "GIT": "a dog that is sitting on the ground next to a couple of people."
+    "GIT": "a dog that is sitting on the ground next to a couple of people.",
+    "Florence-2": "A couple of dogs standing on top of a dirt road."
   },
   "2312984882_bec7849e09.jpg": {
     "BLIP": "a group of men playing instruments in a subway station",
     "ViT-GPT2": "a man standing next to a woman holding a wii controller",
-    "GIT": "a group of men standing next to each other."
+    "GIT": "a group of men standing next to each other.",
+    "Florence-2": "A group of men standing next to each other."
   },
   "3330675488_8692476a4a.jpg": {
     "BLIP": "two children on skis",
     "ViT-GPT2": "two people riding skis down a snow covered slope",
-    "GIT": "a couple of children riding down a snow covered road."
+    "GIT": "a couple of children riding down a snow covered road.",
+    "Florence-2": "A couple of kids riding skis down a snow covered slope."
   },
   "236476706_175081ce18.jpg": {
     "BLIP": "a group of people walking down a street",
     "ViT-GPT2": "women walking down a street",
-    "GIT": "a couple of women walking down a street."
+    "GIT": "a couple of women walking down a street.",
+    "Florence-2": "A group of people walking down a street."
   },
   "957230475_48f4285ffe.jpg": {
     "BLIP": "a man and a little boy with face paint on their faces",
     "ViT-GPT2": "a young boy and a young girl smiling for the camera",
-    "GIT": "a man and a young boy are kissing each other."
+    "GIT": "a man and a young boy are kissing each other.",
+    "Florence-2": "A boy kissing a man's face covered in paint."
   },
   "3603116579_4a28a932e2.jpg": {
     "BLIP": "a baseball player throwing a ball",
     "ViT-GPT2": "a baseball player throwing a baseball on a field",
-    "GIT": "a baseball player throws a pitch during a game."
+    "GIT": "a baseball player throws a pitch during a game.",
+    "Florence-2": "A baseball player throwing a baseball on a field."
   },
   "944788251_a0bcd4b960.jpg": {
     "BLIP": "a man and his dog are standing on a dock",
     "ViT-GPT2": "a woman walking a dog near a body of water",
-    "GIT": "a man and a dog walking on a pier."
+    "GIT": "a man and a dog walking on a pier.",
+    "Florence-2": "A boy and a dog are standing on a dock."
   },
   "2410618963_fb78307d18.jpg": {
     "BLIP": "the boy is running",
     "ViT-GPT2": "a young man standing on a sidewalk holding a skateboard",
-    "GIT": "a young boy running in front of a graffiti covered wall."
+    "GIT": "a young boy running in front of a graffiti covered wall.",
+    "Florence-2": "A young boy running in front of a graffiti covered wall."
   },
   "379006645_b9a2886b51.jpg": {
     "BLIP": "the dog is black and brown",
     "ViT-GPT2": "a dog sitting on a ledge looking out",
-    "GIT": "a dog is walking down a set of stairs."
+    "GIT": "a dog is walking down a set of stairs.",
+    "Florence-2": "A black and brown dog sitting between two concrete benches."
   },
   "3275527950_41aca690a1.jpg": {
     "BLIP": "a field of green grass",
     "ViT-GPT2": "two people in a field with a bunch of watermelons",
-    "GIT": "workers planting rice plants in a paddy field."
+    "GIT": "workers planting rice plants in a paddy field.",
+    "Florence-2": "A couple of people standing in a muddy field."
   },
   "2635400219_2e1a984fd3.jpg": {
     "BLIP": "a woman sitting on the ground",
     "ViT-GPT2": "a woman in a blue shirt and a boy in a blue shirt",
-    "GIT": "a woman and a boy in a blue headscarf"
+    "GIT": "a woman and a boy in a blue headscarf",
+    "Florence-2": "A woman and a boy sitting next to each other."
   },
   "453756106_711c20471a.jpg": {
     "BLIP": "the dog is brown and white",
     "ViT-GPT2": "a dog running with a frisbee in its mouth",
-    "GIT": "two dogs playing with each other in the dirt."
+    "GIT": "two dogs playing with each other in the dirt.",
+    "Florence-2": "Two dogs playing with each other on a dirt field."
   },
   "58357057_dea882479e.jpg": {
     "BLIP": "a clear blue sky",
     "ViT-GPT2": "a mountain range with a person on a snowboard",
-    "GIT": "a person standing on the side of a mountain."
+    "GIT": "a person standing on the side of a mountain.",
+    "Florence-2": "A man standing on top of a snow covered mountain."
   },
   "3183060123_ea3af6278b.jpg": {
     "BLIP": "a person riding a green motorcycle on a road",
     "ViT-GPT2": "a person riding a motorcycle on a race track",
-    "GIT": "a person riding a motorcycle on a track."
+    "GIT": "a person riding a motorcycle on a track.",
+    "Florence-2": "A man riding a green motorcycle down a road."
   },
   "99679241_adc853a5c0.jpg": {
     "BLIP": "a bird standing on the beach",
     "ViT-GPT2": "a large bird standing on top of a beach",
-    "GIT": "a bird standing on a beach next to the ocean."
+    "GIT": "a bird standing on a beach next to the ocean.",
+    "Florence-2": "A large bird standing on top of a sandy beach."
   },
   "3079786914_fe598b0e54.jpg": {
     "BLIP": "two little girls in a tent",
     "ViT-GPT2": "two little girls sitting in a bed with a blue blanket",
-    "GIT": "two young girls sitting in a ball play area."
+    "GIT": "two young girls sitting in a ball play area.",
+    "Florence-2": "A couple of little girls sitting inside of a blue and yellow tent."
   },
   "533713001_2d36e93509.jpg": {
     "BLIP": "a group of people sitting under an umbrella",
     "ViT-GPT2": "people sitting around a table with umbrellas",
-    "GIT": "a group of people sitting around a table."
+    "GIT": "a group of people sitting around a table.",
+    "Florence-2": "A group of people sitting around a table under an umbrella."
   },
   "2785115802_137fa30000.jpg": {
     "BLIP": "a dog swimming in the water",
     "ViT-GPT2": "a black and white dog swimming in the water",
-    "GIT": "a black and white dog swimming in the water."
+    "GIT": "a black and white dog swimming in the water.",
+    "Florence-2": "A black and white dog swimming in the water."
   },
   "2193980605_4221c6474d.jpg": {
     "BLIP": "four people jumping in the air",
     "ViT-GPT2": "people playing frisbee on a beach",
-    "GIT": "a group of people jumping in the air to catch a frisbee."
+    "GIT": "a group of people jumping in the air to catch a frisbee.",
+    "Florence-2": "A group of people jumping in the air to catch a ball."
   },
   "3043501068_be58ac47e1.jpg": {
     "BLIP": "a person on a motorcycle jumping in the air",
     "ViT-GPT2": "a man riding a dirt bike on top of a field",
-    "GIT": "motorcycle racer in action during the competition."
+    "GIT": "motorcycle racer in action during the competition.",
+    "Florence-2": "A person on a dirt bike jumping in the air."
   },
   "485921585_1974b1577a.jpg": {
     "BLIP": "a man doing a trick on a skateboard",
     "ViT-GPT2": "a man on a skateboard doing a trick on a ramp",
-    "GIT": "a man riding a bike on top of a ramp."
+    "GIT": "a man riding a bike on top of a ramp.",
+    "Florence-2": "A man flying through the air while riding a bike."
   },
   "316577571_27a0e0253e.jpg": {
     "BLIP": "two dogs running in the grass",
     "ViT-GPT2": "a dog and a cat standing in a grassy field",
-    "GIT": "a black and white dog running through a field of grass."
+    "GIT": "a black and white dog running through a field of grass.",
+    "Florence-2": "Two dogs running in a field of grass."
   },
   "2887750774_920eb171aa.jpg": {
     "BLIP": "a dog running in the water",
     "ViT-GPT2": "a dog jumping in the water to catch a frisbee",
-    "GIT": "a dog jumping in the water on a beach."
+    "GIT": "a dog jumping in the water on a beach.",
+    "Florence-2": "A dog running through the water on a beach."
   },
   "2701042060_92508ea8fa.jpg": {
     "BLIP": "a dog and a dog playing in the water",
     "ViT-GPT2": "a dog and a dog chasing a duck in the water",
-    "GIT": "a brown and white dog"
+    "GIT": "a brown and white dog",
+    "Florence-2": "Two dogs playing with a ball on the beach."
   },
   "3098714492_19939e3b19.jpg": {
     "BLIP": "a group of people posing for a picture",
     "ViT-GPT2": "a bride and groom pose for a picture",
-    "GIT": "a group of people standing next to each other."
+    "GIT": "a group of people standing next to each other.",
+    "Florence-2": "A group of people standing next to each other."
   },
   "804087017_330bcc8c56.jpg": {
     "BLIP": "the building is made of brick",
     "ViT-GPT2": "people sitting on a bench in front of a store",
-    "GIT": "a couple of people sitting on a bench on a sidewalk."
+    "GIT": "a couple of people sitting on a bench on a sidewalk.",
+    "Florence-2": "A group of people sitting outside of a building."
   },
   "2410320522_d967f0b75c.jpg": {
     "BLIP": "a group of dogs playing in a field",
     "ViT-GPT2": "a dog jumping in the air to catch a frisbee",
-    "GIT": "two dogs playing with a frisbee in a park."
+    "GIT": "two dogs playing with a frisbee in a park.",
+    "Florence-2": "A group of three dogs playing with each other."
   },
   "3171651115_e07b9d08f6.jpg": {
     "BLIP": "a wave in the ocean",
     "ViT-GPT2": "a man riding a wave on top of a surfboard",
-    "GIT": "a man riding a wave on top of a surfboard."
+    "GIT": "a man riding a wave on top of a surfboard.",
+    "Florence-2": "A man riding a wave on top of a surfboard."
   },
   "3690431163_1d81e19549.jpg": {
     "BLIP": "a woman with blood all over her face",
     "ViT-GPT2": "a woman in a uniform is standing next to a man in a costume",
-    "GIT": "a police officer stands next to a woman dressed as zombies."
+    "GIT": "a police officer stands next to a woman dressed as zombies.",
+    "Florence-2": "A police officer standing next to a woman with blood on her face."
   },
   "872135364_8c1e47d163.jpg": {
     "BLIP": "the dog is playing with the dog",
     "ViT-GPT2": "a dog laying on the ground with its head on the ground",
-    "GIT": "a dog is playing with a dog in the grass."
+    "GIT": "a dog is playing with a dog in the grass.",
+    "Florence-2": "A dog playing with another dog in the grass."
   },
   "2052202553_373dad145b.jpg": {
     "BLIP": "a tree in the water",
     "ViT-GPT2": "a brown dog standing on top of a body of water",
-    "GIT": "a dog is wading in the water near the shore."
+    "GIT": "a dog is wading in the water near the shore.",
+    "Florence-2": "A dog with a stick in its mouth in the water."
   }
 }
