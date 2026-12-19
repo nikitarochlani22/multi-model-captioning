@@ -19,7 +19,30 @@ import pandas as pd
 
 # ---------- Paths ----------
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(PROJECT_DIR, "data", "flickr8k")
+
+
+def find_data_dir():
+    """
+    Find the Flickr8k folder (the one containing Images/ and captions.txt):
+      1. the FLICKR8K_DIR environment variable, if set
+      2. Kaggle: /kaggle/input/flickr8k (or any /kaggle/input/* folder that contains captions.txt)
+      3. laptop: <project>/data/flickr8k
+    """
+    env = os.environ.get("FLICKR8K_DIR")
+    if env:
+        return env
+    kaggle_root = "/kaggle/input"
+    if os.path.isdir(kaggle_root):
+        preferred = os.path.join(kaggle_root, "flickr8k")
+        if os.path.exists(os.path.join(preferred, "captions.txt")):
+            return preferred
+        for root, _, files in os.walk(kaggle_root):
+            if "captions.txt" in files and os.path.isdir(os.path.join(root, "Images")):
+                return root
+    return os.path.join(PROJECT_DIR, "data", "flickr8k")
+
+
+DATA_DIR = find_data_dir()
 IMAGES_DIR = os.path.join(DATA_DIR, "Images")
 CAPTIONS_FILE = os.path.join(DATA_DIR, "captions.txt")
 OUTPUT_DIR = os.path.join(PROJECT_DIR, "outputs")
