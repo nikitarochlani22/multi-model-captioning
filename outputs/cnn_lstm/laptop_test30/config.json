@@ -1,0 +1,24 @@
+{
+  "train_features": "outputs/features/resnet50_train_n200.pt",
+  "val_features": "outputs/features/resnet50_val_n50.pt",
+  "flip_features": "outputs/features/resnet50_train_n200_flip.pt",
+  "vocab": "outputs/vocab_t5.json",
+  "run_name": "laptop_test30",
+  "epochs": 30,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 1e-05,
+  "dropout": 0.5,
+  "label_smoothing": 0.1,
+  "patience": 30,
+  "bn": false,
+  "seed": 42,
+  "eval_beam": 1,
+  "generate": [
+    "outputs/features/resnet50_val_n50.pt"
+  ],
+  "vocab_size": 2578,
+  "train_examples": 1000,
+  "val_images": 50,
+  "device": "cpu"
+}

@@ -10,9 +10,10 @@ import torch.nn.functional as F
 
 class CaptionModel(nn.Module):
     def __init__(self, vocab_size, feat_dim=2048, embed_dim=256,
-                 hidden_dim=512, dropout=0.5, pad_id=0):
+                 hidden_dim=512, dropout=0.5, pad_id=0, use_bn=False):
         super().__init__()
         self.img_proj = nn.Linear(feat_dim, embed_dim)           # 2048 -> 256
+        self.img_bn = nn.BatchNorm1d(embed_dim) if use_bn else nn.Identity()          # 2048 -> 256
         self.embed = nn.Embedding(vocab_size, embed_dim, padding_idx=pad_id)
         self.lstm = nn.LSTM(embed_dim, hidden_dim, batch_first=True)
         self.dropout = nn.Dropout(dropout)
@@ -26,7 +27,7 @@ class CaptionModel(nn.Module):
         Predictions:  ignore step 0 (image), then w1, ..., <end>
         Returns logits [B, L-1, vocab] to compare with caps[:, 1:].
         """
-        img = self.dropout(self.img_proj(feats)).unsqueeze(1)    # [B, 1, 256]
+        img = self.dropout(self.img_bn(self.img_proj(feats))).unsqueeze(1)    # [B, 1, 256]
         words = self.dropout(self.embed(caps[:, :-1]))           # [B, L-1, 256]
         out, _ = self.lstm(torch.cat([img, words], dim=1))       # [B, L, 512]
         return self.fc(self.dropout(out[:, 1:]))                 # [B, L-1, vocab]
@@ -45,7 +46,7 @@ class CaptionModel(nn.Module):
 
     def _beam(self, feat, vocab, k, max_len):
         device = feat.device
-        img = self.img_proj(feat.float().unsqueeze(0)).unsqueeze(1)   # [1, 1, 256]
+        img = self.img_bn(self.img_proj(feat.float().unsqueeze(0))).unsqueeze(1)   # [1, 1, 256]
         _, state = self.lstm(img)                                     # the LSTM "sees" the image
         blocked = [vocab.unk_id, vocab.pad_id, vocab.start_id]
 
