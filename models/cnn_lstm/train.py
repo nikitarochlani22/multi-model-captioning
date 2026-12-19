@@ -1,6 +1,6 @@
 """
 models/cnn_lstm/train.py
-Trains the CNN+LSTM on precomputed ResNet50 features.
+Trains the CNN+LSTM (pooled features) or the attention model (7x7 grid features).
 
 Each epoch: train loss -> val loss -> val BLEU-4 / CIDEr (quick greedy captions).
 Saves best_loss.pt and best_cider.pt; stops when neither val loss nor val CIDEr
@@ -25,6 +25,7 @@ from torch.utils.data import DataLoader
 from data_loader import OUTPUT_DIR, load_clean_captions
 from models.cnn_lstm.dataset import CaptionDataset, make_collate
 from models.cnn_lstm.model import CaptionModel
+from models.cnn_lstm.model_attention import AttentionCaptionModel
 from models.cnn_lstm.vocab import Vocabulary
 from models.common import get_device
 
@@ -37,7 +38,8 @@ def set_seed(seed):
 
 
 def run_epoch(model, loader, loss_fn, device, pad_id, optimizer=None):
-    """One pass over the data. With an optimizer: training; without: validation."""
+    """One pass over the data. With an optimizer: training; without: validation.
+    Returns the caption loss (the attention penalty is added only for training)."""
     training = optimizer is not None
     model.train(training)
     total, count = 0.0, 0
@@ -48,8 +50,9 @@ def run_epoch(model, loader, loss_fn, device, pad_id, optimizer=None):
             targets = caps[:, 1:]
             loss = loss_fn(logits.reshape(-1, logits.size(-1)), targets.reshape(-1))
             if training:
+                full_loss = loss + (model.aux_loss() if hasattr(model, "aux_loss") else 0.0)
                 optimizer.zero_grad()
-                loss.backward()
+                full_loss.backward()
                 nn.utils.clip_grad_norm_(model.parameters(), 5.0)
                 optimizer.step()
             n = (targets != pad_id).sum().item()
@@ -93,6 +96,8 @@ def main():
     p.add_argument("--flip-features", default=None)
     p.add_argument("--vocab", default=os.path.join(OUTPUT_DIR, "vocab_t5.json"))
     p.add_argument("--run-name", default="run")
+    p.add_argument("--arch", default="pooled", choices=["pooled", "attention"])
+    p.add_argument("--alpha-c", type=float, default=1.0, help="attention penalty weight")
     p.add_argument("--epochs", type=int, default=20)
     p.add_argument("--batch-size", type=int, default=64)
     p.add_argument("--lr", type=float, default=3e-4)
@@ -100,7 +105,7 @@ def main():
     p.add_argument("--dropout", type=float, default=0.5)
     p.add_argument("--label-smoothing", type=float, default=0.1)
     p.add_argument("--patience", type=int, default=3)
-    p.add_argument("--bn", action="store_true", help="BatchNorm on the image projection")
+    p.add_argument("--bn", action="store_true", help="BatchNorm on the image projection (pooled only)")
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--eval-beam", type=int, default=1, help="beam size for the per-epoch val check")
     p.add_argument("--generate", nargs="*", default=[], help="feature files to caption at the end")
@@ -110,6 +115,7 @@ def main():
     device = get_device()
     vocab = Vocabulary.load(args.vocab)
     refs = load_clean_captions()
+    key = "grid" if args.arch == "attention" else "pooled"
 
     tr = torch.load(args.train_features)
     va = torch.load(args.val_features)
@@ -117,16 +123,20 @@ def main():
     if args.flip_features:
         fl = torch.load(args.flip_features)
         assert fl["names"] == tr["names"], "flipped features are in a different order"
-        flip = fl["pooled"]
+        flip = fl[key]
 
     collate = make_collate(vocab.pad_id)
-    train_data = CaptionDataset(tr["names"], refs, vocab, tr["pooled"], tr["names"], flip)
-    val_data = CaptionDataset(va["names"], refs, vocab, va["pooled"], va["names"])
+    train_data = CaptionDataset(tr["names"], refs, vocab, tr[key], tr["names"], flip)
+    val_data = CaptionDataset(va["names"], refs, vocab, va[key], va["names"])
     train_loader = DataLoader(train_data, batch_size=args.batch_size, shuffle=True, collate_fn=collate)
     val_loader = DataLoader(val_data, batch_size=args.batch_size, collate_fn=collate)
 
-    model = CaptionModel(len(vocab), dropout=args.dropout, pad_id=vocab.pad_id,
-                         use_bn=args.bn).to(device)
+    if args.arch == "attention":
+        model = AttentionCaptionModel(len(vocab), dropout=args.dropout, pad_id=vocab.pad_id,
+                                      alpha_c=args.alpha_c).to(device)
+    else:
+        model = CaptionModel(len(vocab), dropout=args.dropout, pad_id=vocab.pad_id,
+                             use_bn=args.bn).to(device)
     loss_fn = nn.CrossEntropyLoss(ignore_index=vocab.pad_id, label_smoothing=args.label_smoothing)
     optimizer = torch.optim.Adam(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
 
@@ -135,18 +145,19 @@ def main():
     loss_path = os.path.join(run_dir, "best_loss.pt")
     cider_path = os.path.join(run_dir, "best_cider.pt")
     config = dict(vars(args), vocab_size=len(vocab), train_examples=len(train_data),
-                  val_images=len(va["names"]), device=str(device))
+                  val_images=len(va["names"]), device=str(device),
+                  parameters=sum(q.numel() for q in model.parameters()))
     with open(os.path.join(run_dir, "config.json"), "w") as f:
         json.dump(config, f, indent=2)
-    print(f"Device {device} | vocab {len(vocab)} | train examples {len(train_data)} "
-          f"| val images {len(va['names'])}")
+    print(f"Device {device} | arch {args.arch} | vocab {len(vocab)} | train examples {len(train_data)} "
+          f"| val images {len(va['names'])} | parameters {config['parameters']:,}")
 
     history, best_loss, best_cider, best_epoch, waited = [], float("inf"), -1.0, 0, 0
     for epoch in range(1, args.epochs + 1):
         t0 = time.time()
         train_loss = run_epoch(model, train_loader, loss_fn, device, vocab.pad_id, optimizer)
         val_loss = run_epoch(model, val_loader, loss_fn, device, vocab.pad_id)
-        bleu4, cider, preds = caption_scores(model, va["pooled"], va["names"], refs,
+        bleu4, cider, preds = caption_scores(model, va[key], va["names"], refs,
                                              vocab, device, args.eval_beam)
         improved = []
         if val_loss < best_loss:
@@ -178,7 +189,7 @@ def main():
         model.load_state_dict(torch.load(cider_path, map_location=device))
         for path in args.generate:
             d = torch.load(path)
-            preds = model.generate(d["pooled"].to(device), vocab, beam_size=3)
+            preds = model.generate(d[key].to(device), vocab, beam_size=3)
             name = os.path.basename(path).replace("resnet50_", "").replace(".pt", "")
             out = os.path.join(run_dir, f"captions_{name}.json")
             with open(out, "w") as f:

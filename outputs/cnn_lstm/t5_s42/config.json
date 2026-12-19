@@ -1,0 +1,25 @@
+{
+  "train_features": "outputs/features/resnet50_train.pt",
+  "val_features": "outputs/features/resnet50_val.pt",
+  "flip_features": "outputs/features/resnet50_train_flip.pt",
+  "vocab": "outputs/vocab_t5.json",
+  "run_name": "t5_s42",
+  "epochs": 30,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 1e-05,
+  "dropout": 0.5,
+  "label_smoothing": 0.1,
+  "patience": 3,
+  "bn": false,
+  "seed": 42,
+  "eval_beam": 1,
+  "generate": [
+    "outputs/features/resnet50_val.pt",
+    "outputs/features/resnet50_test.pt"
+  ],
+  "vocab_size": 2578,
+  "train_examples": 30453,
+  "val_images": 1000,
+  "device": "cuda"
+}

@@ -21,3 +21,11 @@ def score_captions(preds, refs, meteor=False):
         out["METEOR"], _ = Meteor().compute_score(gts, res)
     out["length"] = sum(len(r[0].split()) for r in res.values()) / len(res)
     return out
+
+
+def per_image_cider(preds, refs):
+    """{img: caption} -> {img: CIDEr of that single caption} (used for the Oracle)."""
+    gts = {img: refs[img] for img in preds}
+    res = {img: [clean_caption(c) or "a"] for img, c in preds.items()}
+    _, scores = Cider().compute_score(gts, res)
+    return dict(zip(gts.keys(), scores))
