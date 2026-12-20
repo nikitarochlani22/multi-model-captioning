@@ -1,0 +1,6002 @@
+{
+ "2874984466_1aafec2c9f.jpg": {
+  "caption": "A dog chasing a sheep in a field.",
+  "model": "Florence-2",
+  "confidence": 0.853,
+  "low_confidence": false
+ },
+ "519228867_2fd25e38d4.jpg": {
+  "caption": "little girl playing in the water",
+  "model": "GIT",
+  "confidence": 0.763,
+  "low_confidence": false
+ },
+ "3163198309_bbfe504f0a.jpg": {
+  "caption": "a man flying through the air while riding skis.",
+  "model": "GIT",
+  "confidence": 0.506,
+  "low_confidence": false
+ },
+ "2599444370_9e40103027.jpg": {
+  "caption": "A dog swimming in a pool with another dog.",
+  "model": "Florence-2",
+  "confidence": 0.687,
+  "low_confidence": false
+ },
+ "2344412916_9a5a9b1c82.jpg": {
+  "caption": "a man riding a skateboard down a path in a park.",
+  "model": "GIT",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "3542771548_fcb8fa0cba.jpg": {
+  "caption": "a person jumping a horse over a wooden fence",
+  "model": "BLIP",
+  "confidence": 0.848,
+  "low_confidence": false
+ },
+ "900144365_03cd1899e3.jpg": {
+  "caption": "A group of people in bikinis are running in a race.",
+  "model": "Florence-2",
+  "confidence": 0.349,
+  "low_confidence": true
+ },
+ "2196107384_361d73a170.jpg": {
+  "caption": "a man walking in front of a building",
+  "model": "BLIP",
+  "confidence": 0.689,
+  "low_confidence": false
+ },
+ "2456907314_49bc4591c4.jpg": {
+  "caption": "a man standing on a boat in the water",
+  "model": "BLIP",
+  "confidence": 0.791,
+  "low_confidence": false
+ },
+ "2089350172_dc2cf9fcf6.jpg": {
+  "caption": "Three dogs swimming in a body of water.",
+  "model": "Florence-2",
+  "confidence": 0.714,
+  "low_confidence": false
+ },
+ "3116769029_f5a76f04ba.jpg": {
+  "caption": "A young boy standing in front of a tree.",
+  "model": "Florence-2",
+  "confidence": 0.574,
+  "low_confidence": false
+ },
+ "3600403707_527aa0596e.jpg": {
+  "caption": "a couple of people are shopping at a plant store",
+  "model": "Florence-2",
+  "confidence": 0.429,
+  "low_confidence": true
+ },
+ "424869823_7aec015d87.jpg": {
+  "caption": "a young girl sitting on a hill with a rainbow in the background.",
+  "model": "GIT",
+  "confidence": 0.432,
+  "low_confidence": true
+ },
+ "1105959054_9c3a738096.jpg": {
+  "caption": "a young girl painting a picture on a wall.",
+  "model": "GIT",
+  "confidence": 0.657,
+  "low_confidence": false
+ },
+ "2158247955_484f0a1f11.jpg": {
+  "caption": "two dogs running in the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.886,
+  "low_confidence": false
+ },
+ "2287023569_fd7a9c60b8.jpg": {
+  "caption": "A dog jumping in the air to catch a frisbee.",
+  "model": "Florence-2",
+  "confidence": 0.89,
+  "low_confidence": false
+ },
+ "2845845721_d0bc113ff7.jpg": {
+  "caption": "a man and a woman playing frisbee in a field.",
+  "model": "GIT",
+  "confidence": 0.52,
+  "low_confidence": false
+ },
+ "842960985_91daf0d6ec.jpg": {
+  "caption": "A man walking down a street holding an umbrella.",
+  "model": "Florence-2",
+  "confidence": 0.545,
+  "low_confidence": false
+ },
+ "3365602213_dd3287a633.jpg": {
+  "caption": "a girl climbing a metal structure",
+  "model": "GIT",
+  "confidence": 0.555,
+  "low_confidence": false
+ },
+ "2259336826_0cb294e1f7.jpg": {
+  "caption": "A man standing next to another man in the snow.",
+  "model": "Florence-2",
+  "confidence": 0.421,
+  "low_confidence": true
+ },
+ "3242263536_a436f19257.jpg": {
+  "caption": "a man riding a skateboard up the side of a ramp.",
+  "model": "GIT",
+  "confidence": 0.844,
+  "low_confidence": false
+ },
+ "2630806789_6835bbae95.jpg": {
+  "caption": "A row of kayaks in a body of water.",
+  "model": "Florence-2",
+  "confidence": 0.427,
+  "low_confidence": true
+ },
+ "2946016853_ceca4f5a07.jpg": {
+  "caption": "A black and white dog running in front of a yellow and orange tunnel.",
+  "model": "Florence-2",
+  "confidence": 0.536,
+  "low_confidence": false
+ },
+ "2301379282_5fbcf230d1.jpg": {
+  "caption": "a little boy in a red shirt is jumping in the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.514,
+  "low_confidence": false
+ },
+ "3042483842_beb23828b9.jpg": {
+  "caption": "A man in a black jacket smiling for the camera.",
+  "model": "Florence-2",
+  "confidence": 0.48,
+  "low_confidence": false
+ },
+ "3295671644_0e10891b6d.jpg": {
+  "caption": "A small dog running through a dry grass field.",
+  "model": "Florence-2",
+  "confidence": 0.61,
+  "low_confidence": false
+ },
+ "2127207912_9298824e66.jpg": {
+  "caption": "two men are climbing a rock wall",
+  "model": "CNN+LSTM",
+  "confidence": 0.434,
+  "low_confidence": true
+ },
+ "484896012_7787d04f41.jpg": {
+  "caption": "a young boy kicking a soccer ball in a grassy field.",
+  "model": "GIT",
+  "confidence": 0.728,
+  "low_confidence": false
+ },
+ "2399219552_bbba0a9a59.jpg": {
+  "caption": "a young boy playing with a basketball.",
+  "model": "GIT",
+  "confidence": 0.824,
+  "low_confidence": false
+ },
+ "241345844_69e1c22464.jpg": {
+  "caption": "A football player is talking to an umpire on the field.",
+  "model": "Florence-2",
+  "confidence": 0.435,
+  "low_confidence": true
+ },
+ "2394857899_76bfdf720b.jpg": {
+  "caption": "A man wearing a hard hat and an orange safety vest.",
+  "model": "Florence-2",
+  "confidence": 0.394,
+  "low_confidence": true
+ },
+ "3276895962_c053263d01.jpg": {
+  "caption": "two dogs running in a field",
+  "model": "BLIP",
+  "confidence": 0.559,
+  "low_confidence": false
+ },
+ "3471571540_b4ab77f20d.jpg": {
+  "caption": "A black and white dog running in front of a man.",
+  "model": "Florence-2",
+  "confidence": 0.566,
+  "low_confidence": false
+ },
+ "2266144051_614b2d62b0.jpg": {
+  "caption": "A man riding a bike down a street.",
+  "model": "Florence-2",
+  "confidence": 0.503,
+  "low_confidence": false
+ },
+ "3243094580_ccd01679f5.jpg": {
+  "caption": "A person riding a bike down a street at night.",
+  "model": "Florence-2",
+  "confidence": 0.84,
+  "low_confidence": false
+ },
+ "1193116658_c0161c35b5.jpg": {
+  "caption": "A young girl riding a bike next to a child on a scooter.",
+  "model": "Florence-2",
+  "confidence": 0.669,
+  "low_confidence": false
+ },
+ "3150315970_8f045c41a4.jpg": {
+  "caption": "a man and a woman are standing on a staircase.",
+  "model": "GIT",
+  "confidence": 0.635,
+  "low_confidence": false
+ },
+ "2864634088_d087494dff.jpg": {
+  "caption": "a group of bicyclists racing in a race",
+  "model": "CNN+LSTM",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "3259231890_16fe167b31.jpg": {
+  "caption": "a woman standing in front of a camera on a tripod.",
+  "model": "GIT",
+  "confidence": 0.658,
+  "low_confidence": false
+ },
+ "3338474677_7376e426c2.jpg": {
+  "caption": "A man riding a bike down a street next to palm trees.",
+  "model": "Florence-2",
+  "confidence": 0.629,
+  "low_confidence": false
+ },
+ "3350785999_462f333c44.jpg": {
+  "caption": "A group of women and children sitting on the ground.",
+  "model": "Florence-2",
+  "confidence": 0.679,
+  "low_confidence": false
+ },
+ "518251319_40e031e818.jpg": {
+  "caption": "A man holding a sign about family and kid playing outside.",
+  "model": "Florence-2",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "2428086758_bce4733f7e.jpg": {
+  "caption": "a large brown dog standing next to a large brown dog.",
+  "model": "GIT",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "2574509968_e4692ae169.jpg": {
+  "caption": "A woman standing in the middle of a street.",
+  "model": "Florence-2",
+  "confidence": 0.42,
+  "low_confidence": true
+ },
+ "3254640083_eb34b8edfe.jpg": {
+  "caption": "a man is climbing a rock wall",
+  "model": "CNN+LSTM",
+  "confidence": 0.676,
+  "low_confidence": false
+ },
+ "3260191163_6c1551eee8.jpg": {
+  "caption": "two brown dogs are running in the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "2326730558_75c20e5033.jpg": {
+  "caption": "two dogs playing in the snow",
+  "model": "BLIP",
+  "confidence": 0.88,
+  "low_confidence": false
+ },
+ "3106883334_419f3fb16f.jpg": {
+  "caption": "Two dogs running in a grassy area next to a building.",
+  "model": "Florence-2",
+  "confidence": 0.43,
+  "low_confidence": true
+ },
+ "2695962887_a1647c567b.jpg": {
+  "caption": "A dog running past a set of poles in a field.",
+  "model": "Florence-2",
+  "confidence": 0.54,
+  "low_confidence": false
+ },
+ "3703413486_3c682732a0.jpg": {
+  "caption": "Two boys are looking out of a camper window.",
+  "model": "Florence-2",
+  "confidence": 0.213,
+  "low_confidence": true
+ },
+ "1835511273_790eaae6e6.jpg": {
+  "caption": "a man in a red leather suit",
+  "model": "BLIP",
+  "confidence": 0.549,
+  "low_confidence": false
+ },
+ "2712352554_1cafd32812.jpg": {
+  "caption": "a shirtless man doing a trick on a skateboard.",
+  "model": "GIT",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "485738889_c2a00876a6.jpg": {
+  "caption": "a boy and girl swimming in a pool.",
+  "model": "GIT",
+  "confidence": 0.677,
+  "low_confidence": false
+ },
+ "2972864304_481aeffe50.jpg": {
+  "caption": "a little boy is playing in a pile of leaves",
+  "model": "CNN+LSTM",
+  "confidence": 0.707,
+  "low_confidence": false
+ },
+ "3532782283_341f0381a3.jpg": {
+  "caption": "three people standing in a field with mountains in the background.",
+  "model": "GIT",
+  "confidence": 0.791,
+  "low_confidence": false
+ },
+ "414568315_5adcfc23c0.jpg": {
+  "caption": "A little girl with a pink headband holding chopsticks.",
+  "model": "Florence-2",
+  "confidence": 0.572,
+  "low_confidence": false
+ },
+ "207930963_af3a2f1784.jpg": {
+  "caption": "a man standing on top of a mountain next to a pile of luggage.",
+  "model": "GIT",
+  "confidence": 0.472,
+  "low_confidence": false
+ },
+ "2441629086_52f68eb316.jpg": {
+  "caption": "A little girl sitting on a window sill next to a coffee cup.",
+  "model": "Florence-2",
+  "confidence": 0.629,
+  "low_confidence": false
+ },
+ "3564543247_05cdbc31cf.jpg": {
+  "caption": "Two young men jumping into a swimming pool.",
+  "model": "Florence-2",
+  "confidence": 0.7,
+  "low_confidence": false
+ },
+ "3274691778_94bb57bba3.jpg": {
+  "caption": "Three people are singing and playing music in a tunnel.",
+  "model": "Florence-2",
+  "confidence": 0.281,
+  "low_confidence": true
+ },
+ "1432179046_8e3d75cf81.jpg": {
+  "caption": "A man playing tennis in a parking lot.",
+  "model": "Florence-2",
+  "confidence": 0.235,
+  "low_confidence": true
+ },
+ "109738916_236dc456ac.jpg": {
+  "caption": "a man is riding a snowmobile in the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.531,
+  "low_confidence": false
+ },
+ "1321949151_77b77b4617.jpg": {
+  "caption": "A group of people sitting on top of a black couch.",
+  "model": "Florence-2",
+  "confidence": 0.538,
+  "low_confidence": false
+ },
+ "2773400732_5b65a25857.jpg": {
+  "caption": "A woman in a purple tank top running in a park.",
+  "model": "Florence-2",
+  "confidence": 0.321,
+  "low_confidence": true
+ },
+ "2894850774_2d530040a1.jpg": {
+  "caption": "a woman walking down a street next to a wall.",
+  "model": "GIT",
+  "confidence": 0.429,
+  "low_confidence": true
+ },
+ "3074265400_bf9e10621e.jpg": {
+  "caption": "People walking in front of a building with three flags.",
+  "model": "Florence-2",
+  "confidence": 0.655,
+  "low_confidence": false
+ },
+ "2203449950_e51d0f9065.jpg": {
+  "caption": "A little girl in a pink dress dancing on the grass.",
+  "model": "Florence-2",
+  "confidence": 0.8,
+  "low_confidence": false
+ },
+ "3583903436_028b06c489.jpg": {
+  "caption": "A young boy swinging on a green swing.",
+  "model": "Florence-2",
+  "confidence": 0.365,
+  "low_confidence": true
+ },
+ "2496370758_a3fbc49837.jpg": {
+  "caption": "two dogs running through a field",
+  "model": "CNN+LSTM",
+  "confidence": 0.814,
+  "low_confidence": false
+ },
+ "3514179514_cbc3371b92.jpg": {
+  "caption": "A baseball player is sliding into a base while people watch.",
+  "model": "Florence-2",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "3319489465_c65c91e4f2.jpg": {
+  "caption": "a man is riding a horse at a rodeo",
+  "model": "CNN+LSTM",
+  "confidence": 0.383,
+  "low_confidence": true
+ },
+ "247778426_fd59734130.jpg": {
+  "caption": "a brown dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "2500567791_101d5ddee3.jpg": {
+  "caption": "A brown cow jumping over a black cow in a field.",
+  "model": "Florence-2",
+  "confidence": 0.452,
+  "low_confidence": true
+ },
+ "33108590_d685bfe51c.jpg": {
+  "caption": "A group of people preparing food for a night market.",
+  "model": "Florence-2",
+  "confidence": 0.46,
+  "low_confidence": true
+ },
+ "3429142249_d09a32e291.jpg": {
+  "caption": "A man climbing up the side of a snow covered mountain.",
+  "model": "Florence-2",
+  "confidence": 0.532,
+  "low_confidence": false
+ },
+ "3426789838_8771f0ed56.jpg": {
+  "caption": "A man and a woman jumping into a pool.",
+  "model": "Florence-2",
+  "confidence": 0.477,
+  "low_confidence": false
+ },
+ "2782433864_5a0c311d87.jpg": {
+  "caption": "two small dogs playing in the sand on a beach.",
+  "model": "GIT",
+  "confidence": 0.827,
+  "low_confidence": false
+ },
+ "3544573946_e03aebbfde.jpg": {
+  "caption": "A man is talking on a cell phone while a little girl is standing by the grass.",
+  "model": "Florence-2",
+  "confidence": 0.343,
+  "low_confidence": true
+ },
+ "2232518012_8cb0bbc43b.jpg": {
+  "caption": "Several greyhound racers are racing down a track.",
+  "model": "Florence-2",
+  "confidence": 0.499,
+  "low_confidence": false
+ },
+ "3337461409_e4e317853d.jpg": {
+  "caption": "Three lambs are running in a grassy field.",
+  "model": "Florence-2",
+  "confidence": 0.583,
+  "low_confidence": false
+ },
+ "2267819545_446c5a3e18.jpg": {
+  "caption": "A man in a purple shirt standing in front of a crowd.",
+  "model": "Florence-2",
+  "confidence": 0.692,
+  "low_confidence": false
+ },
+ "3012513414_86180c44cb.jpg": {
+  "caption": "a man flying through the air while riding skis.",
+  "model": "GIT",
+  "confidence": 0.641,
+  "low_confidence": false
+ },
+ "3315726723_64c9b0a945.jpg": {
+  "caption": "A wrestler with a helmet is wrestling with another wrestler.",
+  "model": "Florence-2",
+  "confidence": 0.399,
+  "low_confidence": true
+ },
+ "3421177332_a05741cfa4.jpg": {
+  "caption": "A man wearing a red tank top running in a race.",
+  "model": "Florence-2",
+  "confidence": 0.393,
+  "low_confidence": true
+ },
+ "3584561689_b6eb24dd70.jpg": {
+  "caption": "A group of young men playing a game of basketball.",
+  "model": "Florence-2",
+  "confidence": 0.51,
+  "low_confidence": false
+ },
+ "3104400277_1524e4f758.jpg": {
+  "caption": "a group of people are riding a dirt bike on a dirt track",
+  "model": "CNN+LSTM",
+  "confidence": 0.72,
+  "low_confidence": false
+ },
+ "1056249424_ef2a2e041c.jpg": {
+  "caption": "Two young boys playing in the rain with a ball.",
+  "model": "Florence-2",
+  "confidence": 0.486,
+  "low_confidence": false
+ },
+ "3484820303_7be0e914b4.jpg": {
+  "caption": "a man and a woman riding a bike with an umbrella.",
+  "model": "GIT",
+  "confidence": 0.501,
+  "low_confidence": false
+ },
+ "3474912569_7165dc1d06.jpg": {
+  "caption": "A woman carrying a sign that says Therescue.",
+  "model": "Florence-2",
+  "confidence": 0.492,
+  "low_confidence": false
+ },
+ "2473737724_355599a263.jpg": {
+  "caption": "A group of people doing martial arts on a red mat.",
+  "model": "Florence-2",
+  "confidence": 0.398,
+  "low_confidence": true
+ },
+ "3172283002_3c0fc624de.jpg": {
+  "caption": "Four people posing for a picture together at night.",
+  "model": "Florence-2",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "2271264741_aa8f73f87c.jpg": {
+  "caption": "two dogs walking down a path in the woods.",
+  "model": "GIT",
+  "confidence": 0.655,
+  "low_confidence": false
+ },
+ "451326127_2d95a2e1c2.jpg": {
+  "caption": "a brown and black dog is running through the woods",
+  "model": "CNN+LSTM",
+  "confidence": 0.416,
+  "low_confidence": true
+ },
+ "2222559267_6fd31e3941.jpg": {
+  "caption": "a man and a little girl walking down a sidewalk.",
+  "model": "GIT",
+  "confidence": 0.727,
+  "low_confidence": false
+ },
+ "3726170067_094cc1b7e5.jpg": {
+  "caption": "A man wearing glasses standing in front of a wall.",
+  "model": "Florence-2",
+  "confidence": 0.479,
+  "low_confidence": false
+ },
+ "488089932_c3a5fa4140.jpg": {
+  "caption": "A young girl is playing with a hula hoop.",
+  "model": "Florence-2",
+  "confidence": 0.384,
+  "low_confidence": true
+ },
+ "2256320794_0286c31bfa.jpg": {
+  "caption": "a black and white dog is running through the sand",
+  "model": "CNN+LSTM",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "429851331_b248ca01cd.jpg": {
+  "caption": "A dog runs with a toy in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.675,
+  "low_confidence": false
+ },
+ "452345346_afe1248586.jpg": {
+  "caption": "a dog is playing with a tire in the sand.",
+  "model": "GIT",
+  "confidence": 0.709,
+  "low_confidence": false
+ },
+ "1263126002_881ebd7ac9.jpg": {
+  "caption": "a baby is sitting in a crib",
+  "model": "ViT-GPT2",
+  "confidence": 0.652,
+  "low_confidence": false
+ },
+ "3342822192_082f932ef2.jpg": {
+  "caption": "A hockey goalie sitting on the ice in front of the net.",
+  "model": "Florence-2",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "3286111436_891ae7dab9.jpg": {
+  "caption": "A basketball player running with a basketball in his hand.",
+  "model": "Florence-2",
+  "confidence": 0.447,
+  "low_confidence": true
+ },
+ "2863027424_9c75105660.jpg": {
+  "caption": "A man riding a bike down a dirt hill.",
+  "model": "Florence-2",
+  "confidence": 0.645,
+  "low_confidence": false
+ },
+ "278002800_3817135105.jpg": {
+  "caption": "A man eating a piece of food while others talk.",
+  "model": "Florence-2",
+  "confidence": 0.336,
+  "low_confidence": true
+ },
+ "293879742_5fe0ffd894.jpg": {
+  "caption": "two dogs playing outside of a fence.",
+  "model": "GIT",
+  "confidence": 0.561,
+  "low_confidence": false
+ },
+ "3681414069_71ba164f71.jpg": {
+  "caption": "Three small puppies are lying down eating from a plastic bag.",
+  "model": "Florence-2",
+  "confidence": 0.457,
+  "low_confidence": true
+ },
+ "431410325_f4916b5460.jpg": {
+  "caption": "a dog playing in the water",
+  "model": "BLIP",
+  "confidence": 0.709,
+  "low_confidence": false
+ },
+ "472661386_723aae880b.jpg": {
+  "caption": "A group of children holding up certificates in a room.",
+  "model": "Florence-2",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "3085973779_29f44fbdaa.jpg": {
+  "caption": "a child standing next to a colorful inflatable character",
+  "model": "Florence-2",
+  "confidence": 0.433,
+  "low_confidence": true
+ },
+ "2694890967_7c7a89de16.jpg": {
+  "caption": "a group of people sitting in the grass under an umbrella.",
+  "model": "GIT",
+  "confidence": 0.518,
+  "low_confidence": false
+ },
+ "276699720_fe6718fd03.jpg": {
+  "caption": "A man riding a yellow four wheeler through a field.",
+  "model": "Florence-2",
+  "confidence": 0.69,
+  "low_confidence": false
+ },
+ "825918657_d92f1761f4.jpg": {
+  "caption": "a dog jumps to catch a frisbee",
+  "model": "CNN+LSTM",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "2911919938_6bb6587a36.jpg": {
+  "caption": "A shirtless man playing with a shower head.",
+  "model": "Florence-2",
+  "confidence": 0.371,
+  "low_confidence": true
+ },
+ "1277185009_06478dd457.jpg": {
+  "caption": "A shirtless man walking up a rocky hill.",
+  "model": "Florence-2",
+  "confidence": 0.457,
+  "low_confidence": true
+ },
+ "261490838_2f3ac98b12.jpg": {
+  "caption": "A dog running through a field of yellow flowers.",
+  "model": "Florence-2",
+  "confidence": 0.628,
+  "low_confidence": false
+ },
+ "3090593241_93a975fe2b.jpg": {
+  "caption": "A crowd of people standing around a metal fence.",
+  "model": "Florence-2",
+  "confidence": 0.538,
+  "low_confidence": false
+ },
+ "3471841031_a949645ba8.jpg": {
+  "caption": "A man laying on a bench next to a woman pushing a stroller.",
+  "model": "Florence-2",
+  "confidence": 0.562,
+  "low_confidence": false
+ },
+ "3696246123_99d4d10140.jpg": {
+  "caption": "two dogs playing with a ball in a field.",
+  "model": "GIT",
+  "confidence": 0.548,
+  "low_confidence": false
+ },
+ "3604383863_5e387cb8e6.jpg": {
+  "caption": "A man and woman singing on a stage.",
+  "model": "Florence-2",
+  "confidence": 0.415,
+  "low_confidence": true
+ },
+ "2775249812_f4db95e818.jpg": {
+  "caption": "a young girl laughing in front of a fountain.",
+  "model": "GIT",
+  "confidence": 0.508,
+  "low_confidence": false
+ },
+ "3362049454_ea0c22e57b.jpg": {
+  "caption": "a brown dog is running on the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.653,
+  "low_confidence": false
+ },
+ "3047749814_621ed0786b.jpg": {
+  "caption": "A woman is hanging on a rope in the woods.",
+  "model": "Florence-2",
+  "confidence": 0.426,
+  "low_confidence": true
+ },
+ "3319177177_130a72b8ae.jpg": {
+  "caption": "A man on a skateboard doing a trick in the air.",
+  "model": "Florence-2",
+  "confidence": 0.514,
+  "low_confidence": false
+ },
+ "1884727806_d84f209868.jpg": {
+  "caption": "A man and a woman are wearing goofy ears.",
+  "model": "Florence-2",
+  "confidence": 0.498,
+  "low_confidence": false
+ },
+ "241346434_0527ea1c07.jpg": {
+  "caption": "a football player is throwing the ball in a game",
+  "model": "BLIP",
+  "confidence": 0.759,
+  "low_confidence": false
+ },
+ "3456862740_7550bcddc2.jpg": {
+  "caption": "a man riding a dirt bike",
+  "model": "BLIP",
+  "confidence": 0.794,
+  "low_confidence": false
+ },
+ "1343426964_cde3fb54e8.jpg": {
+  "caption": "A little boy wearing sunglasses standing next to a green and yellow sail.",
+  "model": "Florence-2",
+  "confidence": 0.485,
+  "low_confidence": false
+ },
+ "3216926094_bc975e84b9.jpg": {
+  "caption": "a brown and black dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.436,
+  "low_confidence": true
+ },
+ "309687244_4bdf3b591f.jpg": {
+  "caption": "a man climbing on a rock",
+  "model": "BLIP",
+  "confidence": 0.752,
+  "low_confidence": false
+ },
+ "241345656_861aacefde.jpg": {
+  "caption": "A woman in a red cheerleader outfit on a football field.",
+  "model": "Florence-2",
+  "confidence": 0.477,
+  "low_confidence": false
+ },
+ "3262793378_773b21ec19.jpg": {
+  "caption": "a boy is performing a trick on his bike in the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "3435648640_b2f68efb78.jpg": {
+  "caption": "two dogs playing with each other in a field.",
+  "model": "GIT",
+  "confidence": 0.574,
+  "low_confidence": false
+ },
+ "3540515072_8c951b738b.jpg": {
+  "caption": "a brown dog is running on the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.555,
+  "low_confidence": false
+ },
+ "247619370_a01fb21dd3.jpg": {
+  "caption": "a woman sitting on a red bench",
+  "model": "BLIP",
+  "confidence": 0.8,
+  "low_confidence": false
+ },
+ "3119903318_d032141839.jpg": {
+  "caption": "A wrestler stands on a stage in front of fire.",
+  "model": "Florence-2",
+  "confidence": 0.402,
+  "low_confidence": true
+ },
+ "514036362_5f2b9b7314.jpg": {
+  "caption": "a woman standing in front of a car",
+  "model": "BLIP",
+  "confidence": 0.811,
+  "low_confidence": false
+ },
+ "2218609886_892dcd6915.jpg": {
+  "caption": "A man sitting on the ground smoking a cigarette.",
+  "model": "Florence-2",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "3222702477_34d2d24f1f.jpg": {
+  "caption": "a group of men playing a game of soccer",
+  "model": "BLIP",
+  "confidence": 0.747,
+  "low_confidence": false
+ },
+ "278002875_d011ae9dc5.jpg": {
+  "caption": "a group of people standing in a park.",
+  "model": "GIT",
+  "confidence": 0.758,
+  "low_confidence": false
+ },
+ "3244171699_ace4b5d999.jpg": {
+  "caption": "A group of people sitting at a table in a restaurant.",
+  "model": "Florence-2",
+  "confidence": 0.508,
+  "low_confidence": false
+ },
+ "2696636252_91ef1491ea.jpg": {
+  "caption": "a young man jumping a rail on a skateboard.",
+  "model": "GIT",
+  "confidence": 0.685,
+  "low_confidence": false
+ },
+ "3067971348_69af5bb309.jpg": {
+  "caption": "A woman riding a bike down a street at night.",
+  "model": "Florence-2",
+  "confidence": 0.507,
+  "low_confidence": false
+ },
+ "3547499166_67fb4af4ea.jpg": {
+  "caption": "Three young women wearing aprons dancing on a stage.",
+  "model": "Florence-2",
+  "confidence": 0.386,
+  "low_confidence": true
+ },
+ "2557922709_24d2a9655a.jpg": {
+  "caption": "A young girl wearing glasses holding an American flag.",
+  "model": "Florence-2",
+  "confidence": 0.575,
+  "low_confidence": false
+ },
+ "857914283_270d7d1c87.jpg": {
+  "caption": "Two young boys are playing on a bed.",
+  "model": "Florence-2",
+  "confidence": 0.679,
+  "low_confidence": false
+ },
+ "3025438110_40af7e6a80.jpg": {
+  "caption": "A boy jumping in the air on a dirt road.",
+  "model": "Florence-2",
+  "confidence": 0.541,
+  "low_confidence": false
+ },
+ "1975531316_8b00eeaaf7.jpg": {
+  "caption": "a small dog on a leash.",
+  "model": "GIT",
+  "confidence": 0.759,
+  "low_confidence": false
+ },
+ "3146232740_df3da0163b.jpg": {
+  "caption": "A dog swimming in the water with a stick in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.768,
+  "low_confidence": false
+ },
+ "2598979962_c01811cfca.jpg": {
+  "caption": "a woman playing tennis",
+  "model": "BLIP",
+  "confidence": 0.772,
+  "low_confidence": false
+ },
+ "3376439178_159e4126de.jpg": {
+  "caption": "a snowboarder doing a trick in the air above the snow.",
+  "model": "GIT",
+  "confidence": 0.734,
+  "low_confidence": false
+ },
+ "3525417522_7beb617f8b.jpg": {
+  "caption": "a small brown dog running across a field",
+  "model": "BLIP",
+  "confidence": 0.774,
+  "low_confidence": false
+ },
+ "385186343_464f5fc186.jpg": {
+  "caption": "A small brown and black dog wearing a pink sweater.",
+  "model": "Florence-2",
+  "confidence": 0.666,
+  "low_confidence": false
+ },
+ "1048710776_bb5b0a5c7c.jpg": {
+  "caption": "Five people sitting on a wall watching the beach.",
+  "model": "Florence-2",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "2906054175_e33af79522.jpg": {
+  "caption": "A group of people standing around a man on a drum.",
+  "model": "Florence-2",
+  "confidence": 0.421,
+  "low_confidence": true
+ },
+ "3433470650_a8b1c27173.jpg": {
+  "caption": "a group of people walking down a street.",
+  "model": "GIT",
+  "confidence": 0.767,
+  "low_confidence": false
+ },
+ "3234719720_5bb2fc5ffa.jpg": {
+  "caption": "a man and a woman posing for a picture.",
+  "model": "GIT",
+  "confidence": 0.702,
+  "low_confidence": false
+ },
+ "2982928615_06db40f4cd.jpg": {
+  "caption": "A brown dog running through a grassy field.",
+  "model": "Florence-2",
+  "confidence": 0.762,
+  "low_confidence": false
+ },
+ "2086534745_1e4ab80078.jpg": {
+  "caption": "A person on a kayak jumping over a waterfall.",
+  "model": "Florence-2",
+  "confidence": 0.476,
+  "low_confidence": false
+ },
+ "3627011534_485f667b10.jpg": {
+  "caption": "A young girl wearing a purple tank top and a pink headband.",
+  "model": "Florence-2",
+  "confidence": 0.531,
+  "low_confidence": false
+ },
+ "172097783_292c5413d8.jpg": {
+  "caption": "a man water skiing on a lake.",
+  "model": "GIT",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "2265096094_8cc34d669c.jpg": {
+  "caption": "a donkey pulling a cart with palm trees in the background",
+  "model": "BLIP",
+  "confidence": 0.588,
+  "low_confidence": false
+ },
+ "2847859796_4d9cb0d31f.jpg": {
+  "caption": "a child wearing goggles and swimming in a pool.",
+  "model": "GIT",
+  "confidence": 0.706,
+  "low_confidence": false
+ },
+ "2192802444_b14bb87b95.jpg": {
+  "caption": "a group of people standing on top of a wooden bridge.",
+  "model": "GIT",
+  "confidence": 0.524,
+  "low_confidence": false
+ },
+ "101654506_8eb26cfb60.jpg": {
+  "caption": "A white and brown dog running through the snow.",
+  "model": "Florence-2",
+  "confidence": 0.808,
+  "low_confidence": false
+ },
+ "3589052481_059e5e2c37.jpg": {
+  "caption": "a man and a woman posing for a picture.",
+  "model": "GIT",
+  "confidence": 0.897,
+  "low_confidence": false
+ },
+ "3305767464_d64a336f60.jpg": {
+  "caption": "A group of people playing drums in a room.",
+  "model": "Florence-2",
+  "confidence": 0.503,
+  "low_confidence": false
+ },
+ "2992614450_b5a6692239.jpg": {
+  "caption": "a person on a bike doing a trick in the air",
+  "model": "BLIP",
+  "confidence": 0.659,
+  "low_confidence": false
+ },
+ "3457460673_800d7f7dd9.jpg": {
+  "caption": "A little girl with her hair in the air.",
+  "model": "Florence-2",
+  "confidence": 0.603,
+  "low_confidence": false
+ },
+ "3373870185_f79163fa51.jpg": {
+  "caption": "a white bird flying over a body of water.",
+  "model": "GIT",
+  "confidence": 0.887,
+  "low_confidence": false
+ },
+ "2868575889_2c030aa8ae.jpg": {
+  "caption": "A young man doing a trick on a skateboard.",
+  "model": "Florence-2",
+  "confidence": 0.67,
+  "low_confidence": false
+ },
+ "2690538407_7ca157be85.jpg": {
+  "caption": "a little boy with a pacifier in his mouth.",
+  "model": "GIT",
+  "confidence": 0.676,
+  "low_confidence": false
+ },
+ "1096395242_fc69f0ae5a.jpg": {
+  "caption": "A young boy sitting on the floor holding a lollipop.",
+  "model": "Florence-2",
+  "confidence": 0.507,
+  "low_confidence": false
+ },
+ "3333826465_9c84c1b3c6.jpg": {
+  "caption": "Two young boys standing next to a person in a costume.",
+  "model": "Florence-2",
+  "confidence": 0.426,
+  "low_confidence": true
+ },
+ "3334300164_e75e0479ae.jpg": {
+  "caption": "A man in a wet suit is kiteboarding over the ocean.",
+  "model": "Florence-2",
+  "confidence": 0.498,
+  "low_confidence": false
+ },
+ "483136916_16976f4902.jpg": {
+  "caption": "a dog running in the sand on a beach.",
+  "model": "GIT",
+  "confidence": 0.71,
+  "low_confidence": false
+ },
+ "2085726719_a57a75dbe5.jpg": {
+  "caption": "Two girls are holding cups and a phone.",
+  "model": "Florence-2",
+  "confidence": 0.445,
+  "low_confidence": true
+ },
+ "400851260_5911898657.jpg": {
+  "caption": "A man walking across a snow covered field.",
+  "model": "Florence-2",
+  "confidence": 0.466,
+  "low_confidence": true
+ },
+ "2423856014_8df0e7f656.jpg": {
+  "caption": "A child jumping on the grass in front of a house.",
+  "model": "Florence-2",
+  "confidence": 0.536,
+  "low_confidence": false
+ },
+ "111497985_38e9f88856.jpg": {
+  "caption": "a woman is climbing a mountain",
+  "model": "BLIP",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "599366440_a238e805cf.jpg": {
+  "caption": "a black and white dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "3156991513_3bf03333d8.jpg": {
+  "caption": "A man riding a bike down a dirt road.",
+  "model": "Florence-2",
+  "confidence": 0.785,
+  "low_confidence": false
+ },
+ "2346401538_f5e8da66fc.jpg": {
+  "caption": "a woman holding a camera",
+  "model": "BLIP",
+  "confidence": 0.703,
+  "low_confidence": false
+ },
+ "611910909_4f8e43e070.jpg": {
+  "caption": "little girl in a tree",
+  "model": "GIT",
+  "confidence": 0.767,
+  "low_confidence": false
+ },
+ "1464120327_d90279ca3a.jpg": {
+  "caption": "A young boy standing in front of a store window.",
+  "model": "Florence-2",
+  "confidence": 0.553,
+  "low_confidence": false
+ },
+ "1313961775_824b87d155.jpg": {
+  "caption": "A child laying in the water wearing a life vest.",
+  "model": "Florence-2",
+  "confidence": 0.453,
+  "low_confidence": true
+ },
+ "3490597800_8f94f7d353.jpg": {
+  "caption": "a couple of dogs running on a beach.",
+  "model": "GIT",
+  "confidence": 0.727,
+  "low_confidence": false
+ },
+ "2211593099_4a4f1c85d2.jpg": {
+  "caption": "A group of young men standing next to each other.",
+  "model": "Florence-2",
+  "confidence": 0.591,
+  "low_confidence": false
+ },
+ "1921398767_771743bf4e.jpg": {
+  "caption": "a dog is running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.538,
+  "low_confidence": false
+ },
+ "99171998_7cc800ceef.jpg": {
+  "caption": "a group of people sitting on top of a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.874,
+  "low_confidence": false
+ },
+ "3472703856_568d9778b5.jpg": {
+  "caption": "A little girl playing with a ball in front of a red sculpture.",
+  "model": "Florence-2",
+  "confidence": 0.536,
+  "low_confidence": false
+ },
+ "3199645963_a681fe04f8.jpg": {
+  "caption": "a man and a woman sitting in lawn chairs",
+  "model": "BLIP",
+  "confidence": 0.761,
+  "low_confidence": false
+ },
+ "3319899418_4bcf1b00d8.jpg": {
+  "caption": "A man riding a snowboard down the side of a snow covered slope.",
+  "model": "Florence-2",
+  "confidence": 0.572,
+  "low_confidence": false
+ },
+ "2985679744_75a7102aab.jpg": {
+  "caption": "a man sitting on a train while talking on a cell phone.",
+  "model": "GIT",
+  "confidence": 0.798,
+  "low_confidence": false
+ },
+ "242109387_e497277e07.jpg": {
+  "caption": "A young boy is jumping on a trampoline.",
+  "model": "Florence-2",
+  "confidence": 0.452,
+  "low_confidence": true
+ },
+ "2488795251_c108c77b13.jpg": {
+  "caption": "A group of young girls standing next to each other.",
+  "model": "Florence-2",
+  "confidence": 0.696,
+  "low_confidence": false
+ },
+ "448916362_17f3f1d0e1.jpg": {
+  "caption": "a black and white dog running on a dirt field.",
+  "model": "GIT",
+  "confidence": 0.864,
+  "low_confidence": false
+ },
+ "2353102255_67d9d2e40a.jpg": {
+  "caption": "Two dogs playing with a tennis ball on the floor.",
+  "model": "Florence-2",
+  "confidence": 0.649,
+  "low_confidence": false
+ },
+ "3351667632_00f586a30c.jpg": {
+  "caption": "A group of men standing around a man handing something to another man.",
+  "model": "Florence-2",
+  "confidence": 0.517,
+  "low_confidence": false
+ },
+ "418667611_b9995000f4.jpg": {
+  "caption": "a man riding a wave on top of a surfboard.",
+  "model": "GIT",
+  "confidence": 0.874,
+  "low_confidence": false
+ },
+ "763577068_4b96ed768b.jpg": {
+  "caption": "a dog running in the grass",
+  "model": "GIT",
+  "confidence": 0.468,
+  "low_confidence": true
+ },
+ "3234890865_bb3c316968.jpg": {
+  "caption": "a man riding a skateboard up the side of a ramp.",
+  "model": "GIT",
+  "confidence": 0.68,
+  "low_confidence": false
+ },
+ "146577645_91b570c0d0.jpg": {
+  "caption": "a man in a yellow kayak is paddling through rough water",
+  "model": "CNN+LSTM",
+  "confidence": 0.645,
+  "low_confidence": false
+ },
+ "3247693965_845b3b4349.jpg": {
+  "caption": "a dog running in the snow",
+  "model": "BLIP",
+  "confidence": 0.653,
+  "low_confidence": false
+ },
+ "3286198467_8880be127e.jpg": {
+  "caption": "a german shepherd is carrying a frisbee in its mouth.",
+  "model": "GIT",
+  "confidence": 0.64,
+  "low_confidence": false
+ },
+ "275516348_cbccebc125.jpg": {
+  "caption": "A white and brown dog running across a dirt field.",
+  "model": "Florence-2",
+  "confidence": 0.433,
+  "low_confidence": true
+ },
+ "632251903_b36701a5e9.jpg": {
+  "caption": "A man jumping into the water while another man watches.",
+  "model": "Florence-2",
+  "confidence": 0.609,
+  "low_confidence": false
+ },
+ "2519812011_f85c3b5cb5.jpg": {
+  "caption": "A boy and girl playing in a water fountain.",
+  "model": "Florence-2",
+  "confidence": 0.493,
+  "low_confidence": false
+ },
+ "3211316116_a2462e327d.jpg": {
+  "caption": "a man riding a wave on top of a surfboard.",
+  "model": "GIT",
+  "confidence": 0.874,
+  "low_confidence": false
+ },
+ "3369258147_03db257f0f.jpg": {
+  "caption": "A man sitting on a couch in an airport.",
+  "model": "Florence-2",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "525887861_4cc7a1beca.jpg": {
+  "caption": "a young girl riding a skateboard on a sidewalk.",
+  "model": "GIT",
+  "confidence": 0.796,
+  "low_confidence": false
+ },
+ "3652584682_5b5c43e445.jpg": {
+  "caption": "A man jumping into the air over a rocky shore.",
+  "model": "Florence-2",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "2716903793_fb7a3d8ba6.jpg": {
+  "caption": "Two boys standing next to each other holding a wagon.",
+  "model": "Florence-2",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "2303016989_0deb96c8d9.jpg": {
+  "caption": "a dog jumping in the air to catch a frisbee.",
+  "model": "GIT",
+  "confidence": 0.7,
+  "low_confidence": false
+ },
+ "1191338263_a4fa073154.jpg": {
+  "caption": "A woman sitting on a bench in front of a TV.",
+  "model": "Florence-2",
+  "confidence": 0.681,
+  "low_confidence": false
+ },
+ "3579842996_3a62ec1bc7.jpg": {
+  "caption": "A woman running on a track in a yellow shirt.",
+  "model": "Florence-2",
+  "confidence": 0.691,
+  "low_confidence": false
+ },
+ "3565021218_d2bc1aa644.jpg": {
+  "caption": "a little girl in a yellow dress laying on a white blanket",
+  "model": "BLIP",
+  "confidence": 0.754,
+  "low_confidence": false
+ },
+ "2765747519_2b851e01d6.jpg": {
+  "caption": "a baby in a green bag looking at the camera.",
+  "model": "GIT",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "1859726819_9a793b3b44.jpg": {
+  "caption": "A mannequin wearing a suit and tie in front of a store.",
+  "model": "Florence-2",
+  "confidence": 0.249,
+  "low_confidence": true
+ },
+ "318667317_108c402140.jpg": {
+  "caption": "A man walking down a street holding a paper.",
+  "model": "Florence-2",
+  "confidence": 0.594,
+  "low_confidence": false
+ },
+ "2812590023_50182bc417.jpg": {
+  "caption": "A race car is kicking up smoke as it rounds the track.",
+  "model": "Florence-2",
+  "confidence": 0.532,
+  "low_confidence": false
+ },
+ "350588129_6aef7b7fe2.jpg": {
+  "caption": "a black dog is jumping into a pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.772,
+  "low_confidence": false
+ },
+ "3072730593_b7322d2e05.jpg": {
+  "caption": "A woman wearing a hat with feathers on her head.",
+  "model": "Florence-2",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "453473508_682c0a7189.jpg": {
+  "caption": "a brown dog is swimming in the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.698,
+  "low_confidence": false
+ },
+ "3551447084_becc6a4666.jpg": {
+  "caption": "a man riding a dirt bike on a dirt track",
+  "model": "BLIP",
+  "confidence": 0.729,
+  "low_confidence": false
+ },
+ "2877637572_641cd29901.jpg": {
+  "caption": "A dog running with a toy in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.559,
+  "low_confidence": false
+ },
+ "2589241160_3832440850.jpg": {
+  "caption": "Two dogs running in the sand on a beach.",
+  "model": "Florence-2",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "2980118787_2099de53ec.jpg": {
+  "caption": "a young man riding a bike on top of a ramp.",
+  "model": "GIT",
+  "confidence": 0.674,
+  "low_confidence": false
+ },
+ "2272823323_3b7291cd47.jpg": {
+  "caption": "Two people climbing a snowy mountain with backpacks on.",
+  "model": "Florence-2",
+  "confidence": 0.64,
+  "low_confidence": false
+ },
+ "1121416483_c7902d0d49.jpg": {
+  "caption": "a girl is doing a handstand on a bed",
+  "model": "GIT",
+  "confidence": 0.775,
+  "low_confidence": false
+ },
+ "3533775651_9d7e93dacf.jpg": {
+  "caption": "Two people in red dresses are getting into a car.",
+  "model": "Florence-2",
+  "confidence": 0.334,
+  "low_confidence": true
+ },
+ "2887103049_a867e74358.jpg": {
+  "caption": "a man flying through the air while riding a skateboard.",
+  "model": "GIT",
+  "confidence": 0.634,
+  "low_confidence": false
+ },
+ "3171250845_5ae0d2a8bc.jpg": {
+  "caption": "a boy and a dog playing in the snow.",
+  "model": "GIT",
+  "confidence": 0.755,
+  "low_confidence": false
+ },
+ "2913207978_9e9624e249.jpg": {
+  "caption": "a woman standing in front of a bus.",
+  "model": "GIT",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "3697675767_97796334e4.jpg": {
+  "caption": "A man riding a dirt bike on a dirt track.",
+  "model": "Florence-2",
+  "confidence": 0.868,
+  "low_confidence": false
+ },
+ "365584746_681f33fa46.jpg": {
+  "caption": "A group of people are standing around while some are holding newspapers.",
+  "model": "Florence-2",
+  "confidence": 0.337,
+  "low_confidence": true
+ },
+ "2873648844_8efc7d78f1.jpg": {
+  "caption": "a white dog wearing a safety vest.",
+  "model": "GIT",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "518610439_b64ab21c02.jpg": {
+  "caption": "a young girl doing a handstand on the beach.",
+  "model": "GIT",
+  "confidence": 0.572,
+  "low_confidence": false
+ },
+ "3025315215_a5d367971a.jpg": {
+  "caption": "A dog is playing in a colorful tunnel.",
+  "model": "Florence-2",
+  "confidence": 0.509,
+  "low_confidence": false
+ },
+ "2363100645_c3423a0433.jpg": {
+  "caption": "a young girl playing a guitar on a bed.",
+  "model": "GIT",
+  "confidence": 0.821,
+  "low_confidence": false
+ },
+ "3613264553_97b687f172.jpg": {
+  "caption": "A white dog standing on top of a mountain.",
+  "model": "Florence-2",
+  "confidence": 0.818,
+  "low_confidence": false
+ },
+ "3235542079_2fcf4951a1.jpg": {
+  "caption": "a snowboarder wearing a helmet",
+  "model": "BLIP",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "3620492762_7f6a9b4746.jpg": {
+  "caption": "a man riding a dirt bike in the dirt.",
+  "model": "GIT",
+  "confidence": 0.817,
+  "low_confidence": false
+ },
+ "1174525839_7c1e6cfa86.jpg": {
+  "caption": "A girl jumping in the air on a beach.",
+  "model": "Florence-2",
+  "confidence": 0.709,
+  "low_confidence": false
+ },
+ "3329169877_175cb16845.jpg": {
+  "caption": "A man flying through the air while riding a snowboard.",
+  "model": "Florence-2",
+  "confidence": 0.667,
+  "low_confidence": false
+ },
+ "3461110860_37ef15af8e.jpg": {
+  "caption": "A man with glasses is holding his cellphone in the middle of a crowd.",
+  "model": "Florence-2",
+  "confidence": 0.48,
+  "low_confidence": false
+ },
+ "3422219732_3d0be52cc3.jpg": {
+  "caption": "a man skiing down a snowy mountain",
+  "model": "CNN+LSTM",
+  "confidence": 0.803,
+  "low_confidence": false
+ },
+ "3726076549_0efb38854b.jpg": {
+  "caption": "A man on a bike doing a trick on a rail.",
+  "model": "Florence-2",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "494921598_af73bda568.jpg": {
+  "caption": "a hockey player in action on the ice",
+  "model": "BLIP",
+  "confidence": 0.7,
+  "low_confidence": false
+ },
+ "3198962089_e647d1b0cd.jpg": {
+  "caption": "a snowboarder jumps from a wooden ramp into the snow.",
+  "model": "GIT",
+  "confidence": 0.644,
+  "low_confidence": false
+ },
+ "2097489021_ca1b9f5c3b.jpg": {
+  "caption": "A little girl dressed in a fairy costume on stage",
+  "model": "Florence-2",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "3517362674_0f5296de19.jpg": {
+  "caption": "A young girl blowing bubbles with an orange toothbrush.",
+  "model": "Florence-2",
+  "confidence": 0.536,
+  "low_confidence": false
+ },
+ "3251648670_9339943ba2.jpg": {
+  "caption": "Two young boys are playing on a metal structure.",
+  "model": "Florence-2",
+  "confidence": 0.311,
+  "low_confidence": true
+ },
+ "496380034_d22aeeedb3.jpg": {
+  "caption": "two dogs playing with a soccer ball in the grass.",
+  "model": "GIT",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "2884092603_786b53a74b.jpg": {
+  "caption": "A young girl and a boy smiling for the camera.",
+  "model": "Florence-2",
+  "confidence": 0.56,
+  "low_confidence": false
+ },
+ "2708686056_1b8f356264.jpg": {
+  "caption": "A woman in a blue bathing suit surfing in the ocean.",
+  "model": "Florence-2",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "3628017876_4ac27e687b.jpg": {
+  "caption": "A young boy holding a toy chicken on a string.",
+  "model": "Florence-2",
+  "confidence": 0.47,
+  "low_confidence": false
+ },
+ "2100909581_b7dde5b704.jpg": {
+  "caption": "A white dog is playing in the snow.",
+  "model": "Florence-2",
+  "confidence": 0.667,
+  "low_confidence": false
+ },
+ "3255482333_5bcee79f7e.jpg": {
+  "caption": "a man riding skis down a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.843,
+  "low_confidence": false
+ },
+ "140526326_da07305c1c.jpg": {
+  "caption": "a man walking on top of a hill next to a river.",
+  "model": "GIT",
+  "confidence": 0.557,
+  "low_confidence": false
+ },
+ "2062607137_dac194ad02.jpg": {
+  "caption": "a brown dog and a black dog in a field",
+  "model": "ViT-GPT2",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "3217893350_57be430d06.jpg": {
+  "caption": "A man and a woman standing on a beach.",
+  "model": "Florence-2",
+  "confidence": 0.616,
+  "low_confidence": false
+ },
+ "2909811789_ed8f3fd972.jpg": {
+  "caption": "a man is performing a trick on a ramp",
+  "model": "CNN+LSTM",
+  "confidence": 0.591,
+  "low_confidence": false
+ },
+ "2699733386_c346c87ea6.jpg": {
+  "caption": "A black dog running through the water in the ocean.",
+  "model": "Florence-2",
+  "confidence": 0.687,
+  "low_confidence": false
+ },
+ "3472066410_065b4f99d3.jpg": {
+  "caption": "a woman jumping in the air",
+  "model": "BLIP",
+  "confidence": 0.669,
+  "low_confidence": false
+ },
+ "247637795_fdf26a03cf.jpg": {
+  "caption": "A woman standing next to a man near the water.",
+  "model": "Florence-2",
+  "confidence": 0.59,
+  "low_confidence": false
+ },
+ "2710698257_2e4ca8dd44.jpg": {
+  "caption": "a man standing on a rock overlooking the ocean.",
+  "model": "GIT",
+  "confidence": 0.828,
+  "low_confidence": false
+ },
+ "2663794355_e726ec7e05.jpg": {
+  "caption": "two women laying on a towel near a body of water.",
+  "model": "GIT",
+  "confidence": 0.541,
+  "low_confidence": false
+ },
+ "505929313_7668f021ab.jpg": {
+  "caption": "a black dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.616,
+  "low_confidence": false
+ },
+ "448658518_eec0b648a6.jpg": {
+  "caption": "a man standing next to a traffic light.",
+  "model": "GIT",
+  "confidence": 0.725,
+  "low_confidence": false
+ },
+ "505944126_f9a6ab8944.jpg": {
+  "caption": "two dogs are playing in the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.731,
+  "low_confidence": false
+ },
+ "517102724_a0f3069156.jpg": {
+  "caption": "a black dog standing in front of a waterfall.",
+  "model": "GIT",
+  "confidence": 0.761,
+  "low_confidence": false
+ },
+ "2937942758_712be5c610.jpg": {
+  "caption": "A row of bicycles are parked next to a woman.",
+  "model": "Florence-2",
+  "confidence": 0.505,
+  "low_confidence": false
+ },
+ "3595992258_6f192e6ae7.jpg": {
+  "caption": "A large brown dog standing on top of a rock.",
+  "model": "Florence-2",
+  "confidence": 0.53,
+  "low_confidence": false
+ },
+ "1837976956_3c45d0f9b8.jpg": {
+  "caption": "A woman singing in front of a microphone.",
+  "model": "Florence-2",
+  "confidence": 0.551,
+  "low_confidence": false
+ },
+ "2354540393_a149722680.jpg": {
+  "caption": "A little girl is laughing while playing a game on the Nintendo Wii.",
+  "model": "Florence-2",
+  "confidence": 0.368,
+  "low_confidence": true
+ },
+ "3500829879_a643818d84.jpg": {
+  "caption": "a person riding a motorcycle on a race track.",
+  "model": "GIT",
+  "confidence": 0.855,
+  "low_confidence": false
+ },
+ "3163323414_d1ce127aa6.jpg": {
+  "caption": "A group of women in red shirts singing together.",
+  "model": "Florence-2",
+  "confidence": 0.529,
+  "low_confidence": false
+ },
+ "1079274291_9aaf896cc1.jpg": {
+  "caption": "two little boys smiling and sitting on a trampoline",
+  "model": "GIT",
+  "confidence": 0.433,
+  "low_confidence": true
+ },
+ "3639547922_0b00fed5cd.jpg": {
+  "caption": "A small child on a purple slide at a park",
+  "model": "Florence-2",
+  "confidence": 0.575,
+  "low_confidence": false
+ },
+ "3437273677_47d4462974.jpg": {
+  "caption": "A man and a woman sitting at a table with a plate of food.",
+  "model": "Florence-2",
+  "confidence": 0.58,
+  "low_confidence": false
+ },
+ "3609032038_005c789f64.jpg": {
+  "caption": "a man riding a dirt bike on a rocky trail",
+  "model": "BLIP",
+  "confidence": 0.698,
+  "low_confidence": false
+ },
+ "3183883750_b6acc40397.jpg": {
+  "caption": "A pair of girls smiling holding a piece of paper.",
+  "model": "Florence-2",
+  "confidence": 0.44,
+  "low_confidence": true
+ },
+ "2102315758_a9148a842f.jpg": {
+  "caption": "a man and a woman standing on a beach.",
+  "model": "GIT",
+  "confidence": 0.714,
+  "low_confidence": false
+ },
+ "3634828052_3b6aeda7d6.jpg": {
+  "caption": "a woman taking a picture of another woman on a street.",
+  "model": "GIT",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "3155400369_69e3d6d70f.jpg": {
+  "caption": "A band of men and women in yellow hats playing drums.",
+  "model": "Florence-2",
+  "confidence": 0.444,
+  "low_confidence": true
+ },
+ "3591094476_b61acd63d6.jpg": {
+  "caption": "A woman in a black jacket and plaid pants walking two dogs.",
+  "model": "Florence-2",
+  "confidence": 0.407,
+  "low_confidence": true
+ },
+ "3560125106_691c292893.jpg": {
+  "caption": "A dog jumping in the air in front of a truck.",
+  "model": "Florence-2",
+  "confidence": 0.483,
+  "low_confidence": false
+ },
+ "2935649082_1ca60180c6.jpg": {
+  "caption": "A person on a surfboard in the water.",
+  "model": "Florence-2",
+  "confidence": 0.619,
+  "low_confidence": false
+ },
+ "948196883_e190a483b1.jpg": {
+  "caption": "a man sleeping on the sidewalk in front of an atm",
+  "model": "BLIP",
+  "confidence": 0.451,
+  "low_confidence": true
+ },
+ "2641770481_c98465ff35.jpg": {
+  "caption": "A man standing on rocks next to a yellow kayak.",
+  "model": "Florence-2",
+  "confidence": 0.672,
+  "low_confidence": false
+ },
+ "3126225245_96cd2c053f.jpg": {
+  "caption": "A young boy is playing with bubbles in a play area.",
+  "model": "Florence-2",
+  "confidence": 0.529,
+  "low_confidence": false
+ },
+ "3515904775_f8acc5909e.jpg": {
+  "caption": "a black and white dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.618,
+  "low_confidence": false
+ },
+ "3293751640_d81a6f3a0c.jpg": {
+  "caption": "a man in a black jacket is standing in front of a brick building",
+  "model": "CNN+LSTM",
+  "confidence": 0.622,
+  "low_confidence": false
+ },
+ "3188044631_ca3a9cc737.jpg": {
+  "caption": "A man and a woman standing in front of a Christmas tree.",
+  "model": "Florence-2",
+  "confidence": 0.834,
+  "low_confidence": false
+ },
+ "3174228611_6cf9d2266b.jpg": {
+  "caption": "Two basketball players are running after the ball.",
+  "model": "Florence-2",
+  "confidence": 0.419,
+  "low_confidence": true
+ },
+ "3263741906_6e4508d1c8.jpg": {
+  "caption": "A dog is running down a dirt road.",
+  "model": "Florence-2",
+  "confidence": 0.699,
+  "low_confidence": false
+ },
+ "3232030272_b2480a5fe7.jpg": {
+  "caption": "A woman walking down a street past a giant hamburger sign.",
+  "model": "Florence-2",
+  "confidence": 0.567,
+  "low_confidence": false
+ },
+ "3259992164_94600858b3.jpg": {
+  "caption": "A man falling off of another man in the street.",
+  "model": "Florence-2",
+  "confidence": 0.402,
+  "low_confidence": true
+ },
+ "2980348138_91cc6f6d0f.jpg": {
+  "caption": "a person is climbing a rock face",
+  "model": "CNN+LSTM",
+  "confidence": 0.732,
+  "low_confidence": false
+ },
+ "2867736861_43c9487a65.jpg": {
+  "caption": "a brown dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "2314722788_6262c3aa40.jpg": {
+  "caption": "Two dogs playing in a field of grass.",
+  "model": "Florence-2",
+  "confidence": 0.86,
+  "low_confidence": false
+ },
+ "502884177_25939ac000.jpg": {
+  "caption": "An older woman in a red and white dress is holding a baby.",
+  "model": "Florence-2",
+  "confidence": 0.351,
+  "low_confidence": true
+ },
+ "1302657647_46b36c0d66.jpg": {
+  "caption": "a man climbing on a wooden structure at night",
+  "model": "Florence-2",
+  "confidence": 0.424,
+  "low_confidence": true
+ },
+ "3211581957_df2f7e2236.jpg": {
+  "caption": "A person on a horse jumping over an obstacle.",
+  "model": "Florence-2",
+  "confidence": 0.833,
+  "low_confidence": false
+ },
+ "1917265421_aeccf1ca38.jpg": {
+  "caption": "A crowd of people standing around watching children play with a pig.",
+  "model": "Florence-2",
+  "confidence": 0.383,
+  "low_confidence": true
+ },
+ "3558251719_3af5ae2d02.jpg": {
+  "caption": "A man playing with a dog in a field.",
+  "model": "Florence-2",
+  "confidence": 0.588,
+  "low_confidence": false
+ },
+ "420355149_f2076770df.jpg": {
+  "caption": "a small kid leaning on a table with a steering wheel",
+  "model": "Florence-2",
+  "confidence": 0.518,
+  "low_confidence": false
+ },
+ "3503689049_63212220be.jpg": {
+  "caption": "A black man with sunglasses and a white shirt smiles.",
+  "model": "Florence-2",
+  "confidence": 0.716,
+  "low_confidence": false
+ },
+ "3565598162_56044bc2f7.jpg": {
+  "caption": "A group of people are dancing on the street.",
+  "model": "Florence-2",
+  "confidence": 0.378,
+  "low_confidence": true
+ },
+ "241345905_5826a72da1.jpg": {
+  "caption": "A football player laying on the ground next to an umpire.",
+  "model": "Florence-2",
+  "confidence": 0.399,
+  "low_confidence": true
+ },
+ "2218519240_cac5aab53c.jpg": {
+  "caption": "a man wearing a surgical mask stands in front of a brick wall.",
+  "model": "GIT",
+  "confidence": 0.404,
+  "low_confidence": true
+ },
+ "3326086533_23a0a54a8e.jpg": {
+  "caption": "A black dog running with a toy in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.842,
+  "low_confidence": false
+ },
+ "307321761_606fc91673.jpg": {
+  "caption": "A group of children and a dog on a dirt road.",
+  "model": "Florence-2",
+  "confidence": 0.609,
+  "low_confidence": false
+ },
+ "2644430445_47c985a2ee.jpg": {
+  "caption": "a woman in a red top is holding up her cell phone",
+  "model": "Florence-2",
+  "confidence": 0.422,
+  "low_confidence": true
+ },
+ "3640870001_acbd1d5ceb.jpg": {
+  "caption": "A dog running through a stream with a frisbee in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.535,
+  "low_confidence": false
+ },
+ "3504479370_ff2d89a043.jpg": {
+  "caption": "a crowd of police officers",
+  "model": "BLIP",
+  "confidence": 0.6,
+  "low_confidence": false
+ },
+ "3368865171_597d51cdd5.jpg": {
+  "caption": "a young boy riding a bike in front of a crowd.",
+  "model": "GIT",
+  "confidence": 0.65,
+  "low_confidence": false
+ },
+ "3014773357_f66bd09290.jpg": {
+  "caption": "a white bird is flying in the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "1952896009_cee8147c90.jpg": {
+  "caption": "a woman walking down a street carrying a bag.",
+  "model": "GIT",
+  "confidence": 0.801,
+  "low_confidence": false
+ },
+ "2857609295_16aaa85293.jpg": {
+  "caption": "a dog jumping in the air to catch a frisbee.",
+  "model": "GIT",
+  "confidence": 0.934,
+  "low_confidence": false
+ },
+ "241347700_ef2451d256.jpg": {
+  "caption": "a man taking a picture of a football game.",
+  "model": "GIT",
+  "confidence": 0.565,
+  "low_confidence": false
+ },
+ "1359101233_16c2c150e3.jpg": {
+  "caption": "A dog wearing a red jacket running through a field.",
+  "model": "Florence-2",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "2475162978_2c51048dca.jpg": {
+  "caption": "A woman and a boy are running in the grass.",
+  "model": "Florence-2",
+  "confidence": 0.384,
+  "low_confidence": true
+ },
+ "3594566537_55bd712fdb.jpg": {
+  "caption": "a man falling off a surfboard into the water.",
+  "model": "GIT",
+  "confidence": 0.742,
+  "low_confidence": false
+ },
+ "2508313118_524e93d48c.jpg": {
+  "caption": "A brown dog playing with a blue Frisbee in a yard.",
+  "model": "Florence-2",
+  "confidence": 0.643,
+  "low_confidence": false
+ },
+ "421706022_1ddb6a7a78.jpg": {
+  "caption": "A man in a police hat is standing between a group of animal masks.",
+  "model": "Florence-2",
+  "confidence": 0.376,
+  "low_confidence": true
+ },
+ "3247500085_c4f641aa84.jpg": {
+  "caption": "A man sitting on a stool playing a trumpet.",
+  "model": "Florence-2",
+  "confidence": 0.573,
+  "low_confidence": false
+ },
+ "3677239603_95865a9073.jpg": {
+  "caption": "a woman in a purple shirt standing in a park.",
+  "model": "GIT",
+  "confidence": 0.636,
+  "low_confidence": false
+ },
+ "1303727828_d1052ee341.jpg": {
+  "caption": "A woman with a head band and earrings and a tank top.",
+  "model": "Florence-2",
+  "confidence": 0.217,
+  "low_confidence": true
+ },
+ "2284239186_c827f4defa.jpg": {
+  "caption": "A dog is running through a room with a table and chairs.",
+  "model": "Florence-2",
+  "confidence": 0.522,
+  "low_confidence": false
+ },
+ "3459858555_c3f0087a72.jpg": {
+  "caption": "a person is climbing up a cliff",
+  "model": "CNN+LSTM",
+  "confidence": 0.645,
+  "low_confidence": false
+ },
+ "3533922605_a2b1e276f6.jpg": {
+  "caption": "Two girls sitting on the floor in front of a large window.",
+  "model": "Florence-2",
+  "confidence": 0.534,
+  "low_confidence": false
+ },
+ "3636055584_65a60426f8.jpg": {
+  "caption": "A group of men playing a game of field hockey.",
+  "model": "Florence-2",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "2183967273_d182e18cf6.jpg": {
+  "caption": "A dog playing with a teddy bear in front of a TV.",
+  "model": "Florence-2",
+  "confidence": 0.517,
+  "low_confidence": false
+ },
+ "3231751379_10ebf7150c.jpg": {
+  "caption": "A hockey goalie in red and blue crouching in front of the goal.",
+  "model": "Florence-2",
+  "confidence": 0.581,
+  "low_confidence": false
+ },
+ "1304100320_c8990a1539.jpg": {
+  "caption": "a dog runs through a grassy field",
+  "model": "CNN+LSTM",
+  "confidence": 0.352,
+  "low_confidence": true
+ },
+ "2194797921_96af7a9467.jpg": {
+  "caption": "A group of people standing on top of a beach.",
+  "model": "Florence-2",
+  "confidence": 0.464,
+  "low_confidence": true
+ },
+ "2685139184_4ff45e0f76.jpg": {
+  "caption": "An older woman sits under an umbrella on the sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.563,
+  "low_confidence": false
+ },
+ "2653552905_4301449235.jpg": {
+  "caption": "Two men standing in front of a building with a lawn.",
+  "model": "Florence-2",
+  "confidence": 0.567,
+  "low_confidence": false
+ },
+ "872622575_ba1d3632cc.jpg": {
+  "caption": "a person is climbing up a rock face",
+  "model": "CNN+LSTM",
+  "confidence": 0.671,
+  "low_confidence": false
+ },
+ "319185571_56162796da.jpg": {
+  "caption": "a dog running on the beach",
+  "model": "BLIP",
+  "confidence": 0.826,
+  "low_confidence": false
+ },
+ "3484906808_ee20714408.jpg": {
+  "caption": "A woman is standing next to a man in a beanie.",
+  "model": "Florence-2",
+  "confidence": 0.469,
+  "low_confidence": true
+ },
+ "3618504267_d7eaa495d0.jpg": {
+  "caption": "A woman walking a white dog on a leash.",
+  "model": "Florence-2",
+  "confidence": 0.354,
+  "low_confidence": true
+ },
+ "3466891862_9afde75568.jpg": {
+  "caption": "a small white dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.683,
+  "low_confidence": false
+ },
+ "272156850_c4445a53f4.jpg": {
+  "caption": "A man in white shirt and shorts sitting on top of a rock.",
+  "model": "Florence-2",
+  "confidence": 0.848,
+  "low_confidence": false
+ },
+ "365759754_6cf7068c9a.jpg": {
+  "caption": "a black dog is running through the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.53,
+  "low_confidence": false
+ },
+ "2635483351_bc1a8273aa.jpg": {
+  "caption": "A black dog sitting on the ground next to a dog.",
+  "model": "Florence-2",
+  "confidence": 0.485,
+  "low_confidence": false
+ },
+ "2870875612_2cbb9e4a3c.jpg": {
+  "caption": "a dog swimming in the water with buildings in the background.",
+  "model": "GIT",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "2949337912_beba55698b.jpg": {
+  "caption": "a man riding a wave on top of a surfboard.",
+  "model": "GIT",
+  "confidence": 0.898,
+  "low_confidence": false
+ },
+ "111766423_4522d36e56.jpg": {
+  "caption": "a small bird sitting on a person ' s hand.",
+  "model": "GIT",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "3708266246_97a033fcc7.jpg": {
+  "caption": "a black and white dog jumps over a hurdle",
+  "model": "CNN+LSTM",
+  "confidence": 0.622,
+  "low_confidence": false
+ },
+ "56489627_e1de43de34.jpg": {
+  "caption": "Two donkeys pulling a man through the mountains.",
+  "model": "Florence-2",
+  "confidence": 0.467,
+  "low_confidence": true
+ },
+ "1263801010_5c74bf1715.jpg": {
+  "caption": "a person in a red jacket is standing on a snowy mountain",
+  "model": "CNN+LSTM",
+  "confidence": 0.726,
+  "low_confidence": false
+ },
+ "2883099128_0b056eed9e.jpg": {
+  "caption": "A shirtless man is throwing a tennis ball.",
+  "model": "Florence-2",
+  "confidence": 0.64,
+  "low_confidence": false
+ },
+ "2282043629_91b7831352.jpg": {
+  "caption": "a family poses for a picture in the snow.",
+  "model": "GIT",
+  "confidence": 0.748,
+  "low_confidence": false
+ },
+ "684255145_db3f8e3e46.jpg": {
+  "caption": "A person diving into the water in a swimming pool.",
+  "model": "Florence-2",
+  "confidence": 0.559,
+  "low_confidence": false
+ },
+ "3401039304_424ffc7dbf.jpg": {
+  "caption": "People sit on a rock in the desert.",
+  "model": "Florence-2",
+  "confidence": 0.308,
+  "low_confidence": true
+ },
+ "965444691_fe7e85bf0e.jpg": {
+  "caption": "a man holding a baby in his arms.",
+  "model": "GIT",
+  "confidence": 0.79,
+  "low_confidence": false
+ },
+ "3614582606_16bd88dab2.jpg": {
+  "caption": "A woman holding a small child while wearing a flower head band.",
+  "model": "Florence-2",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "700884207_d3ec546494.jpg": {
+  "caption": "a woman holding a baby wearing a hat and sunglasses.",
+  "model": "GIT",
+  "confidence": 0.746,
+  "low_confidence": false
+ },
+ "3269895626_7b253c82ed.jpg": {
+  "caption": "a man riding a dirt bike in mud.",
+  "model": "GIT",
+  "confidence": 0.744,
+  "low_confidence": false
+ },
+ "2389107995_ec756f3514.jpg": {
+  "caption": "a black dog swimming in the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.89,
+  "low_confidence": false
+ },
+ "505062117_a70b4e10ab.jpg": {
+  "caption": "A wet black dog in the water with a ball in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.823,
+  "low_confidence": false
+ },
+ "3247052319_da8aba1983.jpg": {
+  "caption": "A man riding on the back of a four wheeler.",
+  "model": "Florence-2",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "337793983_ac5b2e848e.jpg": {
+  "caption": "A couple of people sitting outside of a restaurant.",
+  "model": "Florence-2",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "3295391572_cbfde03a10.jpg": {
+  "caption": "A young boy playing with wooden blocks at a table.",
+  "model": "Florence-2",
+  "confidence": 0.514,
+  "low_confidence": false
+ },
+ "2512682478_b67cc525c7.jpg": {
+  "caption": "two boys on a swing at a park.",
+  "model": "GIT",
+  "confidence": 0.771,
+  "low_confidence": false
+ },
+ "2708634088_a4686be24c.jpg": {
+  "caption": "two dogs are running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "174466741_329a52b2fe.jpg": {
+  "caption": "a young girl running through a field of flowers",
+  "model": "GIT",
+  "confidence": 0.786,
+  "low_confidence": false
+ },
+ "200771289_31902164a7.jpg": {
+  "caption": "Two men wearing black shirts and backpacks at an outdoor event.",
+  "model": "Florence-2",
+  "confidence": 0.289,
+  "low_confidence": true
+ },
+ "2169951750_495820a215.jpg": {
+  "caption": "a dog running in the snow.",
+  "model": "GIT",
+  "confidence": 0.811,
+  "low_confidence": false
+ },
+ "241347214_5f19e7998c.jpg": {
+  "caption": "two football players are tackling a player in red and white uniforms",
+  "model": "CNN+LSTM",
+  "confidence": 0.468,
+  "low_confidence": true
+ },
+ "1271210445_7f7ecf3791.jpg": {
+  "caption": "a group of children sitting around a birthday cake.",
+  "model": "GIT",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "2707835735_6537b27e8f.jpg": {
+  "caption": "A group of men sitting and standing near a wall with paintings.",
+  "model": "Florence-2",
+  "confidence": 0.632,
+  "low_confidence": false
+ },
+ "3722572342_6904d11d52.jpg": {
+  "caption": "A red speed boat speeding across the water.",
+  "model": "Florence-2",
+  "confidence": 0.516,
+  "low_confidence": false
+ },
+ "485245061_5a5de43e20.jpg": {
+  "caption": "a man in a green jacket sitting on top of a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.624,
+  "low_confidence": false
+ },
+ "522652105_a89f1cf260.jpg": {
+  "caption": "A child is playing in a large pile of plastic balls.",
+  "model": "Florence-2",
+  "confidence": 0.603,
+  "low_confidence": false
+ },
+ "1989145280_3b54452188.jpg": {
+  "caption": "A woman wearing sunglasses talking on a cell phone.",
+  "model": "Florence-2",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "2302516347_26054442f9.jpg": {
+  "caption": "A man and a woman standing in front of an atm.",
+  "model": "Florence-2",
+  "confidence": 0.46,
+  "low_confidence": true
+ },
+ "3030962048_f71948226c.jpg": {
+  "caption": "An old woman is smiling while holding a cup.",
+  "model": "Florence-2",
+  "confidence": 0.405,
+  "low_confidence": true
+ },
+ "1141718391_24164bf1b1.jpg": {
+  "caption": "A man and a woman walking down a rope bridge.",
+  "model": "Florence-2",
+  "confidence": 0.382,
+  "low_confidence": true
+ },
+ "2839807428_efe42423f2.jpg": {
+  "caption": "a dog jumping up to catch a frisbee.",
+  "model": "GIT",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "3285214689_f0219e9671.jpg": {
+  "caption": "a basketball player in the air",
+  "model": "BLIP",
+  "confidence": 0.607,
+  "low_confidence": false
+ },
+ "3593220756_5c416c3ceb.jpg": {
+  "caption": "a man riding a wave on top of a surfboard.",
+  "model": "GIT",
+  "confidence": 0.788,
+  "low_confidence": false
+ },
+ "3221036999_3f7b152d8a.jpg": {
+  "caption": "A skateboarder is airborne over a mountain with rocks.",
+  "model": "Florence-2",
+  "confidence": 0.539,
+  "low_confidence": false
+ },
+ "2324917982_f3db8c11e9.jpg": {
+  "caption": "Two children play with a toy jet on the floor.",
+  "model": "Florence-2",
+  "confidence": 0.434,
+  "low_confidence": true
+ },
+ "2196050115_e236d91f52.jpg": {
+  "caption": "A young boy holding a bow in front of a target.",
+  "model": "Florence-2",
+  "confidence": 0.499,
+  "low_confidence": false
+ },
+ "2782850287_1408f7ec43.jpg": {
+  "caption": "A boy and a girl are wearing swimming goggles.",
+  "model": "Florence-2",
+  "confidence": 0.567,
+  "low_confidence": false
+ },
+ "2427558437_3e839056d7.jpg": {
+  "caption": "two dogs play in the sand",
+  "model": "CNN+LSTM",
+  "confidence": 0.449,
+  "low_confidence": true
+ },
+ "2313822078_282dc07531.jpg": {
+  "caption": "A young boy is hanging on a tire swing.",
+  "model": "Florence-2",
+  "confidence": 0.44,
+  "low_confidence": true
+ },
+ "3427023324_f1f6504bf4.jpg": {
+  "caption": "Two little girls in blue dresses standing next to a green couch.",
+  "model": "Florence-2",
+  "confidence": 0.608,
+  "low_confidence": false
+ },
+ "3454621502_73af6742fb.jpg": {
+  "caption": "a black dog is running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.869,
+  "low_confidence": false
+ },
+ "2752084369_52e7867da7.jpg": {
+  "caption": "A little girl holding two shopping bags in her hands.",
+  "model": "Florence-2",
+  "confidence": 0.665,
+  "low_confidence": false
+ },
+ "2762702644_2aa3bf9680.jpg": {
+  "caption": "A girl is playing the violin in a short skirt and striped socks.",
+  "model": "Florence-2",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "3457364788_3514a52091.jpg": {
+  "caption": "A man with a pirate hat holding a little girl on his shoulders.",
+  "model": "Florence-2",
+  "confidence": 0.563,
+  "low_confidence": false
+ },
+ "56494233_1824005879.jpg": {
+  "caption": "A man standing on top of a snow covered mountain.",
+  "model": "Florence-2",
+  "confidence": 0.801,
+  "low_confidence": false
+ },
+ "3482474257_a88bfe5c57.jpg": {
+  "caption": "a little girl blowing a dandelion in her mouth",
+  "model": "GIT",
+  "confidence": 0.569,
+  "low_confidence": false
+ },
+ "3498482871_4e02f31c35.jpg": {
+  "caption": "A man leading two cows down a muddy road.",
+  "model": "Florence-2",
+  "confidence": 0.485,
+  "low_confidence": false
+ },
+ "2888386138_578d21033a.jpg": {
+  "caption": "a young boy standing in a room next to a staircase.",
+  "model": "GIT",
+  "confidence": 0.567,
+  "low_confidence": false
+ },
+ "2598012140_832863fcb9.jpg": {
+  "caption": "a cat and a dog laying on a bed.",
+  "model": "GIT",
+  "confidence": 0.808,
+  "low_confidence": false
+ },
+ "2269961438_cae7a9c725.jpg": {
+  "caption": "A dog wearing a coat playing with a toy.",
+  "model": "Florence-2",
+  "confidence": 0.437,
+  "low_confidence": true
+ },
+ "380034515_4fbdfa6b26.jpg": {
+  "caption": "A small dog walking through a doorway next to potted plants.",
+  "model": "Florence-2",
+  "confidence": 0.506,
+  "low_confidence": false
+ },
+ "381976882_0063d16d88.jpg": {
+  "caption": "a woman walking two dogs down a street.",
+  "model": "GIT",
+  "confidence": 0.6,
+  "low_confidence": false
+ },
+ "557601144_50b8c40393.jpg": {
+  "caption": "a small dog running through a garden area.",
+  "model": "GIT",
+  "confidence": 0.535,
+  "low_confidence": false
+ },
+ "3249278583_95cd8206da.jpg": {
+  "caption": "a group of people are pulling a sled in the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "3281580623_8c3ba0fdb2.jpg": {
+  "caption": "a group of dogs are playing in the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.585,
+  "low_confidence": false
+ },
+ "148512773_bae6901fd6.jpg": {
+  "caption": "people sitting on a rock overlooking a river.",
+  "model": "GIT",
+  "confidence": 0.698,
+  "low_confidence": false
+ },
+ "161905204_247c6ca6de.jpg": {
+  "caption": "A woman running down a road in the middle of a forest.",
+  "model": "Florence-2",
+  "confidence": 0.344,
+  "low_confidence": true
+ },
+ "3437315443_ba2263f92e.jpg": {
+  "caption": "A young child is holding a pole on the sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.481,
+  "low_confidence": false
+ },
+ "3201666946_04fe837aff.jpg": {
+  "caption": "Two adults and a child stand outside a white building.",
+  "model": "Florence-2",
+  "confidence": 0.451,
+  "low_confidence": true
+ },
+ "3189307452_aebc12380b.jpg": {
+  "caption": "a brown and white dog is running through the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.727,
+  "low_confidence": false
+ },
+ "3069037969_bb7319e0dc.jpg": {
+  "caption": "A black and white dog jumping into a pool.",
+  "model": "Florence-2",
+  "confidence": 0.665,
+  "low_confidence": false
+ },
+ "2860872588_f2c7b30e1a.jpg": {
+  "caption": "A brown and black dog standing next to a tan dog.",
+  "model": "Florence-2",
+  "confidence": 0.511,
+  "low_confidence": false
+ },
+ "3264464625_c711cc40c6.jpg": {
+  "caption": "two people in a swimming pool playing in the water.",
+  "model": "GIT",
+  "confidence": 0.553,
+  "low_confidence": false
+ },
+ "2149968397_a7411729d1.jpg": {
+  "caption": "A young boy standing in shallow water at the beach.",
+  "model": "Florence-2",
+  "confidence": 0.626,
+  "low_confidence": false
+ },
+ "3072782873_3278f3b3a7.jpg": {
+  "caption": "a couple kissing on a city street",
+  "model": "GIT",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "2810333931_47fd8dd340.jpg": {
+  "caption": "a group of children",
+  "model": "BLIP",
+  "confidence": 0.465,
+  "low_confidence": true
+ },
+ "2748729903_3c7c920c4d.jpg": {
+  "caption": "A person on a body of water being pulled by a parachute.",
+  "model": "Florence-2",
+  "confidence": 0.652,
+  "low_confidence": false
+ },
+ "2319197581_94f807b204.jpg": {
+  "caption": "a white dog running in the snow",
+  "model": "BLIP",
+  "confidence": 0.782,
+  "low_confidence": false
+ },
+ "3606355203_1260f43ec0.jpg": {
+  "caption": "a man pushing a baby in a stroller on the beach.",
+  "model": "GIT",
+  "confidence": 0.695,
+  "low_confidence": false
+ },
+ "2102581664_5ea50f85c6.jpg": {
+  "caption": "a dog jumps over a hurdle",
+  "model": "CNN+LSTM",
+  "confidence": 0.666,
+  "low_confidence": false
+ },
+ "899810584_61e1578d3f.jpg": {
+  "caption": "a person climbing a rock face",
+  "model": "CNN+LSTM",
+  "confidence": 0.698,
+  "low_confidence": false
+ },
+ "3676561090_9828a9f6d0.jpg": {
+  "caption": "A dog rolling around on its back in the grass.",
+  "model": "Florence-2",
+  "confidence": 0.55,
+  "low_confidence": false
+ },
+ "3535056297_e16f014cb7.jpg": {
+  "caption": "men in a crowd of people",
+  "model": "ViT-GPT2",
+  "confidence": 0.458,
+  "low_confidence": true
+ },
+ "2540326842_bb26cec999.jpg": {
+  "caption": "A group of children standing next to a wooden fence.",
+  "model": "Florence-2",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "2308256827_3c0a7d514d.jpg": {
+  "caption": "A young boy swinging on a rope at a playground.",
+  "model": "Florence-2",
+  "confidence": 0.575,
+  "low_confidence": false
+ },
+ "2061944672_0383e65c8a.jpg": {
+  "caption": "A group of people walking down a sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.542,
+  "low_confidence": false
+ },
+ "3473320907_3884a7203b.jpg": {
+  "caption": "A man falling on the ground while playing field hockey.",
+  "model": "Florence-2",
+  "confidence": 0.425,
+  "low_confidence": true
+ },
+ "3413669228_ec64efeb34.jpg": {
+  "caption": "A young girl is wearing skates and a helmet.",
+  "model": "Florence-2",
+  "confidence": 0.467,
+  "low_confidence": true
+ },
+ "3596459539_a47aa80612.jpg": {
+  "caption": "a man riding a motorcycle on a race track.",
+  "model": "GIT",
+  "confidence": 0.896,
+  "low_confidence": false
+ },
+ "3497255828_f27e009aac.jpg": {
+  "caption": "A young woman in a tutu and pink gloves climbing up a building.",
+  "model": "Florence-2",
+  "confidence": 0.26,
+  "low_confidence": true
+ },
+ "3051998298_38da5746fa.jpg": {
+  "caption": "a man jumping into a swimming pool",
+  "model": "BLIP",
+  "confidence": 0.789,
+  "low_confidence": false
+ },
+ "2255338013_566127590b.jpg": {
+  "caption": "A man hanging off the side of a cliff with a rope.",
+  "model": "Florence-2",
+  "confidence": 0.621,
+  "low_confidence": false
+ },
+ "3647693147_0d0434351b.jpg": {
+  "caption": "a young boy playing with leaves in the forest.",
+  "model": "GIT",
+  "confidence": 0.665,
+  "low_confidence": false
+ },
+ "2595102568_347f6d4b07.jpg": {
+  "caption": "A woman and two men are walking down the street.",
+  "model": "Florence-2",
+  "confidence": 0.673,
+  "low_confidence": false
+ },
+ "535249787_0fcaa613a0.jpg": {
+  "caption": "A young boy swinging a baseball bat at a ball.",
+  "model": "Florence-2",
+  "confidence": 0.866,
+  "low_confidence": false
+ },
+ "3486324591_9f5eeb24b9.jpg": {
+  "caption": "A young boy is playing with two geese.",
+  "model": "Florence-2",
+  "confidence": 0.621,
+  "low_confidence": false
+ },
+ "3119887967_271a097464.jpg": {
+  "caption": "Two men standing next to each other while one has his thumb up.",
+  "model": "Florence-2",
+  "confidence": 0.459,
+  "low_confidence": true
+ },
+ "2493469969_11b6190615.jpg": {
+  "caption": "a brown dog runs through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "290650302_ade636da35.jpg": {
+  "caption": "An older woman with glasses sitting in a room filled with people.",
+  "model": "Florence-2",
+  "confidence": 0.384,
+  "low_confidence": true
+ },
+ "3563668905_689ed479c5.jpg": {
+  "caption": "a man riding a bike down a dirt hill",
+  "model": "BLIP",
+  "confidence": 0.645,
+  "low_confidence": false
+ },
+ "3014169370_fc4059352e.jpg": {
+  "caption": "A man standing on the edge of a waterfall.",
+  "model": "Florence-2",
+  "confidence": 0.478,
+  "low_confidence": false
+ },
+ "2327240505_e73cc73246.jpg": {
+  "caption": "A boy and a girl skateboarding in a parking lot.",
+  "model": "Florence-2",
+  "confidence": 0.518,
+  "low_confidence": false
+ },
+ "2508918369_2659db1cb6.jpg": {
+  "caption": "A boy in a pool wearing goggles and holding his arms out.",
+  "model": "Florence-2",
+  "confidence": 0.554,
+  "low_confidence": false
+ },
+ "2223382277_9efa58ec45.jpg": {
+  "caption": "two men play hockey in the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.544,
+  "low_confidence": false
+ },
+ "2920969723_83918fe909.jpg": {
+  "caption": "a man riding a skateboard on the side of a building.",
+  "model": "GIT",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "219730733_6a55382dd2.jpg": {
+  "caption": "A man is standing on a conveyor belt at a carnival.",
+  "model": "Florence-2",
+  "confidence": 0.099,
+  "low_confidence": true
+ },
+ "3612538549_2828b45867.jpg": {
+  "caption": "a young boy playing in the sand at the beach.",
+  "model": "GIT",
+  "confidence": 0.718,
+  "low_confidence": false
+ },
+ "664470170_6a1ad20c45.jpg": {
+  "caption": "two young boys playing with toys in a room.",
+  "model": "GIT",
+  "confidence": 0.587,
+  "low_confidence": false
+ },
+ "3549011001_26cace3646.jpg": {
+  "caption": "A wooden boat traveling down a river next to tall buildings.",
+  "model": "Florence-2",
+  "confidence": 0.66,
+  "low_confidence": false
+ },
+ "3119875880_22f9129a1c.jpg": {
+  "caption": "A young boy climbing up a large rock.",
+  "model": "Florence-2",
+  "confidence": 0.536,
+  "low_confidence": false
+ },
+ "3339916063_63b960ed46.jpg": {
+  "caption": "a group of kids playing soccer on a field",
+  "model": "BLIP",
+  "confidence": 0.651,
+  "low_confidence": false
+ },
+ "1155138244_859fd6e079.jpg": {
+  "caption": "a woman wearing green aprons holding a tray of drinks.",
+  "model": "GIT",
+  "confidence": 0.419,
+  "low_confidence": true
+ },
+ "2937697444_2367ff0e28.jpg": {
+  "caption": "A person water skiing in the ocean near a bridge.",
+  "model": "Florence-2",
+  "confidence": 0.361,
+  "low_confidence": true
+ },
+ "250406927_a5028a31d4.jpg": {
+  "caption": "A black and white dog playing with a soccer ball.",
+  "model": "Florence-2",
+  "confidence": 0.683,
+  "low_confidence": false
+ },
+ "2896668718_0c3cff910f.jpg": {
+  "caption": "Two football players in uniforms and helmets fight for the ball.",
+  "model": "Florence-2",
+  "confidence": 0.543,
+  "low_confidence": false
+ },
+ "415793623_6c1225ae27.jpg": {
+  "caption": "a man in a red shirt is rock climbing",
+  "model": "CNN+LSTM",
+  "confidence": 0.643,
+  "low_confidence": false
+ },
+ "3445296377_1e5082b44b.jpg": {
+  "caption": "Two children playing in the water at a park.",
+  "model": "Florence-2",
+  "confidence": 0.635,
+  "low_confidence": false
+ },
+ "3210457502_c6030ce567.jpg": {
+  "caption": "a large white bird flying over a body of water.",
+  "model": "GIT",
+  "confidence": 0.96,
+  "low_confidence": false
+ },
+ "3504881781_6a842e043b.jpg": {
+  "caption": "A group of men standing around a metal object.",
+  "model": "Florence-2",
+  "confidence": 0.105,
+  "low_confidence": true
+ },
+ "3128164023_ebe8da4c32.jpg": {
+  "caption": "two dogs playing on the beach",
+  "model": "BLIP",
+  "confidence": 0.762,
+  "low_confidence": false
+ },
+ "136644885_f7d2bbf546.jpg": {
+  "caption": "A woman on a suspension bridge in a forest.",
+  "model": "Florence-2",
+  "confidence": 0.303,
+  "low_confidence": true
+ },
+ "2586911841_41b7a48c91.jpg": {
+  "caption": "a girl in blue shirt jumping in the air.",
+  "model": "GIT",
+  "confidence": 0.556,
+  "low_confidence": false
+ },
+ "3335370208_460fc19bfa.jpg": {
+  "caption": "two people on a dirt bike in the mud.",
+  "model": "GIT",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "473988700_570422001b.jpg": {
+  "caption": "A black dog standing next to a fallen tree.",
+  "model": "Florence-2",
+  "confidence": 0.472,
+  "low_confidence": false
+ },
+ "2268601066_b018b124fd.jpg": {
+  "caption": "a man wearing a gold hat sitting on the ground.",
+  "model": "GIT",
+  "confidence": 0.659,
+  "low_confidence": false
+ },
+ "3208074567_ac44aeb3f3.jpg": {
+  "caption": "a boy plays in a water fountain.",
+  "model": "GIT",
+  "confidence": 0.682,
+  "low_confidence": false
+ },
+ "1287931016_fb015e2e10.jpg": {
+  "caption": "two dogs playing in the snow",
+  "model": "BLIP",
+  "confidence": 0.641,
+  "low_confidence": false
+ },
+ "3496028495_431cfdc042.jpg": {
+  "caption": "a brown dog swims in the water with a tennis ball in its mouth",
+  "model": "CNN+LSTM",
+  "confidence": 0.779,
+  "low_confidence": false
+ },
+ "795081510_53fd17d101.jpg": {
+  "caption": "A couple kissing on a pier while a large ship passes in the distance.",
+  "model": "Florence-2",
+  "confidence": 0.492,
+  "low_confidence": false
+ },
+ "2285570521_05015cbf4b.jpg": {
+  "caption": "a skier is skiing down a snowy hill",
+  "model": "CNN+LSTM",
+  "confidence": 0.741,
+  "low_confidence": false
+ },
+ "3467941308_ae6989e29c.jpg": {
+  "caption": "a brown and black dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.603,
+  "low_confidence": false
+ },
+ "2531942624_c3c072064e.jpg": {
+  "caption": "a young boy jumping in the sand on a beach.",
+  "model": "GIT",
+  "confidence": 0.735,
+  "low_confidence": false
+ },
+ "562928217_21f967a807.jpg": {
+  "caption": "three dogs are playing with a tennis ball in the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.493,
+  "low_confidence": false
+ },
+ "219301555_17883a51bd.jpg": {
+  "caption": "A girl in shorts standing in a river near a waterfall.",
+  "model": "Florence-2",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "2648165716_02e2e74fd6.jpg": {
+  "caption": "a young boy holding a red plastic baseball bat.",
+  "model": "GIT",
+  "confidence": 0.829,
+  "low_confidence": false
+ },
+ "1472249944_d887c3aeda.jpg": {
+  "caption": "two women sitting on a rock in a park.",
+  "model": "GIT",
+  "confidence": 0.522,
+  "low_confidence": false
+ },
+ "457945610_1a23b9ced0.jpg": {
+  "caption": "A young girl jumping into the water on a beach.",
+  "model": "Florence-2",
+  "confidence": 0.778,
+  "low_confidence": false
+ },
+ "3317073508_7e13565c1b.jpg": {
+  "caption": "a soccer player in the middle of a goal",
+  "model": "BLIP",
+  "confidence": 0.501,
+  "low_confidence": false
+ },
+ "2054869561_ff723e9eab.jpg": {
+  "caption": "a black and white dog is jumping up to catch a red frisbee",
+  "model": "CNN+LSTM",
+  "confidence": 0.581,
+  "low_confidence": false
+ },
+ "526955751_f519d62b58.jpg": {
+  "caption": "A man laying on top of a surfboard in the ocean.",
+  "model": "Florence-2",
+  "confidence": 0.548,
+  "low_confidence": false
+ },
+ "221973402_ecb1cd51f1.jpg": {
+  "caption": "a young boy running in the grass with a black dog",
+  "model": "BLIP",
+  "confidence": 0.805,
+  "low_confidence": false
+ },
+ "3430607596_7e4f74e3ff.jpg": {
+  "caption": "A person jumping into the water in shorts.",
+  "model": "Florence-2",
+  "confidence": 0.491,
+  "low_confidence": false
+ },
+ "3175849727_bf30b892cb.jpg": {
+  "caption": "A person sliding down a hill on a sled.",
+  "model": "Florence-2",
+  "confidence": 0.481,
+  "low_confidence": false
+ },
+ "3066491113_86569e15be.jpg": {
+  "caption": "two dogs playing with a frisbee in the woods.",
+  "model": "GIT",
+  "confidence": 0.711,
+  "low_confidence": false
+ },
+ "3090386315_87ed417814.jpg": {
+  "caption": "a dog runs through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.617,
+  "low_confidence": false
+ },
+ "3207676216_48478bce97.jpg": {
+  "caption": "a group of dogs pulling a sled through the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.694,
+  "low_confidence": false
+ },
+ "2347921097_f2e35753c0.jpg": {
+  "caption": "a black and white dog is playing with a brown dog",
+  "model": "CNN+LSTM",
+  "confidence": 0.479,
+  "low_confidence": false
+ },
+ "3643074723_94d42b7a0c.jpg": {
+  "caption": "a boy on a swing at a playground.",
+  "model": "GIT",
+  "confidence": 0.687,
+  "low_confidence": false
+ },
+ "511749704_3037806cb1.jpg": {
+  "caption": "A young man riding a skateboard up the side of a ramp.",
+  "model": "Florence-2",
+  "confidence": 0.618,
+  "low_confidence": false
+ },
+ "3544803461_a418ca611e.jpg": {
+  "caption": "Two boxers fighting in a boxing ring at night.",
+  "model": "Florence-2",
+  "confidence": 0.47,
+  "low_confidence": false
+ },
+ "3627676364_1dc9294ec5.jpg": {
+  "caption": "A group of people walking down a street.",
+  "model": "Florence-2",
+  "confidence": 0.237,
+  "low_confidence": true
+ },
+ "3643684616_9d2be87a5a.jpg": {
+  "caption": "A woman sitting at a table in front of a microphone.",
+  "model": "Florence-2",
+  "confidence": 0.432,
+  "low_confidence": true
+ },
+ "2921793132_ef19f1dd44.jpg": {
+  "caption": "a group of young girls playing a game of soccer.",
+  "model": "GIT",
+  "confidence": 0.838,
+  "low_confidence": false
+ },
+ "3207358897_bfa61fa3c6.jpg": {
+  "caption": "A man holding a red ribbon in the middle of a park.",
+  "model": "Florence-2",
+  "confidence": 0.125,
+  "low_confidence": true
+ },
+ "3174417550_d2e6100278.jpg": {
+  "caption": "A man riding a snowboard up the side of a ramp.",
+  "model": "Florence-2",
+  "confidence": 0.677,
+  "low_confidence": false
+ },
+ "3225058391_a12d38d911.jpg": {
+  "caption": "A man holding up a bike on his shoulders in front of a crowd of people.",
+  "model": "Florence-2",
+  "confidence": 0.37,
+  "low_confidence": true
+ },
+ "352382023_7605223d1c.jpg": {
+  "caption": "a brown dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.602,
+  "low_confidence": false
+ },
+ "223299142_521aedf9e7.jpg": {
+  "caption": "A person standing on top of a snow covered mountain.",
+  "model": "Florence-2",
+  "confidence": 0.552,
+  "low_confidence": false
+ },
+ "2045023435_181854c013.jpg": {
+  "caption": "a brown dog is playing in the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.52,
+  "low_confidence": false
+ },
+ "3349308309_92cff519f3.jpg": {
+  "caption": "A couple of women riding on the back of a camel.",
+  "model": "Florence-2",
+  "confidence": 0.483,
+  "low_confidence": false
+ },
+ "327415627_6313d32a64.jpg": {
+  "caption": "Two dogs running in the grass near a tree.",
+  "model": "Florence-2",
+  "confidence": 0.746,
+  "low_confidence": false
+ },
+ "2766926202_4201bf2bf9.jpg": {
+  "caption": "a couple of people standing in the water holding sparklers.",
+  "model": "GIT",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "2571096893_694ce79768.jpg": {
+  "caption": "A young boy is walking in the leaves.",
+  "model": "Florence-2",
+  "confidence": 0.465,
+  "low_confidence": true
+ },
+ "2415803492_56a673dc25.jpg": {
+  "caption": "a man in a black suit is dancing with a little girl.",
+  "model": "GIT",
+  "confidence": 0.47,
+  "low_confidence": false
+ },
+ "514073775_56796be990.jpg": {
+  "caption": "A group of children playing outside with a balloon.",
+  "model": "Florence-2",
+  "confidence": 0.432,
+  "low_confidence": true
+ },
+ "1427391496_ea512cbe7f.jpg": {
+  "caption": "A little boy standing on a wooden deck next to a beach.",
+  "model": "Florence-2",
+  "confidence": 0.62,
+  "low_confidence": false
+ },
+ "2076865206_53918c820c.jpg": {
+  "caption": "A man standing on the edge of a river fishing.",
+  "model": "Florence-2",
+  "confidence": 0.733,
+  "low_confidence": false
+ },
+ "2885387575_9127ea10f1.jpg": {
+  "caption": "a dog playing with a blue ball in the grass.",
+  "model": "GIT",
+  "confidence": 0.757,
+  "low_confidence": false
+ },
+ "2646615552_3aeeb2473b.jpg": {
+  "caption": "A small child in a pool with a woman in the background.",
+  "model": "Florence-2",
+  "confidence": 0.478,
+  "low_confidence": false
+ },
+ "2358561039_e215a8d6cd.jpg": {
+  "caption": "a man riding a bike with three dogs in the snow.",
+  "model": "GIT",
+  "confidence": 0.598,
+  "low_confidence": false
+ },
+ "3576259024_9c05b163aa.jpg": {
+  "caption": "a person riding a dirt bike in the air.",
+  "model": "GIT",
+  "confidence": 0.789,
+  "low_confidence": false
+ },
+ "482088914_e6ea4501e9.jpg": {
+  "caption": "a man in a kayak paddling through rapids.",
+  "model": "GIT",
+  "confidence": 0.802,
+  "low_confidence": false
+ },
+ "3157039116_d82da4e66b.jpg": {
+  "caption": "A little boy standing in front of a snowy mountain.",
+  "model": "Florence-2",
+  "confidence": 0.584,
+  "low_confidence": false
+ },
+ "2531837969_6f28637811.jpg": {
+  "caption": "a man standing on a cliff overlooking the ocean.",
+  "model": "GIT",
+  "confidence": 0.881,
+  "low_confidence": false
+ },
+ "3493255026_5fdaa52cbe.jpg": {
+  "caption": "a black and white dog is playing with a white and brown dog",
+  "model": "CNN+LSTM",
+  "confidence": 0.487,
+  "low_confidence": false
+ },
+ "3480052428_c034b98a08.jpg": {
+  "caption": "a group of people standing in front of a tent",
+  "model": "BLIP",
+  "confidence": 0.943,
+  "low_confidence": false
+ },
+ "2860400846_2c1026a573.jpg": {
+  "caption": "a dog running in the grass",
+  "model": "BLIP",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "3724487641_d2096f10e5.jpg": {
+  "caption": "two young boys in bathing trunks running down a street",
+  "model": "BLIP",
+  "confidence": 0.613,
+  "low_confidence": false
+ },
+ "3425573919_409d9e15b2.jpg": {
+  "caption": "a group of people sitting on a park bench",
+  "model": "BLIP",
+  "confidence": 0.759,
+  "low_confidence": false
+ },
+ "3258396041_69717247f7.jpg": {
+  "caption": "A man is being interviewed by a reporter.",
+  "model": "Florence-2",
+  "confidence": 0.281,
+  "low_confidence": true
+ },
+ "2662816021_ac474e0fde.jpg": {
+  "caption": "A dog in the water with a stick in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.849,
+  "low_confidence": false
+ },
+ "2234910971_80e0325918.jpg": {
+  "caption": "A woman and a child walking across a desert.",
+  "model": "Florence-2",
+  "confidence": 0.655,
+  "low_confidence": false
+ },
+ "3296150666_aae2f64348.jpg": {
+  "caption": "A vehicle driving through a muddy road.",
+  "model": "Florence-2",
+  "confidence": 0.651,
+  "low_confidence": false
+ },
+ "326585030_e1dcca2562.jpg": {
+  "caption": "A person in a small boat in the water.",
+  "model": "Florence-2",
+  "confidence": 0.564,
+  "low_confidence": false
+ },
+ "3610836023_3a972b10b0.jpg": {
+  "caption": "A man sitting on a rock looking at a waterfall.",
+  "model": "Florence-2",
+  "confidence": 0.517,
+  "low_confidence": false
+ },
+ "2377460540_8cfb62463a.jpg": {
+  "caption": "A grey dog running through a wooded area.",
+  "model": "Florence-2",
+  "confidence": 0.708,
+  "low_confidence": false
+ },
+ "3351418768_596ef7fd6f.jpg": {
+  "caption": "A woman standing with three children in front of a rocky area.",
+  "model": "Florence-2",
+  "confidence": 0.606,
+  "low_confidence": false
+ },
+ "2959581023_54402c8d88.jpg": {
+  "caption": "A person jumping into a pool of water.",
+  "model": "Florence-2",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "3537920947_6c5a956f47.jpg": {
+  "caption": "A man riding a skateboard down a wooden bench.",
+  "model": "Florence-2",
+  "confidence": 0.712,
+  "low_confidence": false
+ },
+ "2291485126_b8d41a63f4.jpg": {
+  "caption": "A man flying through the air while riding skis.",
+  "model": "Florence-2",
+  "confidence": 0.508,
+  "low_confidence": false
+ },
+ "3453019315_cfd5c10dae.jpg": {
+  "caption": "a person on a dirt bike in the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.589,
+  "low_confidence": false
+ },
+ "459814265_d48ba48978.jpg": {
+  "caption": "a black and white dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.628,
+  "low_confidence": false
+ },
+ "2561319255_ce5ede291e.jpg": {
+  "caption": "A young girl jumping in the air while holding a guitar.",
+  "model": "Florence-2",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "3440104178_6871a24e13.jpg": {
+  "caption": "A small dog running with a toy in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.558,
+  "low_confidence": false
+ },
+ "526661994_21838fc72c.jpg": {
+  "caption": "a dog running in the grass",
+  "model": "BLIP",
+  "confidence": 0.773,
+  "low_confidence": false
+ },
+ "1405221276_21634dcd58.jpg": {
+  "caption": "two dogs playing in the water",
+  "model": "BLIP",
+  "confidence": 0.717,
+  "low_confidence": false
+ },
+ "3537218226_478d2e4f26.jpg": {
+  "caption": "a man climbing a rock face",
+  "model": "CNN+LSTM",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "3482668767_66004ce736.jpg": {
+  "caption": "A group of children holding up pictures in a room.",
+  "model": "Florence-2",
+  "confidence": 0.442,
+  "low_confidence": true
+ },
+ "2830880811_d7f66dd2cf.jpg": {
+  "caption": "A dog is running with a tennis ball in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.725,
+  "low_confidence": false
+ },
+ "3704698586_a42c25d0c1.jpg": {
+  "caption": "Three cyclists racing down a road in front of orange cones.",
+  "model": "Florence-2",
+  "confidence": 0.428,
+  "low_confidence": true
+ },
+ "2597958208_e03aa149c9.jpg": {
+  "caption": "Two small children are playing a game of frisbee.",
+  "model": "Florence-2",
+  "confidence": 0.581,
+  "low_confidence": false
+ },
+ "138705546_be7a6845dd.jpg": {
+  "caption": "Two girls are sitting on rocks looking at the water.",
+  "model": "Florence-2",
+  "confidence": 0.681,
+  "low_confidence": false
+ },
+ "1517721825_10176d0683.jpg": {
+  "caption": "Three dogs playing in the water at the beach.",
+  "model": "Florence-2",
+  "confidence": 0.61,
+  "low_confidence": false
+ },
+ "3267644370_f2728d6c7a.jpg": {
+  "caption": "a person skiing down a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.715,
+  "low_confidence": false
+ },
+ "2738077433_10e6264b6f.jpg": {
+  "caption": "a brown dog leaping in the air on a rock.",
+  "model": "GIT",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "3534046564_4f8546e364.jpg": {
+  "caption": "two dogs run through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "3587596696_9c5964c94d.jpg": {
+  "caption": "A group of people holding a white frisbee with red and blue leaves on it.",
+  "model": "Florence-2",
+  "confidence": 0.595,
+  "low_confidence": false
+ },
+ "464506846_1734302b58.jpg": {
+  "caption": "a dog running across a lush green field.",
+  "model": "GIT",
+  "confidence": 0.754,
+  "low_confidence": false
+ },
+ "3706653103_e777a825e4.jpg": {
+  "caption": "a man riding a bike on a rocky beach.",
+  "model": "GIT",
+  "confidence": 0.774,
+  "low_confidence": false
+ },
+ "3331102049_bc65cf6198.jpg": {
+  "caption": "a large bird is flying through the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.83,
+  "low_confidence": false
+ },
+ "2858759108_6e697c5f3e.jpg": {
+  "caption": "A white dog wearing a number 8 jumps in the dirt.",
+  "model": "Florence-2",
+  "confidence": 0.496,
+  "low_confidence": false
+ },
+ "2596475173_58f11fc583.jpg": {
+  "caption": "two dogs playing with each other in the dirt.",
+  "model": "GIT",
+  "confidence": 0.619,
+  "low_confidence": false
+ },
+ "136644343_0e2b423829.jpg": {
+  "caption": "A young boy on a swing in a park.",
+  "model": "Florence-2",
+  "confidence": 0.662,
+  "low_confidence": false
+ },
+ "501699433_f8df386cf9.jpg": {
+  "caption": "A man and two children swimming in a pool.",
+  "model": "Florence-2",
+  "confidence": 0.543,
+  "low_confidence": false
+ },
+ "2272750492_91e8f67328.jpg": {
+  "caption": "a snowboarder in the air",
+  "model": "BLIP",
+  "confidence": 0.801,
+  "low_confidence": false
+ },
+ "2264316030_600e55748d.jpg": {
+  "caption": "a dog running through the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.747,
+  "low_confidence": false
+ },
+ "468141298_3154d717e1.jpg": {
+  "caption": "A city street lined with parked cars and people.",
+  "model": "Florence-2",
+  "confidence": 0.525,
+  "low_confidence": false
+ },
+ "3171188674_717eee0183.jpg": {
+  "caption": "a crowd of people walking down a city street.",
+  "model": "GIT",
+  "confidence": 0.843,
+  "low_confidence": false
+ },
+ "3103587323_7f093d5b90.jpg": {
+  "caption": "a young boy poses next to an alligator.",
+  "model": "GIT",
+  "confidence": 0.449,
+  "low_confidence": true
+ },
+ "1434607942_da5432c28c.jpg": {
+  "caption": "A man holding a small child on his shoulders.",
+  "model": "Florence-2",
+  "confidence": 0.547,
+  "low_confidence": false
+ },
+ "2752175795_c9def67895.jpg": {
+  "caption": "A couple of men sitting on a bench under a billboard.",
+  "model": "Florence-2",
+  "confidence": 0.422,
+  "low_confidence": true
+ },
+ "3736786640_70df13be2c.jpg": {
+  "caption": "two young men laying on a mat in a pool.",
+  "model": "GIT",
+  "confidence": 0.483,
+  "low_confidence": false
+ },
+ "2324979199_4193ef7537.jpg": {
+  "caption": "Two children hugging each other in a room.",
+  "model": "Florence-2",
+  "confidence": 0.598,
+  "low_confidence": false
+ },
+ "2162564553_96de62c7e6.jpg": {
+  "caption": "A man standing on a rocky shore next to a river.",
+  "model": "Florence-2",
+  "confidence": 0.62,
+  "low_confidence": false
+ },
+ "2394763838_99d1435b85.jpg": {
+  "caption": "a dog running with a stick in its mouth",
+  "model": "BLIP",
+  "confidence": 0.716,
+  "low_confidence": false
+ },
+ "3260768565_2b725be090.jpg": {
+  "caption": "A man standing in front of a tent at night.",
+  "model": "Florence-2",
+  "confidence": 0.628,
+  "low_confidence": false
+ },
+ "358114269_96fdb5f7c3.jpg": {
+  "caption": "a man wearing a yellow jacket riding a bike",
+  "model": "GIT",
+  "confidence": 0.641,
+  "low_confidence": false
+ },
+ "2971211296_2587c3924d.jpg": {
+  "caption": "A football player is running with the ball.",
+  "model": "Florence-2",
+  "confidence": 0.745,
+  "low_confidence": false
+ },
+ "2420546021_4a59790da6.jpg": {
+  "caption": "A young girl dressed in a colorful costume.",
+  "model": "Florence-2",
+  "confidence": 0.625,
+  "low_confidence": false
+ },
+ "3143991972_7193381aeb.jpg": {
+  "caption": "A woman sitting on the floor with a baby.",
+  "model": "Florence-2",
+  "confidence": 0.51,
+  "low_confidence": false
+ },
+ "416788726_5b4eb1466e.jpg": {
+  "caption": "a man standing on a stool holding a surfboard.",
+  "model": "GIT",
+  "confidence": 0.402,
+  "low_confidence": true
+ },
+ "3336808362_c17837afd8.jpg": {
+  "caption": "A crowd of people standing in front of a building.",
+  "model": "Florence-2",
+  "confidence": 0.473,
+  "low_confidence": false
+ },
+ "2092177624_13ab757e8b.jpg": {
+  "caption": "A young boy in a green dress jumping off of a cement wall.",
+  "model": "Florence-2",
+  "confidence": 0.267,
+  "low_confidence": true
+ },
+ "3576312396_799c873f3e.jpg": {
+  "caption": "a group of people riding jet skis in the ocean",
+  "model": "BLIP",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "2497420371_74788d7ba1.jpg": {
+  "caption": "A man putting a bag in front of a bike.",
+  "model": "Florence-2",
+  "confidence": 0.38,
+  "low_confidence": true
+ },
+ "3101378069_f8caa14c0a.jpg": {
+  "caption": "a woman in a boat",
+  "model": "BLIP",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "3293018193_e4e0c8db7c.jpg": {
+  "caption": "two musicians on the sidewalk playing guitar and a green wagon.",
+  "model": "GIT",
+  "confidence": 0.383,
+  "low_confidence": true
+ },
+ "2114126343_a0f74ff63b.jpg": {
+  "caption": "A group of women in swimming suits tied up to a rope.",
+  "model": "Florence-2",
+  "confidence": 0.389,
+  "low_confidence": true
+ },
+ "2816259113_461f8dedb0.jpg": {
+  "caption": "A man walking with his dog over a wooden obstacle course.",
+  "model": "Florence-2",
+  "confidence": 0.352,
+  "low_confidence": true
+ },
+ "2189181027_a445b13438.jpg": {
+  "caption": "a black dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.678,
+  "low_confidence": false
+ },
+ "3556598205_86c180769d.jpg": {
+  "caption": "a person riding a dirt bike on a dirt field.",
+  "model": "GIT",
+  "confidence": 0.773,
+  "low_confidence": false
+ },
+ "3216901052_269ace7b3c.jpg": {
+  "caption": "A young child is playing in the snow.",
+  "model": "Florence-2",
+  "confidence": 0.42,
+  "low_confidence": true
+ },
+ "3717531382_e1e05e22c5.jpg": {
+  "caption": "a man in a red jacket is fishing in a river.",
+  "model": "GIT",
+  "confidence": 0.561,
+  "low_confidence": false
+ },
+ "3662406028_29b9e46a6f.jpg": {
+  "caption": "A man in a suit and top hat standing next to another man.",
+  "model": "Florence-2",
+  "confidence": 0.579,
+  "low_confidence": false
+ },
+ "368954110_821ccf005c.jpg": {
+  "caption": "Three young girls sitting on the grass in a park.",
+  "model": "Florence-2",
+  "confidence": 0.723,
+  "low_confidence": false
+ },
+ "3559429170_3183c404b9.jpg": {
+  "caption": "A man riding a bike in the air over a hill.",
+  "model": "Florence-2",
+  "confidence": 0.708,
+  "low_confidence": false
+ },
+ "3077166963_fe172c709d.jpg": {
+  "caption": "A woman taking a picture of a river with a camera.",
+  "model": "Florence-2",
+  "confidence": 0.572,
+  "low_confidence": false
+ },
+ "3248352729_ab264b2222.jpg": {
+  "caption": "a snowboarder doing a trick in the air",
+  "model": "BLIP",
+  "confidence": 0.743,
+  "low_confidence": false
+ },
+ "1285874746_486731a954.jpg": {
+  "caption": "A woman in a blue dress is holding an orange.",
+  "model": "Florence-2",
+  "confidence": 0.522,
+  "low_confidence": false
+ },
+ "241347580_a1e20321d3.jpg": {
+  "caption": "Two young girls sitting next to each other at a game.",
+  "model": "Florence-2",
+  "confidence": 0.332,
+  "low_confidence": true
+ },
+ "136552115_6dc3e7231c.jpg": {
+  "caption": "A man riding a bike in the air over a hill.",
+  "model": "Florence-2",
+  "confidence": 0.587,
+  "low_confidence": false
+ },
+ "3726025663_e7d35d23f6.jpg": {
+  "caption": "A group of men riding bikes down a road.",
+  "model": "Florence-2",
+  "confidence": 0.757,
+  "low_confidence": false
+ },
+ "2267923837_ae88678497.jpg": {
+  "caption": "A group of young children standing next to each other.",
+  "model": "Florence-2",
+  "confidence": 0.764,
+  "low_confidence": false
+ },
+ "2467853482_17009933e8.jpg": {
+  "caption": "A young boy is blowing bubbles with an orange device.",
+  "model": "Florence-2",
+  "confidence": 0.499,
+  "low_confidence": false
+ },
+ "2374652725_32f90fa15c.jpg": {
+  "caption": "two dogs are playing in the snow together.",
+  "model": "GIT",
+  "confidence": 0.934,
+  "low_confidence": false
+ },
+ "2058472558_7dd5014abd.jpg": {
+  "caption": "a little girl is running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.676,
+  "low_confidence": false
+ },
+ "469029994_349e138606.jpg": {
+  "caption": "a man standing on top of a mountain with a backpack.",
+  "model": "GIT",
+  "confidence": 0.737,
+  "low_confidence": false
+ },
+ "3083016677_5782bc337c.jpg": {
+  "caption": "A group of people riding on the back of motorcycles.",
+  "model": "Florence-2",
+  "confidence": 0.628,
+  "low_confidence": false
+ },
+ "3425918361_3b890d9575.jpg": {
+  "caption": "A young boy riding a bike down a sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.824,
+  "low_confidence": false
+ },
+ "3431121650_056db85987.jpg": {
+  "caption": "a couple of dogs playing in the water.",
+  "model": "GIT",
+  "confidence": 0.733,
+  "low_confidence": false
+ },
+ "3263141261_db3a4798b5.jpg": {
+  "caption": "A woman and a little boy are playing outside.",
+  "model": "Florence-2",
+  "confidence": 0.4,
+  "low_confidence": true
+ },
+ "2573141440_28a762d537.jpg": {
+  "caption": "a baby in a swing",
+  "model": "BLIP",
+  "confidence": 0.654,
+  "low_confidence": false
+ },
+ "974924582_10bed89b8d.jpg": {
+  "caption": "a woman and child play in the mud on the lawn.",
+  "model": "GIT",
+  "confidence": 0.4,
+  "low_confidence": true
+ },
+ "2077079696_03380d218b.jpg": {
+  "caption": "A man hiking up the side of a mountain.",
+  "model": "Florence-2",
+  "confidence": 0.305,
+  "low_confidence": true
+ },
+ "3416091866_a96003d652.jpg": {
+  "caption": "A man standing at a table with a red car hanging from the ceiling.",
+  "model": "Florence-2",
+  "confidence": 0.351,
+  "low_confidence": true
+ },
+ "2543247940_083f1b7969.jpg": {
+  "caption": "a white dog with a stick in its mouth",
+  "model": "BLIP",
+  "confidence": 0.581,
+  "low_confidence": false
+ },
+ "3286406057_a1668655af.jpg": {
+  "caption": "Two girls are sitting on the ground looking at something.",
+  "model": "Florence-2",
+  "confidence": 0.576,
+  "low_confidence": false
+ },
+ "3541962817_78bcd3835b.jpg": {
+  "caption": "a person riding a horse jumping over a wooden fence.",
+  "model": "GIT",
+  "confidence": 0.851,
+  "low_confidence": false
+ },
+ "2635905544_dbc65d0622.jpg": {
+  "caption": "two dogs playing with a soccer ball.",
+  "model": "GIT",
+  "confidence": 0.84,
+  "low_confidence": false
+ },
+ "172092464_d9eb4f4f2f.jpg": {
+  "caption": "a man is water skiing on a lake.",
+  "model": "GIT",
+  "confidence": 0.631,
+  "low_confidence": false
+ },
+ "3353328134_dd9ed0edab.jpg": {
+  "caption": "A person on skis in the air between two trees.",
+  "model": "Florence-2",
+  "confidence": 0.459,
+  "low_confidence": true
+ },
+ "1355450069_c0675b0706.jpg": {
+  "caption": "a man is rock climbing",
+  "model": "CNN+LSTM",
+  "confidence": 0.758,
+  "low_confidence": false
+ },
+ "1118557877_736f339752.jpg": {
+  "caption": "a young boy playing in the water",
+  "model": "BLIP",
+  "confidence": 0.798,
+  "low_confidence": false
+ },
+ "2423550887_ffc9bbcf71.jpg": {
+  "caption": "a man standing in front of a white lighthouse",
+  "model": "BLIP",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "2750867389_4b815f793a.jpg": {
+  "caption": "A man driving a truck with a little boy.",
+  "model": "Florence-2",
+  "confidence": 0.282,
+  "low_confidence": true
+ },
+ "3662871327_b128d25f04.jpg": {
+  "caption": "Two men and a woman posing for a picture.",
+  "model": "Florence-2",
+  "confidence": 0.389,
+  "low_confidence": true
+ },
+ "3091594712_2166604334.jpg": {
+  "caption": "A young girl looking at herself in a mirror.",
+  "model": "Florence-2",
+  "confidence": 0.488,
+  "low_confidence": false
+ },
+ "2603792708_18a97bac97.jpg": {
+  "caption": "a group of people walking on the beach at sunset.",
+  "model": "GIT",
+  "confidence": 0.625,
+  "low_confidence": false
+ },
+ "2714878018_1593c38d69.jpg": {
+  "caption": "A young boy is jumping in the air.",
+  "model": "Florence-2",
+  "confidence": 0.768,
+  "low_confidence": false
+ },
+ "2955099064_1815b00825.jpg": {
+  "caption": "Four men with rugby ball in air and red shirts.",
+  "model": "Florence-2",
+  "confidence": 0.59,
+  "low_confidence": false
+ },
+ "3690189273_927d42ff43.jpg": {
+  "caption": "A woman in an orange top and black bikini running.",
+  "model": "Florence-2",
+  "confidence": 0.424,
+  "low_confidence": true
+ },
+ "2115620856_4fa5025ac6.jpg": {
+  "caption": "A man riding a bike down a street next to a mountain.",
+  "model": "Florence-2",
+  "confidence": 0.279,
+  "low_confidence": true
+ },
+ "477254932_56b48d775d.jpg": {
+  "caption": "a group of children are playing in a swimming pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.791,
+  "low_confidence": false
+ },
+ "979201222_75b6456d34.jpg": {
+  "caption": "Two girls walk down the sidewalk in front of a casino.",
+  "model": "Florence-2",
+  "confidence": 0.466,
+  "low_confidence": true
+ },
+ "3081363964_d404eccae8.jpg": {
+  "caption": "A brown dog laying on the ground with its mouth open.",
+  "model": "Florence-2",
+  "confidence": 0.691,
+  "low_confidence": false
+ },
+ "3383037991_8f07784b81.jpg": {
+  "caption": "A large brown dog laying on top of a bed covered in paper.",
+  "model": "Florence-2",
+  "confidence": 0.68,
+  "low_confidence": false
+ },
+ "3162095736_cc41dd41ff.jpg": {
+  "caption": "A group of people sitting and standing in a river.",
+  "model": "Florence-2",
+  "confidence": 0.602,
+  "low_confidence": false
+ },
+ "2593406865_ab98490c1f.jpg": {
+  "caption": "a young man doing a trick on a skateboard",
+  "model": "CNN+LSTM",
+  "confidence": 0.746,
+  "low_confidence": false
+ },
+ "272940778_a184dbea42.jpg": {
+  "caption": "A black dog and a brown dog are running.",
+  "model": "Florence-2",
+  "confidence": 0.518,
+  "low_confidence": false
+ },
+ "3297323827_f582356478.jpg": {
+  "caption": "A man riding a snowboard down a snow covered slope.",
+  "model": "Florence-2",
+  "confidence": 0.741,
+  "low_confidence": false
+ },
+ "2097407245_c798e0dcaf.jpg": {
+  "caption": "a man standing in front of a mountain",
+  "model": "BLIP",
+  "confidence": 0.525,
+  "low_confidence": false
+ },
+ "2660480624_45f88b3022.jpg": {
+  "caption": "a woman standing next to a car with a red bull painted on it",
+  "model": "BLIP",
+  "confidence": 0.592,
+  "low_confidence": false
+ },
+ "2192475933_d779bf42eb.jpg": {
+  "caption": "a boy in a wet suit standing on a beach.",
+  "model": "GIT",
+  "confidence": 0.515,
+  "low_confidence": false
+ },
+ "2355093195_87fb7f82cb.jpg": {
+  "caption": "Two people are in a waterfall with helmets on.",
+  "model": "Florence-2",
+  "confidence": 0.273,
+  "low_confidence": true
+ },
+ "3616771728_2c16bf8d85.jpg": {
+  "caption": "two jockeys riding horses on a race track.",
+  "model": "GIT",
+  "confidence": 0.924,
+  "low_confidence": false
+ },
+ "2951092164_4940b9a517.jpg": {
+  "caption": "A boy and a girl are playing outside.",
+  "model": "Florence-2",
+  "confidence": 0.596,
+  "low_confidence": false
+ },
+ "3091921457_83eee69591.jpg": {
+  "caption": "A group of children are looking out of a window.",
+  "model": "Florence-2",
+  "confidence": 0.604,
+  "low_confidence": false
+ },
+ "512306469_1392697d32.jpg": {
+  "caption": "A young boy is wearing a paper hat with a face paint on.",
+  "model": "Florence-2",
+  "confidence": 0.647,
+  "low_confidence": false
+ },
+ "2529205842_bdcb49d65b.jpg": {
+  "caption": "Two young men playing a game of basketball on a court.",
+  "model": "Florence-2",
+  "confidence": 0.311,
+  "low_confidence": true
+ },
+ "3451345621_fe470d4cf8.jpg": {
+  "caption": "A man holding a sign that says \"Don't Tax Me Bro\".",
+  "model": "Florence-2",
+  "confidence": 0.527,
+  "low_confidence": false
+ },
+ "3204922011_185e48949a.jpg": {
+  "caption": "a surfer riding a large wave in the ocean.",
+  "model": "GIT",
+  "confidence": 0.592,
+  "low_confidence": false
+ },
+ "766099402_cdda6964f0.jpg": {
+  "caption": "A woman in an orange dress riding a ride at a carnival.",
+  "model": "Florence-2",
+  "confidence": 0.519,
+  "low_confidence": false
+ },
+ "3292277400_f95cdd13d1.jpg": {
+  "caption": "Two dogs are playing in a field of green grass.",
+  "model": "Florence-2",
+  "confidence": 0.576,
+  "low_confidence": false
+ },
+ "3637013_c675de7705.jpg": {
+  "caption": "a couple walking across a bridge over a river.",
+  "model": "GIT",
+  "confidence": 0.359,
+  "low_confidence": true
+ },
+ "2187720319_112d00f07d.jpg": {
+  "caption": "a black and white dog jumping over a pile of hay.",
+  "model": "GIT",
+  "confidence": 0.689,
+  "low_confidence": false
+ },
+ "1107471216_4336c9b328.jpg": {
+  "caption": "A little girl holding a walkie talkie in her hand.",
+  "model": "Florence-2",
+  "confidence": 0.46,
+  "low_confidence": true
+ },
+ "566384456_97da3c7bd6.jpg": {
+  "caption": "A man holding a fish while a child watches.",
+  "model": "Florence-2",
+  "confidence": 0.545,
+  "low_confidence": false
+ },
+ "3319338707_892ae2a660.jpg": {
+  "caption": "People sitting in chairs outside with a mountain in the background.",
+  "model": "Florence-2",
+  "confidence": 0.517,
+  "low_confidence": false
+ },
+ "3349258288_5300c40430.jpg": {
+  "caption": "a man on a skateboard doing a trick on a ramp",
+  "model": "ViT-GPT2",
+  "confidence": 0.813,
+  "low_confidence": false
+ },
+ "3430287726_94a1825bbf.jpg": {
+  "caption": "a person on a snowmobile in the snow.",
+  "model": "GIT",
+  "confidence": 0.732,
+  "low_confidence": false
+ },
+ "3346614841_698f9aa486.jpg": {
+  "caption": "a young boy with dark hair and sunglasses.",
+  "model": "GIT",
+  "confidence": 0.552,
+  "low_confidence": false
+ },
+ "3091382602_60b9b53ed1.jpg": {
+  "caption": "Two men giving the peace sign while hugging.",
+  "model": "Florence-2",
+  "confidence": 0.401,
+  "low_confidence": true
+ },
+ "3196100539_102fe877b3.jpg": {
+  "caption": "A wrestler in a wrestling match with an umpire watching.",
+  "model": "Florence-2",
+  "confidence": 0.33,
+  "low_confidence": true
+ },
+ "2735558076_0d7bbc18fc.jpg": {
+  "caption": "a group of people sitting on the street",
+  "model": "CNN+LSTM",
+  "confidence": 0.617,
+  "low_confidence": false
+ },
+ "2493974889_50ae29f1e1.jpg": {
+  "caption": "Two young children walk down a path through a forest.",
+  "model": "Florence-2",
+  "confidence": 0.563,
+  "low_confidence": false
+ },
+ "1798209205_77dbf525b0.jpg": {
+  "caption": "a woman sitting at a table in a restaurant.",
+  "model": "GIT",
+  "confidence": 0.572,
+  "low_confidence": false
+ },
+ "3055716848_b253324afc.jpg": {
+  "caption": "a man riding a skateboard up the side of a ramp.",
+  "model": "GIT",
+  "confidence": 0.653,
+  "low_confidence": false
+ },
+ "3139393607_f0a54ca46d.jpg": {
+  "caption": "A man riding a snowboard on top of a green ramp.",
+  "model": "Florence-2",
+  "confidence": 0.676,
+  "low_confidence": false
+ },
+ "1434005938_ad75c8598c.jpg": {
+  "caption": "A man with a backpack looking at a valley.",
+  "model": "Florence-2",
+  "confidence": 0.489,
+  "low_confidence": false
+ },
+ "2683985894_167d267dcb.jpg": {
+  "caption": "A woman dressed as a clown in a park.",
+  "model": "Florence-2",
+  "confidence": 0.233,
+  "low_confidence": true
+ },
+ "3430100177_5864bf1e73.jpg": {
+  "caption": "Two women squatting on the side of the road with trash on the ground.",
+  "model": "Florence-2",
+  "confidence": 0.185,
+  "low_confidence": true
+ },
+ "3441399292_60c83bd5db.jpg": {
+  "caption": "A brown dog jumping over a red ramp.",
+  "model": "Florence-2",
+  "confidence": 0.648,
+  "low_confidence": false
+ },
+ "3591462960_86045906bd.jpg": {
+  "caption": "a man is riding a bull at a rodeo",
+  "model": "CNN+LSTM",
+  "confidence": 0.748,
+  "low_confidence": false
+ },
+ "3038045802_93f2cd5fbc.jpg": {
+  "caption": "a man flying through the air while riding a snowboard.",
+  "model": "GIT",
+  "confidence": 0.701,
+  "low_confidence": false
+ },
+ "3677514746_26f5588150.jpg": {
+  "caption": "two men in karate uniforms are performing martial arts.",
+  "model": "Florence-2",
+  "confidence": 0.596,
+  "low_confidence": false
+ },
+ "267836606_bbea2267c8.jpg": {
+  "caption": "a black dog running through a field",
+  "model": "ViT-GPT2",
+  "confidence": 0.829,
+  "low_confidence": false
+ },
+ "3236677456_75821e3583.jpg": {
+  "caption": "a brown and black dog jumping in the air.",
+  "model": "GIT",
+  "confidence": 0.687,
+  "low_confidence": false
+ },
+ "282960970_574aa1ba49.jpg": {
+  "caption": "A young girl riding on the back of a horse.",
+  "model": "Florence-2",
+  "confidence": 0.514,
+  "low_confidence": false
+ },
+ "2934121315_4969eeda1b.jpg": {
+  "caption": "a dog running in the water.",
+  "model": "GIT",
+  "confidence": 0.873,
+  "low_confidence": false
+ },
+ "485054073_fef8b80b4b.jpg": {
+  "caption": "A white dog holding a frisbee in it's mouth.",
+  "model": "Florence-2",
+  "confidence": 0.754,
+  "low_confidence": false
+ },
+ "496555371_3e1ee0d97d.jpg": {
+  "caption": "two dogs running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.732,
+  "low_confidence": false
+ },
+ "3632258003_6a0a69bf3a.jpg": {
+  "caption": "Men are shoveling a pile of white flour.",
+  "model": "Florence-2",
+  "confidence": 0.357,
+  "low_confidence": true
+ },
+ "2768248810_06d543c080.jpg": {
+  "caption": "A man on a surfboard in the air.",
+  "model": "Florence-2",
+  "confidence": 0.669,
+  "low_confidence": false
+ },
+ "3375920709_ef7370fa09.jpg": {
+  "caption": "a black and white dog is running through the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.715,
+  "low_confidence": false
+ },
+ "3276448136_0d9f5069c5.jpg": {
+  "caption": "people walking on the street with pink ears.",
+  "model": "GIT",
+  "confidence": 0.436,
+  "low_confidence": true
+ },
+ "3650986674_3e101c606b.jpg": {
+  "caption": "a black dog and a brown dog are running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.677,
+  "low_confidence": false
+ },
+ "199463720_329a802206.jpg": {
+  "caption": "a man and a woman riding a bike down a road.",
+  "model": "GIT",
+  "confidence": 0.723,
+  "low_confidence": false
+ },
+ "2853407781_c9fea8eef4.jpg": {
+  "caption": "a man sitting on a sidewalk drinking a cup of coffee.",
+  "model": "GIT",
+  "confidence": 0.636,
+  "low_confidence": false
+ },
+ "2542415282_9240e1b5fc.jpg": {
+  "caption": "Two young girls sitting on the ground playing with sand castle.",
+  "model": "Florence-2",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "3364026240_645d533fda.jpg": {
+  "caption": "a man riding skis down a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.834,
+  "low_confidence": false
+ },
+ "3408130183_f038bdaa4f.jpg": {
+  "caption": "a dog running in the grass",
+  "model": "BLIP",
+  "confidence": 0.669,
+  "low_confidence": false
+ },
+ "3241965735_8742782a70.jpg": {
+  "caption": "a snowboarder in mid - air",
+  "model": "BLIP",
+  "confidence": 0.528,
+  "low_confidence": false
+ },
+ "241347460_81d5d62bf6.jpg": {
+  "caption": "a football player catching a ball on a field.",
+  "model": "GIT",
+  "confidence": 0.563,
+  "low_confidence": false
+ },
+ "1319634306_816f21677f.jpg": {
+  "caption": "a large brown dog sitting on top of a lush green field.",
+  "model": "GIT",
+  "confidence": 0.707,
+  "low_confidence": false
+ },
+ "2529116152_4331dabf50.jpg": {
+  "caption": "a man doing a trick on a skateboard",
+  "model": "BLIP",
+  "confidence": 0.58,
+  "low_confidence": false
+ },
+ "3155365418_43df5486f9.jpg": {
+  "caption": "a person on a snowboard in the air.",
+  "model": "GIT",
+  "confidence": 0.774,
+  "low_confidence": false
+ },
+ "2066241589_b80e9f676c.jpg": {
+  "caption": "a brown dog holding a stick in its mouth.",
+  "model": "GIT",
+  "confidence": 0.601,
+  "low_confidence": false
+ },
+ "2872806249_00bea3c4e7.jpg": {
+  "caption": "a man in red overalls standing on a sidewalk.",
+  "model": "GIT",
+  "confidence": 0.699,
+  "low_confidence": false
+ },
+ "3219065971_702c4e8c34.jpg": {
+  "caption": "a young boy sitting on a couch playing cards.",
+  "model": "GIT",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "2208055895_37cd8e1edf.jpg": {
+  "caption": "A man is sitting in a igloo made of snow.",
+  "model": "Florence-2",
+  "confidence": 0.478,
+  "low_confidence": false
+ },
+ "3564436847_57825db87d.jpg": {
+  "caption": "a young man riding a skateboard down a street.",
+  "model": "GIT",
+  "confidence": 0.929,
+  "low_confidence": false
+ },
+ "2890057168_c712f932e0.jpg": {
+  "caption": "A woman and two children walking down a busy street.",
+  "model": "Florence-2",
+  "confidence": 0.559,
+  "low_confidence": false
+ },
+ "419116771_642800891d.jpg": {
+  "caption": "a group of dogs running in the street.",
+  "model": "GIT",
+  "confidence": 0.726,
+  "low_confidence": false
+ },
+ "2045928594_92510c1c2a.jpg": {
+  "caption": "A woman standing next to a bag on a sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.535,
+  "low_confidence": false
+ },
+ "2102724238_3cf921d7bb.jpg": {
+  "caption": "a group of people sitting on a subway train",
+  "model": "BLIP",
+  "confidence": 0.33,
+  "low_confidence": true
+ },
+ "2994179598_a45c2732b5.jpg": {
+  "caption": "A man wearing an orange Miami basketball jersey.",
+  "model": "Florence-2",
+  "confidence": 0.498,
+  "low_confidence": false
+ },
+ "1124448967_2221af8dc5.jpg": {
+  "caption": "a man sleeping on a chair in front of a building",
+  "model": "BLIP",
+  "confidence": 0.444,
+  "low_confidence": true
+ },
+ "1311132744_5ffd03f831.jpg": {
+  "caption": "A black and brown dog running through a field.",
+  "model": "Florence-2",
+  "confidence": 0.778,
+  "low_confidence": false
+ },
+ "281419391_522557ce27.jpg": {
+  "caption": "A red bull race car with smoke coming out of it.",
+  "model": "Florence-2",
+  "confidence": 0.491,
+  "low_confidence": false
+ },
+ "1925434818_2949a8f6d8.jpg": {
+  "caption": "two children are playing in a ball pit",
+  "model": "CNN+LSTM",
+  "confidence": 0.777,
+  "low_confidence": false
+ },
+ "2409312675_7755a7b816.jpg": {
+  "caption": "A man driving a monster truck over a muddy hillside.",
+  "model": "Florence-2",
+  "confidence": 0.454,
+  "low_confidence": true
+ },
+ "3252588185_3210fe94be.jpg": {
+  "caption": "A woman standing in front of a river with birds in the background.",
+  "model": "Florence-2",
+  "confidence": 0.547,
+  "low_confidence": false
+ },
+ "3025546819_ce031d2fc3.jpg": {
+  "caption": "a black and white dog is running through a field",
+  "model": "CNN+LSTM",
+  "confidence": 0.858,
+  "low_confidence": false
+ },
+ "2445654384_4ee3e486e1.jpg": {
+  "caption": "a little girl in a blue shirt is sliding down a slide",
+  "model": "CNN+LSTM",
+  "confidence": 0.378,
+  "low_confidence": true
+ },
+ "436015762_8d0bae90c3.jpg": {
+  "caption": "A man standing in front of a building with a rocket on top of it.",
+  "model": "Florence-2",
+  "confidence": 0.483,
+  "low_confidence": false
+ },
+ "2420696992_22e0dd467d.jpg": {
+  "caption": "a young boy riding a toy car",
+  "model": "BLIP",
+  "confidence": 0.736,
+  "low_confidence": false
+ },
+ "3183195653_11b66acb34.jpg": {
+  "caption": "A woman wearing a red scarf and a black jacket.",
+  "model": "Florence-2",
+  "confidence": 0.444,
+  "low_confidence": true
+ },
+ "1322323208_c7ecb742c6.jpg": {
+  "caption": "two children playing on the beach at sunset",
+  "model": "BLIP",
+  "confidence": 0.627,
+  "low_confidence": false
+ },
+ "3025495499_b15797b452.jpg": {
+  "caption": "a woman swinging a tennis racquet at a ball.",
+  "model": "GIT",
+  "confidence": 0.862,
+  "low_confidence": false
+ },
+ "3256272547_5ae6c66293.jpg": {
+  "caption": "A man is standing in front of a fire and surrounded by people.",
+  "model": "Florence-2",
+  "confidence": 0.666,
+  "low_confidence": false
+ },
+ "3159641529_c2c74f3eaf.jpg": {
+  "caption": "a small white dog running in a field",
+  "model": "BLIP",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "3346289227_198fced308.jpg": {
+  "caption": "a man riding a skateboard down a set of stairs.",
+  "model": "GIT",
+  "confidence": 0.789,
+  "low_confidence": false
+ },
+ "166654939_80ea4ddbcc.jpg": {
+  "caption": "A group of race cars driving down a race track.",
+  "model": "Florence-2",
+  "confidence": 0.522,
+  "low_confidence": false
+ },
+ "2944193661_7b255af9cc.jpg": {
+  "caption": "A man sleeping on a bench in a train station.",
+  "model": "Florence-2",
+  "confidence": 0.678,
+  "low_confidence": false
+ },
+ "2873431806_86a56cdae8.jpg": {
+  "caption": "A little girl in pink rain boots standing on a sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.686,
+  "low_confidence": false
+ },
+ "2974501005_346f74e5d8.jpg": {
+  "caption": "a boy is doing a trick on a skateboard.",
+  "model": "GIT",
+  "confidence": 0.823,
+  "low_confidence": false
+ },
+ "2354792215_eef2bdc753.jpg": {
+  "caption": "a group of young boys playing a game of soccer.",
+  "model": "GIT",
+  "confidence": 0.878,
+  "low_confidence": false
+ },
+ "3272071680_648a99f7d2.jpg": {
+  "caption": "A man with a mustache talking to two women.",
+  "model": "Florence-2",
+  "confidence": 0.367,
+  "low_confidence": true
+ },
+ "2477623312_58e8e8c8af.jpg": {
+  "caption": "A little girl in a hoodie jumping in the air.",
+  "model": "Florence-2",
+  "confidence": 0.493,
+  "low_confidence": false
+ },
+ "3144705706_391d7b77c7.jpg": {
+  "caption": "A woman and a child playing in the snow.",
+  "model": "Florence-2",
+  "confidence": 0.653,
+  "low_confidence": false
+ },
+ "3425069551_aba046a1b6.jpg": {
+  "caption": "a male tennis player is holding a tennis racket",
+  "model": "ViT-GPT2",
+  "confidence": 0.849,
+  "low_confidence": false
+ },
+ "2565237642_bdd46d7cef.jpg": {
+  "caption": "a brown and white dog playing in the grass.",
+  "model": "GIT",
+  "confidence": 0.538,
+  "low_confidence": false
+ },
+ "2549452277_873cb80d3e.jpg": {
+  "caption": "a man wearing a helmet riding a bike",
+  "model": "ViT-GPT2",
+  "confidence": 0.646,
+  "low_confidence": false
+ },
+ "3515358125_9e1d796244.jpg": {
+  "caption": "A german shepherd dog running to catch a tennis ball.",
+  "model": "Florence-2",
+  "confidence": 0.611,
+  "low_confidence": false
+ },
+ "3359551687_68f2f0212a.jpg": {
+  "caption": "A woman doing a handstand in front of a crowd.",
+  "model": "Florence-2",
+  "confidence": 0.532,
+  "low_confidence": false
+ },
+ "2222498879_9e82a100ab.jpg": {
+  "caption": "A black and brown dog running through a field.",
+  "model": "Florence-2",
+  "confidence": 0.72,
+  "low_confidence": false
+ },
+ "3402638444_dab914a3de.jpg": {
+  "caption": "A group of people posing on a subway train.",
+  "model": "Florence-2",
+  "confidence": 0.784,
+  "low_confidence": false
+ },
+ "322103537_184367bf88.jpg": {
+  "caption": "a little girl in a pink bikini jumping from a sand dune.",
+  "model": "GIT",
+  "confidence": 0.635,
+  "low_confidence": false
+ },
+ "399212516_d68046b277.jpg": {
+  "caption": "a group of children holding american flags",
+  "model": "BLIP",
+  "confidence": 0.54,
+  "low_confidence": false
+ },
+ "3185787277_b412d7f5b7.jpg": {
+  "caption": "a group of men sitting on a couch in a living room.",
+  "model": "GIT",
+  "confidence": 0.792,
+  "low_confidence": false
+ },
+ "3046431231_dc48851062.jpg": {
+  "caption": "A group of women dressed up in costumes.",
+  "model": "Florence-2",
+  "confidence": 0.518,
+  "low_confidence": false
+ },
+ "3262475923_f1f77fcd9f.jpg": {
+  "caption": "a couple of men playing a game of frisbee.",
+  "model": "GIT",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "2978394277_4572967b97.jpg": {
+  "caption": "A boy jumping over a stack of hay.",
+  "model": "Florence-2",
+  "confidence": 0.444,
+  "low_confidence": true
+ },
+ "1443807993_aebfb2784a.jpg": {
+  "caption": "A young girl sliding on a large blow up slide.",
+  "model": "Florence-2",
+  "confidence": 0.425,
+  "low_confidence": true
+ },
+ "3474999131_788cbf253f.jpg": {
+  "caption": "a brown dog jumping over a yellow hurdle",
+  "model": "CNN+LSTM",
+  "confidence": 0.696,
+  "low_confidence": false
+ },
+ "2438085746_588dce8724.jpg": {
+  "caption": "A black and white dog catching a frisbee in a field.",
+  "model": "Florence-2",
+  "confidence": 0.699,
+  "low_confidence": false
+ },
+ "2256231539_05c27179f1.jpg": {
+  "caption": "a young boy running with a football in his hand.",
+  "model": "GIT",
+  "confidence": 0.558,
+  "low_confidence": false
+ },
+ "3251234434_d01e25a50a.jpg": {
+  "caption": "a woman kneeling down next to a dog.",
+  "model": "GIT",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "3452982513_36f2bc81fa.jpg": {
+  "caption": "a man riding a snowboard down a snow covered slope.",
+  "model": "GIT",
+  "confidence": 0.863,
+  "low_confidence": false
+ },
+ "3564385317_1bf5094068.jpg": {
+  "caption": "A man standing on top of a rock near a forest.",
+  "model": "Florence-2",
+  "confidence": 0.39,
+  "low_confidence": true
+ },
+ "2452686995_621878f561.jpg": {
+  "caption": "a waterfall with moss on the sides of it",
+  "model": "Florence-2",
+  "confidence": 0.503,
+  "low_confidence": false
+ },
+ "3484576025_a8c50942aa.jpg": {
+  "caption": "A dog jumping over a pole with a toy in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.691,
+  "low_confidence": false
+ },
+ "54501196_a9ac9d66f2.jpg": {
+  "caption": "a man with a backpack stands in front of a mountain",
+  "model": "CNN+LSTM",
+  "confidence": 0.813,
+  "low_confidence": false
+ },
+ "1479857177_9d4a6f38fd.jpg": {
+  "caption": "A scuba diver in the water with a briefcase.",
+  "model": "Florence-2",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "3066338314_2c3fb731d1.jpg": {
+  "caption": "a man sitting at a table in a bar.",
+  "model": "GIT",
+  "confidence": 0.61,
+  "low_confidence": false
+ },
+ "3497238310_2abde3965d.jpg": {
+  "caption": "a group of young men playing a game of basketball",
+  "model": "BLIP",
+  "confidence": 0.613,
+  "low_confidence": false
+ },
+ "1236964638_1808784a3c.jpg": {
+  "caption": "a boy is jumping into a swimming pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "1174629344_a2e1a2bdbf.jpg": {
+  "caption": "A group of people walking down a street.",
+  "model": "Florence-2",
+  "confidence": 0.604,
+  "low_confidence": false
+ },
+ "3328646934_5cca4cebce.jpg": {
+  "caption": "A blonde haired person snowboarding on a snowy hill.",
+  "model": "Florence-2",
+  "confidence": 0.165,
+  "low_confidence": true
+ },
+ "2914737181_0c8e052da8.jpg": {
+  "caption": "A person on a surfboard in the water.",
+  "model": "Florence-2",
+  "confidence": 0.806,
+  "low_confidence": false
+ },
+ "2596619849_7b635dd310.jpg": {
+  "caption": "a group of young people playing in a field",
+  "model": "GIT",
+  "confidence": 0.704,
+  "low_confidence": false
+ },
+ "3697153626_90fb177731.jpg": {
+  "caption": "A young boy holding a rope in front of a tree.",
+  "model": "Florence-2",
+  "confidence": 0.562,
+  "low_confidence": false
+ },
+ "3044745642_1d0784ff29.jpg": {
+  "caption": "People sitting inside of a tent near stone steps.",
+  "model": "Florence-2",
+  "confidence": 0.417,
+  "low_confidence": true
+ },
+ "757046028_ff5999f91b.jpg": {
+  "caption": "a man and a little boy playing a drum.",
+  "model": "GIT",
+  "confidence": 0.579,
+  "low_confidence": false
+ },
+ "3447155358_5b5b59b15e.jpg": {
+  "caption": "A young girl holding a tennis racket in a yard.",
+  "model": "Florence-2",
+  "confidence": 0.765,
+  "low_confidence": false
+ },
+ "269650644_059a84ece5.jpg": {
+  "caption": "A large group of people skating on an ice rink.",
+  "model": "Florence-2",
+  "confidence": 0.726,
+  "low_confidence": false
+ },
+ "1394620454_bf708cc501.jpg": {
+  "caption": "A man standing on top of a rocky mountain.",
+  "model": "Florence-2",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "2877511986_c965ced502.jpg": {
+  "caption": "A woman bent over in the sand at the beach.",
+  "model": "Florence-2",
+  "confidence": 0.447,
+  "low_confidence": true
+ },
+ "2977246776_b14be8290d.jpg": {
+  "caption": "A woman standing next to a little girl on a swing.",
+  "model": "Florence-2",
+  "confidence": 0.569,
+  "low_confidence": false
+ },
+ "765929807_de381cc764.jpg": {
+  "caption": "a group of people are climbing a rock",
+  "model": "CNN+LSTM",
+  "confidence": 0.617,
+  "low_confidence": false
+ },
+ "256292144_b53aadae27.jpg": {
+  "caption": "A brown and white dog jumping in the air.",
+  "model": "Florence-2",
+  "confidence": 0.487,
+  "low_confidence": false
+ },
+ "2496399593_a24954a5ca.jpg": {
+  "caption": "A woman standing in front of a lush green forest.",
+  "model": "Florence-2",
+  "confidence": 0.615,
+  "low_confidence": false
+ },
+ "3497106366_d1a256e723.jpg": {
+  "caption": "A man riding a wave on top of a surfboard.",
+  "model": "Florence-2",
+  "confidence": 0.836,
+  "low_confidence": false
+ },
+ "3224227640_31865b3651.jpg": {
+  "caption": "two dogs playing with each other in a field.",
+  "model": "GIT",
+  "confidence": 0.762,
+  "low_confidence": false
+ },
+ "509123893_07b8ea82a9.jpg": {
+  "caption": "two little girls sitting on the ground eating corn.",
+  "model": "GIT",
+  "confidence": 0.692,
+  "low_confidence": false
+ },
+ "3571675421_7e07ac07c5.jpg": {
+  "caption": "a brown dog running in the water.",
+  "model": "GIT",
+  "confidence": 0.912,
+  "low_confidence": false
+ },
+ "2251992614_0c601fae2c.jpg": {
+  "caption": "A group of people walking down a street.",
+  "model": "Florence-2",
+  "confidence": 0.591,
+  "low_confidence": false
+ },
+ "109671650_f7bbc297fa.jpg": {
+  "caption": "a young boy standing on top of a rock",
+  "model": "ViT-GPT2",
+  "confidence": 0.631,
+  "low_confidence": false
+ },
+ "2826647354_650ff5eb03.jpg": {
+  "caption": "A couple of kids riding on the back of a bike.",
+  "model": "Florence-2",
+  "confidence": 0.552,
+  "low_confidence": false
+ },
+ "1308617539_54e1a3dfbe.jpg": {
+  "caption": "a boy jumping into the water on a surfboard.",
+  "model": "GIT",
+  "confidence": 0.703,
+  "low_confidence": false
+ },
+ "1042020065_fb3d3ba5ba.jpg": {
+  "caption": "A man in a green jersey looking at boats in a body of water.",
+  "model": "Florence-2",
+  "confidence": 0.361,
+  "low_confidence": true
+ },
+ "2563578471_9a4e4c2ecc.jpg": {
+  "caption": "a young boy sitting on a wall by the ocean.",
+  "model": "GIT",
+  "confidence": 0.724,
+  "low_confidence": false
+ },
+ "2355763034_9fb61a8165.jpg": {
+  "caption": "A woman in a marching band playing flute.",
+  "model": "Florence-2",
+  "confidence": 0.265,
+  "low_confidence": true
+ },
+ "1801188148_a176954965.jpg": {
+  "caption": "A group of dogs running through a field.",
+  "model": "Florence-2",
+  "confidence": 0.729,
+  "low_confidence": false
+ },
+ "3163281186_e2f43dfb5f.jpg": {
+  "caption": "A man sitting on top of an elephant next to a woman.",
+  "model": "Florence-2",
+  "confidence": 0.496,
+  "low_confidence": false
+ },
+ "3204712107_5a06a81002.jpg": {
+  "caption": "A bride and groom standing in front of a car.",
+  "model": "Florence-2",
+  "confidence": 0.567,
+  "low_confidence": false
+ },
+ "3436259762_43709321ff.jpg": {
+  "caption": "a black dog sitting on the floor",
+  "model": "BLIP",
+  "confidence": 0.814,
+  "low_confidence": false
+ },
+ "3103231330_db98b14501.jpg": {
+  "caption": "A man in a blue and pink jacket walking down a street.",
+  "model": "Florence-2",
+  "confidence": 0.496,
+  "low_confidence": false
+ },
+ "1235681222_819231767a.jpg": {
+  "caption": "A group of people sitting on top of wooden benches.",
+  "model": "Florence-2",
+  "confidence": 0.752,
+  "low_confidence": false
+ },
+ "3304712466_18cbdb85fe.jpg": {
+  "caption": "a group of people are riding a bike in a race",
+  "model": "CNN+LSTM",
+  "confidence": 0.566,
+  "low_confidence": false
+ },
+ "1584315962_5b0b45d02d.jpg": {
+  "caption": "a man standing in the snow next to a tent",
+  "model": "ViT-GPT2",
+  "confidence": 0.549,
+  "low_confidence": false
+ },
+ "749840385_e004bf3b7c.jpg": {
+  "caption": "A man standing behind bars talking on a cell phone.",
+  "model": "Florence-2",
+  "confidence": 0.588,
+  "low_confidence": false
+ },
+ "2880874989_a33b632924.jpg": {
+  "caption": "A young child standing in a kitchen touching the oven door.",
+  "model": "Florence-2",
+  "confidence": 0.542,
+  "low_confidence": false
+ },
+ "244760289_f4467b2b67.jpg": {
+  "caption": "a group of men standing on a beach.",
+  "model": "GIT",
+  "confidence": 0.679,
+  "low_confidence": false
+ },
+ "2579572274_826598b14a.jpg": {
+  "caption": "A young child smiling while talking on a cell phone.",
+  "model": "Florence-2",
+  "confidence": 0.481,
+  "low_confidence": false
+ },
+ "2178064851_bb39652d28.jpg": {
+  "caption": "A young girl standing in shallow water on a beach.",
+  "model": "Florence-2",
+  "confidence": 0.486,
+  "low_confidence": false
+ },
+ "1362128028_8422d53dc4.jpg": {
+  "caption": "two young boys playing in a bucket of water.",
+  "model": "GIT",
+  "confidence": 0.541,
+  "low_confidence": false
+ },
+ "104136873_5b5d41be75.jpg": {
+  "caption": "a group of people sitting on top of a mountain.",
+  "model": "GIT",
+  "confidence": 0.87,
+  "low_confidence": false
+ },
+ "1316247213_1d2c726dd5.jpg": {
+  "caption": "A young girl in a purple shirt and a white hat.",
+  "model": "Florence-2",
+  "confidence": 0.517,
+  "low_confidence": false
+ },
+ "1167662968_e466f1e80a.jpg": {
+  "caption": "A man with a nose ring and a red hat.",
+  "model": "Florence-2",
+  "confidence": 0.67,
+  "low_confidence": false
+ },
+ "2565618804_8d7ed87389.jpg": {
+  "caption": "a man sitting on top of a fountain in the water.",
+  "model": "GIT",
+  "confidence": 0.458,
+  "low_confidence": true
+ },
+ "476760133_c33d2bd83d.jpg": {
+  "caption": "a black dog running in the grass",
+  "model": "BLIP",
+  "confidence": 0.774,
+  "low_confidence": false
+ },
+ "2088532947_c628e44c4a.jpg": {
+  "caption": "two little girls laying on the grass",
+  "model": "BLIP",
+  "confidence": 0.788,
+  "low_confidence": false
+ },
+ "3453313865_1ebff5393c.jpg": {
+  "caption": "a man riding a skateboard down a street.",
+  "model": "GIT",
+  "confidence": 0.823,
+  "low_confidence": false
+ },
+ "3142055158_01b9e4caa4.jpg": {
+  "caption": "a group of men are playing rugby",
+  "model": "CNN+LSTM",
+  "confidence": 0.527,
+  "low_confidence": false
+ },
+ "2288099178_41091aa00c.jpg": {
+  "caption": "two young boys are playing a game of ice skating.",
+  "model": "GIT",
+  "confidence": 0.494,
+  "low_confidence": false
+ },
+ "2501595799_6316001e89.jpg": {
+  "caption": "A young boy jumping into a pool of water.",
+  "model": "Florence-2",
+  "confidence": 0.884,
+  "low_confidence": false
+ },
+ "2558312618_13d362df66.jpg": {
+  "caption": "A brown dog running through a grassy field.",
+  "model": "Florence-2",
+  "confidence": 0.602,
+  "low_confidence": false
+ },
+ "506343925_b30a235de6.jpg": {
+  "caption": "a dog running on the beach",
+  "model": "CNN+LSTM",
+  "confidence": 0.752,
+  "low_confidence": false
+ },
+ "313051099_1bb87d6c56.jpg": {
+  "caption": "A dog holding a piece of wood in its mouth.",
+  "model": "Florence-2",
+  "confidence": 0.613,
+  "low_confidence": false
+ },
+ "2531531628_b4a5041680.jpg": {
+  "caption": "A little girl sitting on a bench wearing a blue dress.",
+  "model": "Florence-2",
+  "confidence": 0.812,
+  "low_confidence": false
+ },
+ "3206919175_e3a11b6874.jpg": {
+  "caption": "A group of people sitting on top of a wooden floor.",
+  "model": "Florence-2",
+  "confidence": 0.2,
+  "low_confidence": true
+ },
+ "1527333441_af65636a74.jpg": {
+  "caption": "A young man standing on a segway holding a sign.",
+  "model": "Florence-2",
+  "confidence": 0.337,
+  "low_confidence": true
+ },
+ "393987665_91d28f0ed0.jpg": {
+  "caption": "A woman in a red jacket standing in front of a food cart.",
+  "model": "Florence-2",
+  "confidence": 0.338,
+  "low_confidence": true
+ },
+ "405615014_03be7ef618.jpg": {
+  "caption": "A man in a yellow vest and a hat with earbuds.",
+  "model": "Florence-2",
+  "confidence": 0.542,
+  "low_confidence": false
+ },
+ "2861932486_52befd8592.jpg": {
+  "caption": "A man standing in front of a cart filled with lettuce.",
+  "model": "Florence-2",
+  "confidence": 0.456,
+  "low_confidence": true
+ },
+ "2356664078_4b1e6e465d.jpg": {
+  "caption": "three dogs running in a field",
+  "model": "BLIP",
+  "confidence": 0.73,
+  "low_confidence": false
+ },
+ "3240558825_cd859d6230.jpg": {
+  "caption": "People on a dock in front of a temple.",
+  "model": "Florence-2",
+  "confidence": 0.389,
+  "low_confidence": true
+ },
+ "2745663684_650f84e1e6.jpg": {
+  "caption": "A young man riding a skateboard down a street.",
+  "model": "Florence-2",
+  "confidence": 0.588,
+  "low_confidence": false
+ },
+ "2265367960_7928c5642f.jpg": {
+  "caption": "A young boy sitting on the ground holding a pair of shoes.",
+  "model": "Florence-2",
+  "confidence": 0.348,
+  "low_confidence": true
+ },
+ "2991575785_bd4868e215.jpg": {
+  "caption": "A girl is jumping up in the air while a woman is standing on the sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.325,
+  "low_confidence": true
+ },
+ "3547368652_0d85c665d3.jpg": {
+  "caption": "A skateboarder is doing a trick over some stairs.",
+  "model": "Florence-2",
+  "confidence": 0.569,
+  "low_confidence": false
+ },
+ "1445123245_c7b9db0e0c.jpg": {
+  "caption": "a small dog chewing on a toy on the floor.",
+  "model": "GIT",
+  "confidence": 0.646,
+  "low_confidence": false
+ },
+ "3092370204_029b6bc10a.jpg": {
+  "caption": "A group of people dancing in a room.",
+  "model": "Florence-2",
+  "confidence": 0.594,
+  "low_confidence": false
+ },
+ "3685373706_37f2ced9ff.jpg": {
+  "caption": "A shirtless man in white trunks at a parade.",
+  "model": "Florence-2",
+  "confidence": 0.432,
+  "low_confidence": true
+ },
+ "3132832452_c354c6396c.jpg": {
+  "caption": "A group of people standing around a living room.",
+  "model": "Florence-2",
+  "confidence": 0.461,
+  "low_confidence": true
+ },
+ "1149179852_acad4d7300.jpg": {
+  "caption": "a man walking a horse drawn carriage down a street.",
+  "model": "GIT",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "256085101_2c2617c5d0.jpg": {
+  "caption": "a brown and white dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.462,
+  "low_confidence": true
+ },
+ "3674521435_89ff681074.jpg": {
+  "caption": "a person jumping a bike over a river",
+  "model": "BLIP",
+  "confidence": 0.473,
+  "low_confidence": false
+ },
+ "843616798_5ab0ecb525.jpg": {
+  "caption": "A dog is herding a herd of sheep.",
+  "model": "Florence-2",
+  "confidence": 0.726,
+  "low_confidence": false
+ },
+ "3326204251_2f9e446a2f.jpg": {
+  "caption": "a group of people sitting on a rock.",
+  "model": "GIT",
+  "confidence": 0.834,
+  "low_confidence": false
+ },
+ "2425262733_afe0718276.jpg": {
+  "caption": "a young man is sitting on a skateboard.",
+  "model": "GIT",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "3583321426_f373c52161.jpg": {
+  "caption": "A woman sitting on the steps holding a box of cigarettes.",
+  "model": "Florence-2",
+  "confidence": 0.327,
+  "low_confidence": true
+ },
+ "2229509318_be3fef006b.jpg": {
+  "caption": "A woman in a pink jacket standing next to a brown dog.",
+  "model": "Florence-2",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "1356543628_c13ebe38fb.jpg": {
+  "caption": "a young girl carries a stuffed animal and other items.",
+  "model": "GIT",
+  "confidence": 0.7,
+  "low_confidence": false
+ },
+ "3344948183_5b89379585.jpg": {
+  "caption": "A woman smoking a cigarette while wearing a headband.",
+  "model": "Florence-2",
+  "confidence": 0.491,
+  "low_confidence": false
+ },
+ "3351360323_91bb341350.jpg": {
+  "caption": "Two men playing guitar on a stage in a white suit.",
+  "model": "Florence-2",
+  "confidence": 0.628,
+  "low_confidence": false
+ },
+ "3268908792_c24529fe88.jpg": {
+  "caption": "A man riding a dirt bike over a crowd of people.",
+  "model": "Florence-2",
+  "confidence": 0.49,
+  "low_confidence": false
+ },
+ "2051194177_fbeee211e3.jpg": {
+  "caption": "a dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.677,
+  "low_confidence": false
+ },
+ "3724718895_bd03f4a4dc.jpg": {
+  "caption": "a black and white dog running through a field",
+  "model": "BLIP",
+  "confidence": 0.671,
+  "low_confidence": false
+ },
+ "2228022180_9597b2a458.jpg": {
+  "caption": "a group of children sitting on the steps of a building.",
+  "model": "GIT",
+  "confidence": 0.756,
+  "low_confidence": false
+ },
+ "3029715635_43ab414dfb.jpg": {
+  "caption": "a black dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.684,
+  "low_confidence": false
+ },
+ "3429581486_4556471d1a.jpg": {
+  "caption": "a brown and white dog runs through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.715,
+  "low_confidence": false
+ },
+ "2867026654_38be983b44.jpg": {
+  "caption": "a brown dog is running through a field of grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.51,
+  "low_confidence": false
+ },
+ "442918418_0f29c97fa9.jpg": {
+  "caption": "a dog is standing on a log in the woods.",
+  "model": "GIT",
+  "confidence": 0.777,
+  "low_confidence": false
+ },
+ "1122944218_8eb3607403.jpg": {
+  "caption": "A small child holding a flag in a room.",
+  "model": "Florence-2",
+  "confidence": 0.344,
+  "low_confidence": true
+ },
+ "2218334049_e649dbdb1a.jpg": {
+  "caption": "A black and brown dog playing with a toy in a yard.",
+  "model": "Florence-2",
+  "confidence": 0.654,
+  "low_confidence": false
+ },
+ "1918573100_d31cbb6b77.jpg": {
+  "caption": "a brown and white dog jumps over a hurdle",
+  "model": "CNN+LSTM",
+  "confidence": 0.446,
+  "low_confidence": true
+ },
+ "244870123_dcb6e53643.jpg": {
+  "caption": "Two dogs playing with a piece of cloth on a deck.",
+  "model": "Florence-2",
+  "confidence": 0.607,
+  "low_confidence": false
+ },
+ "2664102751_d5a737a566.jpg": {
+  "caption": "a man flying a kite on top of a sandy beach.",
+  "model": "GIT",
+  "confidence": 0.74,
+  "low_confidence": false
+ },
+ "3541162969_68fa4a60df.jpg": {
+  "caption": "a person is swimming in a pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.553,
+  "low_confidence": false
+ },
+ "2900274587_f2cbca4c58.jpg": {
+  "caption": "A sunset over a lake with people in the water.",
+  "model": "Florence-2",
+  "confidence": 0.578,
+  "low_confidence": false
+ },
+ "2320125735_27fe729948.jpg": {
+  "caption": "a dog playing with a soccer ball in a field.",
+  "model": "GIT",
+  "confidence": 0.784,
+  "low_confidence": false
+ },
+ "2675397335_1dcdbd12f5.jpg": {
+  "caption": "A black and white dog running through a field.",
+  "model": "Florence-2",
+  "confidence": 0.83,
+  "low_confidence": false
+ },
+ "262963190_a78b799e89.jpg": {
+  "caption": "a man standing on top of a snow covered mountain",
+  "model": "BLIP",
+  "confidence": 0.843,
+  "low_confidence": false
+ },
+ "975131015_9acd25db9c.jpg": {
+  "caption": "A young boy petting a zebra in a zoo.",
+  "model": "Florence-2",
+  "confidence": 0.313,
+  "low_confidence": true
+ },
+ "3357194782_c261bb6cbf.jpg": {
+  "caption": "A young man holding the door of a train.",
+  "model": "Florence-2",
+  "confidence": 0.411,
+  "low_confidence": true
+ },
+ "3146937399_8c046b7b1a.jpg": {
+  "caption": "Two people walking through a flooded park in the snow.",
+  "model": "Florence-2",
+  "confidence": 0.557,
+  "low_confidence": false
+ },
+ "3228069008_edb2961fc4.jpg": {
+  "caption": "A brown dog chewing on a stick on the ground.",
+  "model": "Florence-2",
+  "confidence": 0.498,
+  "low_confidence": false
+ },
+ "3677302645_8cd3fac70d.jpg": {
+  "caption": "a man flying a kite in front of a crowd of people.",
+  "model": "GIT",
+  "confidence": 0.435,
+  "low_confidence": true
+ },
+ "2825668136_107223182c.jpg": {
+  "caption": "a boy on a bike is jumping over a ramp",
+  "model": "CNN+LSTM",
+  "confidence": 0.426,
+  "low_confidence": true
+ },
+ "278388986_78ba84eb8f.jpg": {
+  "caption": "A couple of people standing on top of a snow covered mountain.",
+  "model": "Florence-2",
+  "confidence": 0.493,
+  "low_confidence": false
+ },
+ "240696675_7d05193aa0.jpg": {
+  "caption": "A brown dog running down a path in a field.",
+  "model": "Florence-2",
+  "confidence": 0.751,
+  "low_confidence": false
+ },
+ "560278886_df4bd2e212.jpg": {
+  "caption": "a group of young boys playing a game of soccer.",
+  "model": "GIT",
+  "confidence": 0.829,
+  "low_confidence": false
+ },
+ "3655326478_4472c5c630.jpg": {
+  "caption": "a woman running with a dog near a obstacle course.",
+  "model": "GIT",
+  "confidence": 0.384,
+  "low_confidence": true
+ },
+ "3161044966_27bf6f9dec.jpg": {
+  "caption": "a brown and white dog laying on a couch.",
+  "model": "GIT",
+  "confidence": 0.584,
+  "low_confidence": false
+ },
+ "2715035273_8fc8b1291c.jpg": {
+  "caption": "A group of people walking down a street at night.",
+  "model": "Florence-2",
+  "confidence": 0.369,
+  "low_confidence": true
+ },
+ "3318564834_4ccea90497.jpg": {
+  "caption": "A man and a woman smile as they play a game on a Wii.",
+  "model": "Florence-2",
+  "confidence": 0.396,
+  "low_confidence": true
+ },
+ "2278110011_ba846e7795.jpg": {
+  "caption": "A young boy playing with bubbles in a field.",
+  "model": "Florence-2",
+  "confidence": 0.597,
+  "low_confidence": false
+ },
+ "2731171552_4a808c7d5a.jpg": {
+  "caption": "a man holding a child on his shoulders",
+  "model": "BLIP",
+  "confidence": 0.435,
+  "low_confidence": true
+ },
+ "3157220149_cc3c8cc84d.jpg": {
+  "caption": "a couple of young men standing next to a sign that reads \" obama. \"",
+  "model": "GIT",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "288025239_5e59ba9c3b.jpg": {
+  "caption": "a man smiling in a tent in the snow.",
+  "model": "GIT",
+  "confidence": 0.568,
+  "low_confidence": false
+ },
+ "2528552898_9e49a7033f.jpg": {
+  "caption": "A yellow and red race car driving down a race track.",
+  "model": "Florence-2",
+  "confidence": 0.527,
+  "low_confidence": false
+ },
+ "2300229745_af7a20c959.jpg": {
+  "caption": "A black and white dog running in the grass.",
+  "model": "Florence-2",
+  "confidence": 0.655,
+  "low_confidence": false
+ },
+ "2393924525_1bf45ca217.jpg": {
+  "caption": "a woman hitting a tennis ball with a racquet.",
+  "model": "GIT",
+  "confidence": 0.781,
+  "low_confidence": false
+ },
+ "3446586125_cafa0bfd67.jpg": {
+  "caption": "a brown dog is running on the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.448,
+  "low_confidence": true
+ },
+ "3330680118_4e541889c1.jpg": {
+  "caption": "A young boy riding a sled down a snow covered slope.",
+  "model": "Florence-2",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "2348491126_30db0d46ef.jpg": {
+  "caption": "a man wearing a leather jacket and sunglasses.",
+  "model": "GIT",
+  "confidence": 0.582,
+  "low_confidence": false
+ },
+ "2718027742_70a72f99ae.jpg": {
+  "caption": "A young girl in a bikini standing in a sprinkler.",
+  "model": "Florence-2",
+  "confidence": 0.476,
+  "low_confidence": false
+ },
+ "3564312955_716e86c48b.jpg": {
+  "caption": "A young girl in a pink bathing suit in the water.",
+  "model": "Florence-2",
+  "confidence": 0.62,
+  "low_confidence": false
+ },
+ "3182570190_48214e54c7.jpg": {
+  "caption": "man ' s shirtless torso",
+  "model": "BLIP",
+  "confidence": 0.251,
+  "low_confidence": true
+ },
+ "3173928684_4ea0ee5114.jpg": {
+  "caption": "Two white dogs playing in the snow in a field.",
+  "model": "Florence-2",
+  "confidence": 0.739,
+  "low_confidence": false
+ },
+ "861608773_bdafd5c996.jpg": {
+  "caption": "a black and white dog is running through the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.671,
+  "low_confidence": false
+ },
+ "2734219983_fe86a60bf9.jpg": {
+  "caption": "a woman and child walking in the rain.",
+  "model": "GIT",
+  "confidence": 0.817,
+  "low_confidence": false
+ },
+ "1282392036_5a0328eb86.jpg": {
+  "caption": "Three women and a child dressed in medieval costumes at a festival.",
+  "model": "Florence-2",
+  "confidence": 0.382,
+  "low_confidence": true
+ },
+ "2444935470_7b0226b756.jpg": {
+  "caption": "A young boy standing in the middle of a forest.",
+  "model": "Florence-2",
+  "confidence": 0.802,
+  "low_confidence": false
+ },
+ "2120411340_104eb610b1.jpg": {
+  "caption": "A white dog and a brown cow on a hill.",
+  "model": "Florence-2",
+  "confidence": 0.524,
+  "low_confidence": false
+ },
+ "3551787566_b5ebbe2440.jpg": {
+  "caption": "a man riding a bike down a dirt road",
+  "model": "BLIP",
+  "confidence": 0.814,
+  "low_confidence": false
+ },
+ "3524519277_bd0c3e7382.jpg": {
+  "caption": "Three police officers standing next to a man holding a bottle.",
+  "model": "Florence-2",
+  "confidence": 0.619,
+  "low_confidence": false
+ },
+ "2101808682_0d66ef4a08.jpg": {
+  "caption": "A woman holding a bunch of pigeons in her arms.",
+  "model": "Florence-2",
+  "confidence": 0.547,
+  "low_confidence": false
+ },
+ "3149804151_1cc8d10783.jpg": {
+  "caption": "a man riding a dirt bike on top of a dirt hill.",
+  "model": "GIT",
+  "confidence": 0.637,
+  "low_confidence": false
+ },
+ "181777261_84c48b31cb.jpg": {
+  "caption": "a building on a beach with a crowd of people on the sand.",
+  "model": "GIT",
+  "confidence": 0.582,
+  "low_confidence": false
+ },
+ "241347823_6b25c3e58e.jpg": {
+  "caption": "A football player wearing a red uniform and a white helmet.",
+  "model": "Florence-2",
+  "confidence": 0.746,
+  "low_confidence": false
+ },
+ "3333675897_0043f992d3.jpg": {
+  "caption": "A black and white dog holding a tennis ball.",
+  "model": "Florence-2",
+  "confidence": 0.379,
+  "low_confidence": true
+ },
+ "3683592946_262e9bfbfd.jpg": {
+  "caption": "A flock of birds sitting on top of a rock.",
+  "model": "Florence-2",
+  "confidence": 0.622,
+  "low_confidence": false
+ },
+ "2837808847_5407af1986.jpg": {
+  "caption": "Two dogs running in the water at the beach.",
+  "model": "Florence-2",
+  "confidence": 0.654,
+  "low_confidence": false
+ },
+ "2708176152_1634cb754d.jpg": {
+  "caption": "a group of people riding bikes down a street.",
+  "model": "GIT",
+  "confidence": 0.85,
+  "low_confidence": false
+ },
+ "3540598210_972f0ff573.jpg": {
+  "caption": "a little girl in a pink dress is running on the sidewalk",
+  "model": "CNN+LSTM",
+  "confidence": 0.639,
+  "low_confidence": false
+ },
+ "2394267183_735d2dc868.jpg": {
+  "caption": "A man is walking behind a dog near a set of poles.",
+  "model": "Florence-2",
+  "confidence": 0.361,
+  "low_confidence": true
+ },
+ "1547883892_e29b3db42e.jpg": {
+  "caption": "a woman sitting at a table with a cup of coffee.",
+  "model": "GIT",
+  "confidence": 0.511,
+  "low_confidence": false
+ },
+ "3004291289_c4892898ae.jpg": {
+  "caption": "A woman with long blonde hair wearing a shirt with Obama on it.",
+  "model": "Florence-2",
+  "confidence": 0.336,
+  "low_confidence": true
+ },
+ "2875528143_94d9480fdd.jpg": {
+  "caption": "a little girl jumping on a bed.",
+  "model": "GIT",
+  "confidence": 0.85,
+  "low_confidence": false
+ },
+ "3684680947_f1c460242f.jpg": {
+  "caption": "a young boy walking down the street in the rain",
+  "model": "BLIP",
+  "confidence": 0.638,
+  "low_confidence": false
+ },
+ "2053777548_108e54c826.jpg": {
+  "caption": "a brown dog jumps up to catch a tennis ball",
+  "model": "CNN+LSTM",
+  "confidence": 0.546,
+  "low_confidence": false
+ },
+ "2136514643_93d8f75a77.jpg": {
+  "caption": "A woman standing next to another woman on a cell phone.",
+  "model": "Florence-2",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "2121140070_a09644550b.jpg": {
+  "caption": "A group of young men playing a game of frisbee.",
+  "model": "Florence-2",
+  "confidence": 0.586,
+  "low_confidence": false
+ },
+ "3622216490_1314a58b66.jpg": {
+  "caption": "a young man flying through the air while riding a skateboard.",
+  "model": "GIT",
+  "confidence": 0.651,
+  "low_confidence": false
+ },
+ "1801663973_5ad393caeb.jpg": {
+  "caption": "A man and woman sitting on a tree trunk in a park.",
+  "model": "Florence-2",
+  "confidence": 0.604,
+  "low_confidence": false
+ },
+ "3262849619_0bc4f88ef9.jpg": {
+  "caption": "a black and white dog is running in the snow",
+  "model": "CNN+LSTM",
+  "confidence": 0.599,
+  "low_confidence": false
+ },
+ "3474958471_9106beb07f.jpg": {
+  "caption": "a snowboarder flies through the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.794,
+  "low_confidence": false
+ },
+ "3104690333_4314d979de.jpg": {
+  "caption": "Two children playing in the snow at sunset.",
+  "model": "Florence-2",
+  "confidence": 0.601,
+  "low_confidence": false
+ },
+ "2883324329_24361e2d49.jpg": {
+  "caption": "A man is working on a tree near the sidewalk.",
+  "model": "Florence-2",
+  "confidence": 0.329,
+  "low_confidence": true
+ },
+ "3152317129_177b4678b7.jpg": {
+  "caption": "a boy and a girl in a swimming pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.642,
+  "low_confidence": false
+ },
+ "2604305843_ebe3e8a328.jpg": {
+  "caption": "a person on a swing ride in a park",
+  "model": "BLIP",
+  "confidence": 0.416,
+  "low_confidence": true
+ },
+ "2565685680_c30972455d.jpg": {
+  "caption": "a black dog swimming in a body of water.",
+  "model": "GIT",
+  "confidence": 0.785,
+  "low_confidence": false
+ },
+ "3085667767_66041b202e.jpg": {
+  "caption": "a man riding a surfboard on top of a wave.",
+  "model": "GIT",
+  "confidence": 0.842,
+  "low_confidence": false
+ },
+ "543326592_70bd4d8602.jpg": {
+  "caption": "A group of people sitting and standing around a park.",
+  "model": "Florence-2",
+  "confidence": 0.449,
+  "low_confidence": true
+ },
+ "2525270674_4ab536e7ec.jpg": {
+  "caption": "a brown and white dog is catching a frisbee in its mouth",
+  "model": "CNN+LSTM",
+  "confidence": 0.705,
+  "low_confidence": false
+ },
+ "241345522_c3c266a02a.jpg": {
+  "caption": "A football player running with the ball during a game.",
+  "model": "Florence-2",
+  "confidence": 0.735,
+  "low_confidence": false
+ },
+ "1077546505_a4f6c4daa9.jpg": {
+  "caption": "a small child playing in a pool with a water slide",
+  "model": "BLIP",
+  "confidence": 0.646,
+  "low_confidence": false
+ },
+ "1600208439_e94527b80f.jpg": {
+  "caption": "a black and white dog is running through the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "3053916979_848d32261b.jpg": {
+  "caption": "A man standing next to a man wearing a mask.",
+  "model": "Florence-2",
+  "confidence": 0.174,
+  "low_confidence": true
+ },
+ "3294952558_96bb8c8cf3.jpg": {
+  "caption": "A brown dog holding a stick in it's mouth.",
+  "model": "Florence-2",
+  "confidence": 0.4,
+  "low_confidence": true
+ },
+ "125319704_49ead3463c.jpg": {
+  "caption": "a man riding a mountain bike next to a large boulder.",
+  "model": "GIT",
+  "confidence": 0.47,
+  "low_confidence": false
+ },
+ "2466093839_33bbc8cbd9.jpg": {
+  "caption": "A boy pushing a cart down a street while a boy runs behind him.",
+  "model": "Florence-2",
+  "confidence": 0.366,
+  "low_confidence": true
+ },
+ "2268109835_d6edbe1c2b.jpg": {
+  "caption": "A person on a hill flying a kite.",
+  "model": "Florence-2",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "401079494_562454c4d6.jpg": {
+  "caption": "Two black poodle dogs playing in a field.",
+  "model": "Florence-2",
+  "confidence": 0.616,
+  "low_confidence": false
+ },
+ "3208987435_780ae35ef0.jpg": {
+  "caption": "A woman holding a baby in her arms.",
+  "model": "Florence-2",
+  "confidence": 0.744,
+  "low_confidence": false
+ },
+ "3203872773_6c30f64be3.jpg": {
+  "caption": "a man in a green shirt is jumping in the air",
+  "model": "CNN+LSTM",
+  "confidence": 0.586,
+  "low_confidence": false
+ },
+ "2832453252_a06f7826a8.jpg": {
+  "caption": "A group of children playing in the water.",
+  "model": "Florence-2",
+  "confidence": 0.658,
+  "low_confidence": false
+ },
+ "2843695880_eeea6c67db.jpg": {
+  "caption": "Two people standing in the water at sunset.",
+  "model": "Florence-2",
+  "confidence": 0.747,
+  "low_confidence": false
+ },
+ "2301867590_98c0ecb0cb.jpg": {
+  "caption": "Two children are laying in the snow together.",
+  "model": "Florence-2",
+  "confidence": 0.485,
+  "low_confidence": false
+ },
+ "3084018061_df66d98325.jpg": {
+  "caption": "A group of men sitting at a bar drinking beer.",
+  "model": "Florence-2",
+  "confidence": 0.513,
+  "low_confidence": false
+ },
+ "3159995270_17334ccb5b.jpg": {
+  "caption": "A woman skiing down a snow covered slope.",
+  "model": "Florence-2",
+  "confidence": 0.763,
+  "low_confidence": false
+ },
+ "3701878677_8f2c26227b.jpg": {
+  "caption": "a young boy wearing a helmet rides a bike down a path",
+  "model": "CNN+LSTM",
+  "confidence": 0.762,
+  "low_confidence": false
+ },
+ "3702436188_2c26192fd0.jpg": {
+  "caption": "a man riding a skateboard down the side of a rail.",
+  "model": "GIT",
+  "confidence": 0.787,
+  "low_confidence": false
+ },
+ "2335428699_4eba9b6245.jpg": {
+  "caption": "a group of children jumping on a trampoline",
+  "model": "CNN+LSTM",
+  "confidence": 0.644,
+  "low_confidence": false
+ },
+ "3485599424_94de8ede51.jpg": {
+  "caption": "a brown and white dog is playing with a toy in the yard",
+  "model": "CNN+LSTM",
+  "confidence": 0.589,
+  "low_confidence": false
+ },
+ "1425485485_d7c97a5470.jpg": {
+  "caption": "A boy and girl hugging each other in a room.",
+  "model": "Florence-2",
+  "confidence": 0.523,
+  "low_confidence": false
+ },
+ "2328106090_b7c2725501.jpg": {
+  "caption": "A man riding a bike on a sidewalk in a park.",
+  "model": "Florence-2",
+  "confidence": 0.605,
+  "low_confidence": false
+ },
+ "3529211822_1dabdb3a9c.jpg": {
+  "caption": "A dog and a small dog eating from a metal bowl.",
+  "model": "Florence-2",
+  "confidence": 0.545,
+  "low_confidence": false
+ },
+ "2092419948_eea8001d0f.jpg": {
+  "caption": "A man walking into a tunnel next to a turquoise waterway.",
+  "model": "Florence-2",
+  "confidence": 0.372,
+  "low_confidence": true
+ },
+ "2215165918_2bf5b659dd.jpg": {
+  "caption": "a brown dog is jumping in the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.614,
+  "low_confidence": false
+ },
+ "3021780428_497542a072.jpg": {
+  "caption": "a man and a child in a wheelchair.",
+  "model": "GIT",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "2309860995_c2e2a0feeb.jpg": {
+  "caption": "A woman in a black coat walking next to a man.",
+  "model": "Florence-2",
+  "confidence": 0.535,
+  "low_confidence": false
+ },
+ "1352398363_9cc8ffcce9.jpg": {
+  "caption": "A little boy standing in a room with paint on his body.",
+  "model": "Florence-2",
+  "confidence": 0.55,
+  "low_confidence": false
+ },
+ "424379231_23f1ade134.jpg": {
+  "caption": "A brown and white dog jumping over a metal rail.",
+  "model": "Florence-2",
+  "confidence": 0.68,
+  "low_confidence": false
+ },
+ "3163477256_073605e06e.jpg": {
+  "caption": "two men playing soccer in front of a crowd",
+  "model": "BLIP",
+  "confidence": 0.623,
+  "low_confidence": false
+ },
+ "1104133405_c04a00707f.jpg": {
+  "caption": "a young boy holding a soccer ball on a field.",
+  "model": "GIT",
+  "confidence": 0.736,
+  "low_confidence": false
+ },
+ "3234115903_f4dfc8fc75.jpg": {
+  "caption": "Two women in blue and white uniforms playing a game of hockey.",
+  "model": "Florence-2",
+  "confidence": 0.285,
+  "low_confidence": true
+ },
+ "2483792149_a9b4ffecec.jpg": {
+  "caption": "person in a field of pink flowers.",
+  "model": "GIT",
+  "confidence": 0.712,
+  "low_confidence": false
+ },
+ "155221027_b23a4331b7.jpg": {
+  "caption": "Two people in a field with a parachute.",
+  "model": "Florence-2",
+  "confidence": 0.549,
+  "low_confidence": false
+ },
+ "97406261_5eea044056.jpg": {
+  "caption": "A dog and a cat sitting on a chair.",
+  "model": "Florence-2",
+  "confidence": 0.632,
+  "low_confidence": false
+ },
+ "859620561_de417cac1e.jpg": {
+  "caption": "A dog jumping in the air to catch a frisbee.",
+  "model": "Florence-2",
+  "confidence": 0.684,
+  "low_confidence": false
+ },
+ "1222322358_225067636e.jpg": {
+  "caption": "a young boy on a swing in a park.",
+  "model": "GIT",
+  "confidence": 0.721,
+  "low_confidence": false
+ },
+ "3281078518_630a7a7f4f.jpg": {
+  "caption": "a group of chickens are eating from a trough.",
+  "model": "GIT",
+  "confidence": 0.495,
+  "low_confidence": false
+ },
+ "3619806638_7480883039.jpg": {
+  "caption": "A man with a skateboard jumping over a ledge.",
+  "model": "Florence-2",
+  "confidence": 0.538,
+  "low_confidence": false
+ },
+ "3415311628_c220a65762.jpg": {
+  "caption": "A man and a child riding a go kart.",
+  "model": "Florence-2",
+  "confidence": 0.35,
+  "low_confidence": true
+ },
+ "3259160693_067ec7ebc3.jpg": {
+  "caption": "A man doing a handstand on a checkered street.",
+  "model": "Florence-2",
+  "confidence": 0.409,
+  "low_confidence": true
+ },
+ "354642192_3b7666a2dd.jpg": {
+  "caption": "A man swimming in the water near a waterfall.",
+  "model": "Florence-2",
+  "confidence": 0.73,
+  "low_confidence": false
+ },
+ "2967549094_d32422eb01.jpg": {
+  "caption": "A man sitting in the window of a subway train.",
+  "model": "Florence-2",
+  "confidence": 0.665,
+  "low_confidence": false
+ },
+ "2392625002_83a5a0978f.jpg": {
+  "caption": "a dog running in the snow",
+  "model": "BLIP",
+  "confidence": 0.753,
+  "low_confidence": false
+ },
+ "3667157255_4e66d11dc2.jpg": {
+  "caption": "A woman wearing two medals and making a peace sign.",
+  "model": "Florence-2",
+  "confidence": 0.39,
+  "low_confidence": true
+ },
+ "3165826902_6bf9c4bdb2.jpg": {
+  "caption": "a skateboarder doing a trick on a ramp",
+  "model": "CNN+LSTM",
+  "confidence": 0.624,
+  "low_confidence": false
+ },
+ "765091078_a8a11c6f9e.jpg": {
+  "caption": "A young girl is walking on a large pile of rocks.",
+  "model": "Florence-2",
+  "confidence": 0.509,
+  "low_confidence": false
+ },
+ "260231029_966e2f1727.jpg": {
+  "caption": "two dogs playing in the sand",
+  "model": "CNN+LSTM",
+  "confidence": 0.847,
+  "low_confidence": false
+ },
+ "2984704498_29b53df5df.jpg": {
+  "caption": "A woman in a white jacket holding a camera.",
+  "model": "Florence-2",
+  "confidence": 0.428,
+  "low_confidence": true
+ },
+ "3602676311_824b2c04ba.jpg": {
+  "caption": "a person jumping a skate board in the air",
+  "model": "ViT-GPT2",
+  "confidence": 0.458,
+  "low_confidence": true
+ },
+ "2131762850_5293a288d9.jpg": {
+  "caption": "A young boy wearing an orange jacket and a helmet.",
+  "model": "Florence-2",
+  "confidence": 0.641,
+  "low_confidence": false
+ },
+ "310715139_7f05468042.jpg": {
+  "caption": "a small dog standing on a rock in the water",
+  "model": "BLIP",
+  "confidence": 0.702,
+  "low_confidence": false
+ },
+ "2792195540_af5fb95caa.jpg": {
+  "caption": "A man flying through the air over a body of water.",
+  "model": "Florence-2",
+  "confidence": 0.505,
+  "low_confidence": false
+ },
+ "2271890493_da441718ba.jpg": {
+  "caption": "Two dogs playing with each other in the sand.",
+  "model": "Florence-2",
+  "confidence": 0.638,
+  "low_confidence": false
+ },
+ "1356796100_b265479721.jpg": {
+  "caption": "girl in a tree",
+  "model": "GIT",
+  "confidence": 0.586,
+  "low_confidence": false
+ },
+ "2698119128_62b4741043.jpg": {
+  "caption": "a young girl in a swimming suit jumps into a pool",
+  "model": "CNN+LSTM",
+  "confidence": 0.713,
+  "low_confidence": false
+ },
+ "3073579130_7c95d16a7f.jpg": {
+  "caption": "A man wearing a red and white head scarf.",
+  "model": "Florence-2",
+  "confidence": 0.702,
+  "low_confidence": false
+ },
+ "3339105374_cc41e0b7d7.jpg": {
+  "caption": "A group of people standing on top of a snow covered slope.",
+  "model": "Florence-2",
+  "confidence": 0.479,
+  "low_confidence": false
+ },
+ "2642688531_8fb68b2147.jpg": {
+  "caption": "A young boy is playing in a yellow slide.",
+  "model": "Florence-2",
+  "confidence": 0.466,
+  "low_confidence": true
+ },
+ "2199083344_3aa77f4879.jpg": {
+  "caption": "a group of young people",
+  "model": "BLIP",
+  "confidence": 0.386,
+  "low_confidence": true
+ },
+ "2275372714_017c269742.jpg": {
+  "caption": "A man and two children pouring water into a bucket.",
+  "model": "Florence-2",
+  "confidence": 0.395,
+  "low_confidence": true
+ },
+ "2288315705_5f4c37d932.jpg": {
+  "caption": "a small white dog running across a beach.",
+  "model": "GIT",
+  "confidence": 0.765,
+  "low_confidence": false
+ },
+ "1163282319_b729b24c46.jpg": {
+  "caption": "A child sitting on top of a rock laughing.",
+  "model": "Florence-2",
+  "confidence": 0.59,
+  "low_confidence": false
+ },
+ "3346918203_986dca6641.jpg": {
+  "caption": "A woman riding a bike down a road.",
+  "model": "Florence-2",
+  "confidence": 0.665,
+  "low_confidence": false
+ },
+ "2616508003_fa5ca5780d.jpg": {
+  "caption": "A person on a motorcycle doing a wheelie.",
+  "model": "Florence-2",
+  "confidence": 0.608,
+  "low_confidence": false
+ },
+ "3463523977_f2ed231585.jpg": {
+  "caption": "a little girl chasing a swan on a sidewalk.",
+  "model": "GIT",
+  "confidence": 0.609,
+  "low_confidence": false
+ },
+ "107582366_d86f2d3347.jpg": {
+  "caption": "A group of people sitting around a table in a dark room.",
+  "model": "Florence-2",
+  "confidence": 0.816,
+  "low_confidence": false
+ },
+ "1164765687_7aca07bbe7.jpg": {
+  "caption": "a man holding a dog while playing with a stuffed animal.",
+  "model": "GIT",
+  "confidence": 0.733,
+  "low_confidence": false
+ },
+ "3652572138_34d6b72999.jpg": {
+  "caption": "A young boy standing in a room with other people.",
+  "model": "Florence-2",
+  "confidence": 0.503,
+  "low_confidence": false
+ },
+ "278608022_4175813019.jpg": {
+  "caption": "a girl in a black shirt kicking a soccer ball.",
+  "model": "GIT",
+  "confidence": 0.63,
+  "low_confidence": false
+ },
+ "2738255684_0324ed062d.jpg": {
+  "caption": "two dogs racing on a dirt track in a race.",
+  "model": "GIT",
+  "confidence": 0.774,
+  "low_confidence": false
+ },
+ "3535304540_0247e8cf8c.jpg": {
+  "caption": "A red biplane flying in the sky with a trail of smoke behind it.",
+  "model": "Florence-2",
+  "confidence": 0.654,
+  "low_confidence": false
+ },
+ "3380364224_2626d9d354.jpg": {
+  "caption": "a man flying through the air while riding a snowboard.",
+  "model": "GIT",
+  "confidence": 0.815,
+  "low_confidence": false
+ },
+ "3587781729_bd21ce7b11.jpg": {
+  "caption": "boys on a swing at the park",
+  "model": "GIT",
+  "confidence": 0.558,
+  "low_confidence": false
+ },
+ "3003612178_8230d65833.jpg": {
+  "caption": "A woman in a hat and sweater standing next to a pile of corn.",
+  "model": "Florence-2",
+  "confidence": 0.456,
+  "low_confidence": true
+ },
+ "485357535_b45ba5b6da.jpg": {
+  "caption": "a man holding a skateboard on a sidewalk",
+  "model": "ViT-GPT2",
+  "confidence": 0.709,
+  "low_confidence": false
+ },
+ "1312954382_cf6d70d63a.jpg": {
+  "caption": "A young girl is walking past a person wearing a mask.",
+  "model": "Florence-2",
+  "confidence": 0.23,
+  "low_confidence": true
+ },
+ "3351111378_b5d80783a1.jpg": {
+  "caption": "a young boy on a surfboard in the water",
+  "model": "ViT-GPT2",
+  "confidence": 0.757,
+  "low_confidence": false
+ },
+ "2100046085_69b59b6645.jpg": {
+  "caption": "a white dog is standing in the water",
+  "model": "CNN+LSTM",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "407678652_1f475acd65.jpg": {
+  "caption": "a group of people hiking up a rocky mountain",
+  "model": "BLIP",
+  "confidence": 0.881,
+  "low_confidence": false
+ },
+ "1009434119_febe49276a.jpg": {
+  "caption": "a brown and white dog is running on the grass",
+  "model": "CNN+LSTM",
+  "confidence": 0.608,
+  "low_confidence": false
+ },
+ "3676432043_0ca418b861.jpg": {
+  "caption": "A couple of young men kissing each other.",
+  "model": "Florence-2",
+  "confidence": 0.533,
+  "low_confidence": false
+ },
+ "2593695271_4d9cc9bd6f.jpg": {
+  "caption": "A group of children with backpacks walking by a statue.",
+  "model": "Florence-2",
+  "confidence": 0.385,
+  "low_confidence": true
+ },
+ "252124738_796599e94b.jpg": {
+  "caption": "a woman sitting next to a man in a yellow tank top.",
+  "model": "GIT",
+  "confidence": 0.422,
+  "low_confidence": true
+ },
+ "2255342813_5b2ac6d633.jpg": {
+  "caption": "A man climbing up the side of a cliff.",
+  "model": "Florence-2",
+  "confidence": 0.411,
+  "low_confidence": true
+ },
+ "384465575_31294122c0.jpg": {
+  "caption": "two people riding bikes on a dirt trail",
+  "model": "BLIP",
+  "confidence": 0.766,
+  "low_confidence": false
+ },
+ "2260369648_e21ae6494a.jpg": {
+  "caption": "Two people dressed in green and yellow costumes.",
+  "model": "Florence-2",
+  "confidence": 0.402,
+  "low_confidence": true
+ },
+ "2716251485_d6113f4c8a.jpg": {
+  "caption": "a man walks past two red telephone booths.",
+  "model": "GIT",
+  "confidence": 0.47,
+  "low_confidence": false
+ },
+ "3519155763_045a6a55e2.jpg": {
+  "caption": "A dog with its mouth open playing with a toy.",
+  "model": "Florence-2",
+  "confidence": 0.677,
+  "low_confidence": false
+ },
+ "3398746625_5199beea71.jpg": {
+  "caption": "a man doing a handstand on the beach.",
+  "model": "GIT",
+  "confidence": 0.571,
+  "low_confidence": false
+ },
+ "2635908229_b9fc90d3fb.jpg": {
+  "caption": "A young boy sitting on top of a wooden post.",
+  "model": "Florence-2",
+  "confidence": 0.741,
+  "low_confidence": false
+ }
+}
