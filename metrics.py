@@ -29,3 +29,21 @@ def per_image_cider(preds, refs):
     res = {img: [clean_caption(c) or "a"] for img, c in preds.items()}
     _, scores = Cider().compute_score(gts, res)
     return dict(zip(gts.keys(), scores))
+
+
+
+def full_scores(preds, refs):
+    """All standard caption metrics + diversity, for the final results table."""
+    from pycocoevalcap.rouge.rouge import Rouge
+    gts = {img: refs[img] for img in preds}
+    res = {img: [clean_caption(c) or "a"] for img, c in preds.items()}
+    bleu, _ = Bleu(4).compute_score(gts, res, verbose=0)
+    out = {f"BLEU-{k + 1}": bleu[k] for k in range(4)}
+    out["METEOR"], _ = Meteor().compute_score(gts, res)
+    out["ROUGE-L"], _ = Rouge().compute_score(gts, res)
+    out["CIDEr"], _ = Cider().compute_score(gts, res)
+    caps = [r[0] for r in res.values()]
+    out["length"] = sum(len(c.split()) for c in caps) / len(caps)
+    out["unique %"] = 100 * len(set(caps)) / len(caps)
+    out["vocab"] = len({w for c in caps for w in c.split()})
+    return out
