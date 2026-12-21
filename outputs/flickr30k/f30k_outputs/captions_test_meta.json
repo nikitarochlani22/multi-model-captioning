@@ -1,0 +1,21 @@
+{
+  "split": "test",
+  "num_images": 1000,
+  "device": "cuda",
+  "batch_size": 16,
+  "pad": false,
+  "num_beams": 3,
+  "max_new_tokens": 30,
+  "candidates_t0.7": {
+    "n": 5,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "seed": 42
+  },
+  "seconds_per_model": {
+    "BLIP": 378.9,
+    "ViT-GPT2": 283.9,
+    "GIT": 271.4,
+    "Florence-2": 281.0
+  }
+}
