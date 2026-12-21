@@ -59,7 +59,7 @@ def load_image(name):
 
 def image_seed(name, base_seed):
     """A fixed seed per image, so drafts are identical even after a resumed run."""
-    return base_seed + int(name.split("_")[0]) % 1_000_000
+    return base_seed + int(name.split(".")[0].split("_")[0]) % 1_000_000
 
 
 def free_memory(device):
