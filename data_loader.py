@@ -45,7 +45,7 @@ def find_data_dir():
 DATA_DIR = find_data_dir()
 IMAGES_DIR = os.path.join(DATA_DIR, "Images")
 CAPTIONS_FILE = os.path.join(DATA_DIR, "captions.txt")
-OUTPUT_DIR = os.path.join(PROJECT_DIR, "outputs")
+OUTPUT_DIR = os.environ.get("CAPTION_OUTPUT_DIR", os.path.join(PROJECT_DIR, "outputs"))
 CLEAN_CAPTIONS_FILE = os.path.join(OUTPUT_DIR, "captions_clean.json")
 SPLITS_FILE = os.path.join(OUTPUT_DIR, "splits.json")
 

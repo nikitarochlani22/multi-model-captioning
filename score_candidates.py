@@ -1,9 +1,9 @@
 """
 score_candidates.py
-CLIP-scores every candidate caption (beam caption + drafts at each temperature)
-for every model and image of a split. Computed once, reused by all selection rules.
+CLIP-scores every candidate caption (beam caption + drafts at each temperature, + optional extra
+caption files) for every image of a split. Computed once, reused by all selection rules.
 
-Usage:  python score_candidates.py --split val [--clip chooser|judge] [--limit N]
+Usage:  python score_candidates.py --split val [--clip chooser|judge] [--limit N] [--extra file.json ...]
 Output: outputs/clip_scores_<split>[_n<limit>]_<clip>.json   {image: {caption: cosine}}
 """
 import argparse
@@ -33,27 +33,37 @@ def save_json_safely(data, path):
     os.replace(tmp, path)
 
 
-def candidate_texts(img, beam, cands):
-    """All unique candidate captions for one image (all models, both temperatures)."""
+def candidate_texts(img, beam, cands, extras):
+    """All unique candidate captions for one image (all models, all temperatures, extras)."""
     texts = set()
     for model, caption in beam[img].items():
         texts.add(caption)
         for drafts in cands.values():
             texts.update(drafts[img][model])
+    for extra in extras:
+        if img in extra:
+            texts.add(extra[img])
     return sorted(texts)
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--split", default="val", choices=["val", "test"])
+    p.add_argument("--split", default="val", choices=["train", "val", "test"])
     p.add_argument("--clip", default="chooser", choices=["chooser", "judge"])
     p.add_argument("--limit", type=int, default=None)
     p.add_argument("--save-every", type=int, default=50)
+    p.add_argument("--extra", nargs="*", default=[], help="json files {image: caption} to score as well")
     args = p.parse_args()
 
     beam = load(os.path.join(OUTPUT_DIR, f"captions_{args.split}.json"))
-    cands = {t: load(os.path.join(OUTPUT_DIR, f"captions_{args.split}_cands_t{t}.json")) for t in TEMPS}
+    cands = {}
+    for t in TEMPS:
+        path = os.path.join(OUTPUT_DIR, f"captions_{args.split}_cands_t{t}.json")
+        if os.path.exists(path):
+            cands[t] = load(path)
+    extras = [load(x) for x in args.extra]
     names = list(beam)[:args.limit]
+    print(f"Temperatures found: {list(cands)} | extra caption files: {len(extras)}")
 
     suffix = f"_n{args.limit}" if args.limit else ""
     out_path = os.path.join(OUTPUT_DIR, f"clip_scores_{args.split}{suffix}_{args.clip}.json")
@@ -64,7 +74,7 @@ def main():
     for i, img in enumerate(tqdm(names)):
         if img in scores:
             continue
-        texts = candidate_texts(img, beam, cands)
+        texts = candidate_texts(img, beam, cands, extras)
         image = to_rgb(Image.open(os.path.join(IMAGES_DIR, img)))
         sims = torch.as_tensor(scorer.score(image, texts)).flatten().tolist()
         scores[img] = {t: round(float(s), 5) for t, s in zip(texts, sims)}
