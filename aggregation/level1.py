@@ -99,3 +99,22 @@ def sensitive_correct(chosen, beam_cap, drafts, scores, found, other_captions):
     if not clean:
         return chosen
     return max(clean, key=lambda c: scores[c])
+
+
+# ---------- Person-word check (age / gender), idea from the manual check ----------
+PERSON_GROUPS = {
+    "adult male": {"man", "men", "guy", "guys"},
+    "adult female": {"woman", "women", "lady", "ladies"},
+    "child": {"boy", "boys", "girl", "girls", "child", "children", "kid", "kids", "baby", "toddler"},
+}
+
+
+def person_groups(caption):
+    words = set(clean_caption(caption).split())
+    return {g for g, ws in PERSON_GROUPS.items() if words & ws}
+
+
+def unconfirmed_person(caption, other_captions, min_votes=2):
+    """Person groups in `caption` that fewer than `min_votes` other models also use."""
+    return [g for g in person_groups(caption)
+            if sum(g in person_groups(c) for c in other_captions) < min_votes]
