@@ -1,0 +1,20 @@
+n,group,img,caption,flagged,really_missing
+1,Florence-2 (level 1),2992614450_b5a6692239.jpg,A person on a dirt bike in the air.,motorcycle,Y
+2,Florence-2 (level 1),3235542079_2fcf4951a1.jpg,A man riding a snowboard down a snow covered slope.,snowboard,N
+3,Florence-2 (level 1),3472066410_065b4f99d3.jpg,A woman jumping up in the air to catch a ball.,sports ball,Y
+4,Florence-2 (level 1),3609032038_005c789f64.jpg,A man riding a bike down a dirt road.,bicycle,N
+5,Florence-2 (level 1),3515904775_f8acc5909e.jpg,A black and white dog in the water playing with an orange ball.,sports ball,Y
+6,Florence-2 (level 1),2708634088_a4686be24c.jpg,Two dogs running in a field with a frisbee in their mouth.,frisbee,Y
+7,Florence-2 (level 1),3446586125_cafa0bfd67.jpg,A golden retriever dog is holding a ball in its mouth.,sports ball,N
+8,Florence-2 (level 1),3281078518_630a7a7f4f.jpg,A group of dogs and chickens sitting on a wooden crate.,dog,N
+9,Florence-2 (level 1),3602676311_824b2c04ba.jpg,A man on a bike doing a trick in the air.,bicycle,N
+10,ViT-GPT2 (beam),3106883334_419f3fb16f.jpg,a dog running in the grass with a frisbee in its mouth,frisbee,Y
+11,ViT-GPT2 (beam),3696246123_99d4d10140.jpg,a dog jumping in the air to catch a frisbee,frisbee,Y
+12,ViT-GPT2 (beam),269650644_059a84ece5.jpg,a large group of people on snow skis in the snow,skis,Y
+13,ViT-GPT2 (beam),501699433_f8df386cf9.jpg,a man in the water with a frisbee,frisbee,Y
+14,ViT-GPT2 (beam),281419391_522557ce27.jpg,a man riding on the back of a racing motorcycle,motorcycle,Y
+15,ViT-GPT2 (beam),3496028495_431cfdc042.jpg,a brown dog playing in the water with a frisbee,frisbee,Y
+16,ViT-GPT2 (beam),241345656_861aacefde.jpg,a woman in a white dress playing a game of frisbee,frisbee,Y
+17,ViT-GPT2 (beam),1048710776_bb5b0a5c7c.jpg,people sitting on a bench near the ocean,bench,Y
+18,ViT-GPT2 (beam),3519155763_045a6a55e2.jpg,a dog with a frisbee in its mouth,frisbee,Y
+19,ViT-GPT2 (beam),464506846_1734302b58.jpg,a dog running in the grass with a frisbee in its mouth,frisbee,N
