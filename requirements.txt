@@ -1,5 +1,10 @@
-transformers
+torch
+torchvision
+transformers==5.27.1
 sentence-transformers
+scikit-learn
+scipy
+joblib
 pillow
 pandas
 numpy
