@@ -99,6 +99,13 @@ Full tables: `outputs/metrics/test_full_results.csv`, `test_judge_clip.csv`, `ab
   (similarity, CLIP, kNN and MBR gaps) and by a learned model prior.
 - **Padding** images to a square helps BLIP (+16% CIDEr on val) but hurts GIT and ViT-GPT2 (reported as a finding).
 
+| | |
+|---|---|
+| ![SHAP](outputs/figures/fig_shap_importance.png) | ![Examples](outputs/figures/fig_examples.png) |
+
+Qualitative examples (right): "better", "same" and "worse" were chosen for clarity among pairs where both blind
+judges agreed; the level-1 example is a manually confirmed invented object.
+
 ### Blind human check
 45 real switches (cases where the ensemble chose a different caption than Florence-2), captions normalised,
 A/B order randomised, judged against the image only, by the author and independently by an AI model (Claude) as a
@@ -135,6 +142,7 @@ generate_captions.py      4 pretrained models: beam captions + sampled drafts
 detect_objects.py         DETR detections
 score_candidates.py       CLIP scores (chooser B/32, judge L/14)
 metrics.py                BLEU, METEOR, ROUGE-L, CIDEr, per-image CIDEr, diversity
+evaluate.py               one-command final evaluation from the saved files
 aggregation/              level1.py (margin rule, DETR and sensitive checks), ensemble.py (features, MBR, kNN),
                           clip_scorer.py, object_checker.py
 models/                   wrappers for BLIP, ViT-GPT2, GIT, Florence-2; cnn_lstm/ (vocab, dataset, model,
@@ -154,8 +162,26 @@ pip install -r requirements.txt
 METEOR (pycocoevalcap) needs Java. Dataset: Flickr8k from Kaggle in `data/flickr8k/` (`Images/` + `captions.txt`),
 or set `FLICKR8K_DIR`. The split (6,091 / 1,000 / 1,000, seed 42) is in `outputs/splits.json`.
 
+### Reproduce the final evaluation (CPU, a few minutes)
+All captions, drafts, CLIP scores, detections and embeddings are saved in `outputs/`, so the final results can be
+recomputed with one command, without images or a GPU:
+
 ```bash
-# pretrained models (GPU recommended; a Kaggle T4 was used)
+python evaluate.py                       # Flickr8k test: full table, CI vs Florence-2, picks, confidence
+python evaluate.py --dir outputs/flickr30k/f30k_outputs --refs outputs/flickr30k/f30k_outputs/captions_clean.json \
+       --cnn-lstm outputs/flickr30k/f30k_outputs/cnn_lstm_attn_test.json --name flickr30k
+```
+
+It prints a self-check (share of final captions identical to the saved run) and writes
+`outputs/metrics/eval_<name>_<split>.csv`. Development, validation tuning and the extra analyses
+(blind check, SHAP, ablations, figures) are in `notebooks/test.ipynb` and `notebooks/flickr30k.ipynb`.
+
+### Regenerate the inputs (GPU recommended)
+These steps ran on Kaggle T4 GPUs in the notebooks `multi-model-captioning-run` (captions, drafts, DETR),
+`cnn-lstm-run` and `cnn-lstm-attention-run` (CNN + LSTM features and training) and `flickr30k-run` (Flickr30k).
+
+```bash
+# pretrained models
 python generate_captions.py --split test --candidates 5 --temperature 0.7
 python detect_objects.py --split test
 python score_candidates.py --split test
@@ -167,7 +193,6 @@ python -m models.cnn_lstm.caption --arch attention --weights outputs/cnn_lstm/at
        --vocab outputs/vocab_t5.json --features outputs/features/resnet50_test.pt --out outputs/cnn_lstm_attn_test.json
 ```
 
-Then `notebooks/test.ipynb` runs level 1, the ensemble, the confidence score and all metrics.
 Model weights (`*.pt`) are not in the repository because of their size.
 
 ## Limitations
@@ -183,7 +208,8 @@ inside the ensemble; restricting low-quality switches; LLM-based caption fusion;
 (OWLv2, Grounding DINO).
 
 ## Data and acknowledgements
-Flickr8k and Flickr30k are used for research and education only, under their original terms; no images are
-redistributed in this repository. Pretrained models from Hugging Face: Salesforce BLIP, nlpconnect ViT-GPT2,
+Flickr8k and Flickr30k are used for research and education only, under their original terms. No dataset images are
+redistributed in this repository (the example figure shows a few test images for illustration); cleaned caption files
+and model outputs are included so the evaluation can be reproduced. Pretrained models from Hugging Face: Salesforce BLIP, nlpconnect ViT-GPT2,
 Microsoft GIT and Florence-2, OpenAI CLIP, Facebook DETR, Sentence-Transformers all-MiniLM-L6-v2;
 pycocoevalcap for metrics.
